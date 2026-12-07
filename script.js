@@ -105,7 +105,10 @@ async function loadEncyclopedia(){
     const normalized=searchTerm.trim().toLocaleLowerCase("es");
     const visible=entries.filter(entry=>{
       const categoryMatches=activeCategory==="Todas"||entry.category===activeCategory;
-      const searchable=[entry.title,entry.summary,entry.type,entry.category,...(entry.terms||[])].join(" ").toLocaleLowerCase("es");
+      const dossier=entry.dossier||{};
+      const factText=(dossier.facts||[]).flatMap(fact=>[fact.label,fact.value]);
+      const pendingText=dossier.pending||[];
+      const searchable=[entry.title,entry.summary,entry.type,entry.category,...(entry.terms||[]),...factText,...pendingText].join(" ").toLocaleLowerCase("es");
       return categoryMatches&&(!normalized||searchable.includes(normalized));
     });
     count.textContent=visible.length+" de "+entries.length+" entradas · Actualizado "+(updatedAt||"sin fecha");
@@ -116,6 +119,7 @@ async function loadEncyclopedia(){
     }
     visible.forEach(entry=>{
       const card=make("article","encyclopedia-card");
+      card.id="ficha-"+entry.id;
       const top=make("div","encyclopedia-card-top");
       const symbol=make("span","encyclopedia-symbol",symbols[entry.category]||"✧");
       symbol.setAttribute("aria-hidden","true");
@@ -131,6 +135,58 @@ async function loadEncyclopedia(){
         entry.terms.forEach(term=>tags.append(make("span","encyclopedia-tag",term)));
         card.append(tags);
       }
+
+      const dossier=entry.dossier||{};
+      const dossierDetails=make("details","encyclopedia-dossier");
+      const dossierSummary=make("summary","","Consultar ficha de desarrollo");
+      dossierDetails.append(dossierSummary);
+      const dossierBody=make("div","encyclopedia-dossier-body");
+
+      const facts=Array.isArray(dossier.facts)?dossier.facts:[];
+      const factsSection=make("section","dossier-section");
+      factsSection.append(make("h4","","Datos registrados"));
+      if(facts.length){
+        const factsList=make("dl","dossier-facts");
+        facts.forEach(fact=>{
+          factsList.append(make("dt","",fact.label||"Dato"));
+          factsList.append(make("dd","",fact.value||"Sin detalle registrado."));
+        });
+        factsSection.append(factsList);
+      }else{
+        factsSection.append(make("p","dossier-muted","Todavía no hay datos específicos registrados."));
+      }
+      dossierBody.append(factsSection);
+
+      const pending=Array.isArray(dossier.pending)?dossier.pending:[];
+      const pendingSection=make("section","dossier-section");
+      pendingSection.append(make("h4","","Pendiente de definir"));
+      const pendingList=make("ul","dossier-pending");
+      pending.forEach(item=>pendingList.append(make("li","",item)));
+      pendingSection.append(pendingList);
+      dossierBody.append(pendingSection);
+
+      const related=Array.isArray(dossier.related)?dossier.related:[];
+      if(related.length){
+        const relatedSection=make("section","dossier-section");
+        relatedSection.append(make("h4","","Entradas relacionadas"));
+        const relatedList=make("div","dossier-related");
+        related.forEach(relation=>{
+          const link=make("a","dossier-related-link",relation.label||relation.id||"Consultar entrada");
+          link.href="#ficha-"+relation.id;
+          link.addEventListener("click",()=>{
+            const target=document.getElementById("ficha-"+relation.id);
+            const targetDetails=target?.querySelector(".encyclopedia-dossier");
+            if(targetDetails)targetDetails.open=true;
+          });
+          relatedList.append(link);
+        });
+        relatedSection.append(relatedList);
+        dossierBody.append(relatedSection);
+      }
+
+      dossierBody.append(make("p","dossier-illustration",dossier.illustration||"Ilustración pendiente de revisión."));
+      dossierDetails.append(dossierBody);
+      card.append(dossierDetails);
       grid.append(card);
     });
   };
