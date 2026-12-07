@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Bosque antiguo de Gaia</title>
+<desc id="desc">Ilustración ambiental de un bosque fantástico con un arco rúnico iluminado entre árboles y montañas.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#172b25"/><stop offset=".48" stop-color="#17251f"/><stop offset="1" stop-color="#09130f"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#d5bd82" stop-opacity=".48"/><stop offset=".32" stop-color="#9b9b66" stop-opacity=".18"/><stop offset="1" stop-color="#8ba17b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="mountain" x2="0" y2="1"><stop stop-color="#33463b"/><stop offset="1" stop-color="#1b2b23"/></linearGradient>
+  <linearGradient id="stone" x2="1" y2="1"><stop stop-color="#7c8068"/><stop offset=".45" stop-color="#3d5143"/><stop offset="1" stop-color="#1a2b23"/></linearGradient>
+  <linearGradient id="portal" x2="0" y2="1"><stop stop-color="#e0c88f" stop-opacity=".65"/><stop offset=".5" stop-color="#a8a778" stop-opacity=".22"/><stop offset="1" stop-color="#d4b87b" stop-opacity="0"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="mist"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1190" cy="390" r="380" fill="url(#glow)"/>
+<circle cx="1220" cy="330" r="135" fill="#d2c28e" opacity=".08" filter="url(#blur)"/>
+<path d="M0 520 175 360 270 438 430 285 575 440 760 315 900 440 1090 260 1250 410 1400 300 1600 470V900H0Z" fill="url(#mountain)" opacity=".7"/>
+<path d="M0 600 220 450 355 535 560 390 735 535 930 410 1110 540 1320 380 1600 560V900H0Z" fill="#24372d" opacity=".78"/>
+<path d="M0 675Q240 570 440 650T850 625T1260 620T1600 650V900H0Z" fill="#1b2b23"/>
+<g opacity=".35" fill="#9eaa85">
+  <path d="M0 720q240-55 430 0t420 0 420-12 330 5v30H0Z"/>
+  <path d="M0 785q260-40 520-5t520-7 560 10v35H0Z"/>
+</g>
+<ellipse cx="1150" cy="670" rx="520" ry="175" fill="#c6b37a" opacity=".16" filter="url(#mist)"/>
+<ellipse cx="800" cy="760" rx="900" ry="130" fill="#a5ad87" opacity=".12" filter="url(#mist)"/>
+<!-- Ancient rune gate -->
+<g transform="translate(1030 230)">
+  <ellipse cx="165" cy="500" rx="230" ry="42" fill="#080f0c" opacity=".7" filter="url(#soft)"/>
+  <path d="M20 510V270Q20 65 165 35Q310 65 310 270V510H265V270Q265 105 165 83Q65 105 65 270V510Z" fill="url(#stone)" stroke="#819077" stroke-opacity=".65" stroke-width="5"/>
+  <path d="M91 480V272Q91 132 165 116Q239 132 239 272V480Z" fill="url(#portal)" opacity=".82"/>
+  <path d="M105 476V272Q105 150 165 137Q225 150 225 272V476" fill="none" stroke="#d4c18b" stroke-opacity=".58" stroke-width="3"/>
+  <path d="M15 510H315M35 477H295" stroke="#a1a184" stroke-opacity=".45" stroke-width="7"/>
+  <path d="M38 248 18 215 45 185 70 206M292 248 312 215 285 185 260 206" fill="none" stroke="#9ca487" stroke-width="8" opacity=".65"/>
+  <g fill="none" stroke="#d6c18a" stroke-width="3" opacity=".82">
+    <path d="M165 12v42m-18-22h36m-18-18-10 10 10 10 10-10Z"/>
+    <path d="M42 300l18 10-18 10m246-20-18 10 18 10"/>
+    <circle cx="165" cy="67" r="13"/>
+    <path d="M165 54v26m-10-13h20"/>
+  </g>
+  <g fill="#d5c18b">
+    <circle cx="42" cy="270" r="5"/><circle cx="288" cy="270" r="5"/>
+    <circle cx="165" cy="35" r="5"/>
+  </g>
+</g>
+<!-- Forest silhouettes framing the scene -->
+<g fill="#0b1711">
+  <path d="M0 900V300l55 85 25-130 28 100 48-175 38 188 42-83 35 115 45-70 22 170v400Z"/>
+  <path d="M0 500 45 380 80 430 118 275 160 420 203 340 240 465 282 405 320 520V900H0Z" opacity=".8"/>
+  <path d="M1600 900V245l-45 95-35-155-40 130-45-195-35 200-42-85-34 140-42-62-26 160v427Z"/>
+  <path d="M1600 510 1555 380 1520 430 1482 275 1440 420 1397 340 1360 465 1318 405 1280 520V900H1600Z" opacity=".8"/>
+</g>
+<g fill="none" stroke="#52684f" stroke-width="5" opacity=".55">
+  <path d="M80 900q-15-180 42-330t10-180M205 900q-35-170 12-300t-8-170M1515 900q15-180-42-330t-10-180M1395 900q35-170-12-300t8-170"/>
+</g>
+<!-- Fireflies -->
+<g fill="#e1cf9d">
+  <circle cx="810" cy="505" r="3" opacity=".8"/><circle cx="930" cy="430" r="2.5" opacity=".65"/>
+  <circle cx="1260" cy="565" r="3" opacity=".8"/><circle cx="710" cy="680" r="2" opacity=".55"/>
+  <circle cx="1450" cy="610" r="2.5" opacity=".6"/><circle cx="1010" cy="700" r="2" opacity=".7"/>
+</g>
+<rect width="1600" height="900" fill="url(#sky)" opacity=".12"/>
+</svg>
