@@ -1,0 +1,458 @@
+{
+  "updatedAt": "8 de diciembre de 2026",
+  "editorialNote": "Esta enciclopedia reúne ideas y decisiones de diseño compartidas durante el desarrollo. Salvo donde se indique expresamente, las entradas son conceptos en desarrollo: no son fichas de historia definitivas, diseños artísticos aprobados ni promesas de contenido. Las historias individuales de las criaturas se escribirán cuando la historia principal esté terminada.",
+  "categories": [
+    "Criaturas",
+    "Jefes y élites",
+    "Mundos y biomas",
+    "Compañeros",
+    "Habilidades"
+  ],
+  "entries": [
+    {
+      "id": "marcas-de-ceniza",
+      "category": "Mundos y biomas",
+      "type": "Reino piloto",
+      "status": "Base aprobada",
+      "statusKind": "approved",
+      "title": "Marcas de Ceniza",
+      "summary": "Reino elegido como primer vertical slice: una expedición de demostración con cinco mapas grandes y una escena de jefe. El recorrido fijo sirve como base para validar la experiencia jugable.",
+      "terms": [
+        "Reino piloto",
+        "Expedición",
+        "Vertical slice"
+      ]
+    },
+    {
+      "id": "clima-y-hora",
+      "category": "Mundos y biomas",
+      "type": "Sistema ambiental · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Biomas y mazmorras",
+      "summary": "El clima y el momento del día podrían otorgar ventajas especiales a determinadas criaturas, haciendo que un mismo encuentro cambie según el entorno.",
+      "terms": [
+        "Clima",
+        "Entorno",
+        "Variantes"
+      ]
+    },
+    {
+      "id": "noches-hostiles",
+      "category": "Mundos y biomas",
+      "type": "Encuentros · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "La amenaza de la noche",
+      "summary": "Las escenas nocturnas contemplan una mayor aparición de monstruos y encuentros con criaturas hostiles mejoradas.",
+      "terms": [
+        "Noche",
+        "Apariciones",
+        "Encuentros"
+      ]
+    },
+    {
+      "id": "criaturas-mejoradas",
+      "category": "Mundos y biomas",
+      "type": "Variantes · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Criaturas mejoradas",
+      "summary": "Existe la posibilidad de encontrar enemigos raros con más vida o habilidades adicionales. Sus probabilidades, reglas y equilibrio quedan por definir.",
+      "terms": [
+        "Más vida",
+        "Habilidades extra",
+        "Variantes raras"
+      ]
+    },
+    {
+      "id": "duendes-esqueletos-zombis",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Duendes, esqueletos y zombis",
+      "summary": "Tres familias propuestas para poblar encuentros y zonas de exploración. Sus variantes y comportamiento se desarrollarán más adelante.",
+      "terms": [
+        "Duendes",
+        "Esqueletos",
+        "Zombis"
+      ]
+    },
+    {
+      "id": "tribus-antiguas",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Tribus antiguas",
+      "summary": "Pueblos y grupos ancestrales incluidos en el primer listado de criaturas. Su identidad y relación con la historia siguen pendientes.",
+      "terms": [
+        "Tribus",
+        "Antiguas",
+        "Civilizaciones"
+      ]
+    },
+    {
+      "id": "arpias-grifos-guivernos",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Arpías, grifos y guivernos",
+      "summary": "Criaturas aladas propuestas para ampliar la fauna y los desafíos de distintos biomas.",
+      "terms": [
+        "Arpías",
+        "Grifos",
+        "Guivernos"
+      ]
+    },
+    {
+      "id": "elementales-sombras",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Seres elementales y sombras",
+      "summary": "Entidades de naturaleza elemental y criaturas sombrías recogidas en el catálogo inicial.",
+      "terms": [
+        "Elementales",
+        "Sombras",
+        "Magia"
+      ]
+    },
+    {
+      "id": "bisontes-fauna-cavernas",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Bisontes y fauna de cavernas",
+      "summary": "Fauna de distintas regiones, desde animales de gran tamaño hasta especies adaptadas a entornos subterráneos.",
+      "terms": [
+        "Bisontes",
+        "Cavernas",
+        "Fauna"
+      ]
+    },
+    {
+      "id": "tritones-orcos",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Tritones y orcos",
+      "summary": "Dos grupos incluidos en las ideas iniciales del bestiario. Su cultura, aspecto y papel en el mundo aún no están definidos.",
+      "terms": [
+        "Tritones",
+        "Sirenas",
+        "Orcos"
+      ]
+    },
+    {
+      "id": "gusanos",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Gusanos y criaturas subterráneas",
+      "summary": "Criaturas de túneles, cavernas y zonas profundas; algunas podrían evolucionar hacia encuentros de gran tamaño.",
+      "terms": [
+        "Gusanos",
+        "Subterráneo",
+        "Cavernas"
+      ]
+    },
+    {
+      "id": "golems-menores",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Golems menores y armaduras vivientes",
+      "summary": "Constructos y armaduras animadas propuestos como enemigos. Se mantienen separados de los posibles guardianes de mayor rango.",
+      "terms": [
+        "Golems",
+        "Armaduras vivientes",
+        "Constructos"
+      ]
+    },
+    {
+      "id": "aracnidos",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Arañas y arácnidos",
+      "summary": "Familia añadida a la enciclopedia de ideas para explorar distintas formas y comportamientos de criaturas arácnidas.",
+      "terms": [
+        "Arañas",
+        "Arácnidos",
+        "Cavernas"
+      ]
+    },
+    {
+      "id": "flora-hostil",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Flora hostil",
+      "summary": "Vegetación peligrosa y organismos vegetales capaces de convertir el propio entorno en una amenaza.",
+      "terms": [
+        "Plantas",
+        "Entorno",
+        "Trampas naturales"
+      ]
+    },
+    {
+      "id": "demonios-menores",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Demonios de bajo nivel",
+      "summary": "Criaturas demoníacas de menor rango, diferenciadas de los demonios de alto nivel planteados como jefes o grandes amenazas.",
+      "terms": [
+        "Demonios",
+        "Bajo nivel",
+        "Variantes"
+      ]
+    },
+    {
+      "id": "elfos-bajos-druidas",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Elfos bajos y druidas",
+      "summary": "Ambos grupos figuran en las ideas del bestiario. Sus diseños y trasfondo se escribirán cuando avance la historia.",
+      "terms": [
+        "Elfos bajos",
+        "Druidas",
+        "Naturaleza"
+      ]
+    },
+    {
+      "id": "guardianes-ancestrales",
+      "category": "Criaturas",
+      "type": "Bestiario · grupo",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Guardianes ancestrales",
+      "summary": "Una familia de criaturas propuesta para el universo. Su líder aparece también entre las ideas de jefes y minijefes.",
+      "terms": [
+        "Guardianes",
+        "Ancestrales",
+        "Linaje"
+      ]
+    },
+    {
+      "id": "dragones",
+      "category": "Jefes y élites",
+      "type": "Jefe o minijefe · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Dragones",
+      "summary": "Una de las grandes criaturas propuestas para encuentros de jefe o minijefe. Tipos, escala y mecánicas aún por decidir.",
+      "terms": [
+        "Dragones",
+        "Criatura colosal"
+      ]
+    },
+    {
+      "id": "kraken-leviatan",
+      "category": "Jefes y élites",
+      "type": "Jefe o minijefe · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Kraken y Leviatán",
+      "summary": "Amenazas de escala gigantesca asociadas a entornos acuáticos. Sus escenarios y patrones no están definidos.",
+      "terms": [
+        "Kraken",
+        "Leviatán",
+        "Acuático"
+      ]
+    },
+    {
+      "id": "cthulhu",
+      "category": "Jefes y élites",
+      "type": "Jefe o minijefe · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Cthulhu",
+      "summary": "Entidad propuesta como posible jefe o minijefe. Su adaptación al universo de Gaia queda pendiente de desarrollo.",
+      "terms": [
+        "Entidad",
+        "Misterio",
+        "Jefe"
+      ]
+    },
+    {
+      "id": "minotauro",
+      "category": "Jefes y élites",
+      "type": "Jefe o minijefe · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Minotauro",
+      "summary": "Criatura propuesta para un encuentro destacado. Su diseño y comportamiento todavía no están especificados.",
+      "terms": [
+        "Minotauro",
+        "Laberinto"
+      ]
+    },
+    {
+      "id": "demonios-alto-nivel",
+      "category": "Jefes y élites",
+      "type": "Jefe o minijefe · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Demonios de alto nivel",
+      "summary": "Amenazas de rango superior, diferenciadas de los demonios menores del bestiario.",
+      "terms": [
+        "Demonios",
+        "Alto nivel",
+        "Élite"
+      ]
+    },
+    {
+      "id": "ciempiés-gigantes",
+      "category": "Jefes y élites",
+      "type": "Jefe o minijefe · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Ciempiés gigantes",
+      "summary": "Criaturas de gran tamaño propuestas para encuentros especiales, posiblemente vinculados a zonas subterráneas.",
+      "terms": [
+        "Ciempiés",
+        "Gigantes",
+        "Subterráneo"
+      ]
+    },
+    {
+      "id": "gusanos-gigantes",
+      "category": "Jefes y élites",
+      "type": "Jefe o minijefe · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Gusanos gigantes",
+      "summary": "Una versión colosal de la fauna subterránea propuesta como posible jefe o minijefe.",
+      "terms": [
+        "Gusanos",
+        "Gigantes",
+        "Subterráneo"
+      ]
+    },
+    {
+      "id": "altos-elfos",
+      "category": "Jefes y élites",
+      "type": "Jefe o minijefe · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Altos elfos",
+      "summary": "Propuestos como posible jefe o minijefe. Su relación con los elfos bajos y con la historia todavía no está escrita.",
+      "terms": [
+        "Altos elfos",
+        "Élite"
+      ]
+    },
+    {
+      "id": "cambiaformas",
+      "category": "Jefes y élites",
+      "type": "Jefe o minijefe · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Cambiaformas",
+      "summary": "Enemigos capaces de adoptar otras apariencias, propuestos para encuentros de jefe o minijefe.",
+      "terms": [
+        "Transformación",
+        "Identidad",
+        "Jefe"
+      ]
+    },
+    {
+      "id": "ciclope",
+      "category": "Jefes y élites",
+      "type": "Jefe o minijefe · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Cíclope",
+      "summary": "Criatura propuesta para un encuentro destacado. Su papel, aspecto y mecánicas siguen abiertos.",
+      "terms": [
+        "Cíclope",
+        "Gigante"
+      ]
+    },
+    {
+      "id": "lider-guardianes-ancestrales",
+      "category": "Jefes y élites",
+      "type": "Jefe o minijefe · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Líder de los Guardianes Ancestrales",
+      "summary": "Figura de liderazgo dentro de la familia de Guardianes Ancestrales, propuesta como jefe o minijefe.",
+      "terms": [
+        "Guardianes ancestrales",
+        "Líder",
+        "Jefe"
+      ]
+    },
+    {
+      "id": "mascotas-companeros",
+      "category": "Compañeros",
+      "type": "Sistema · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Mascotas y compañeros",
+      "summary": "Las mascotas podrían ofrecer utilidades únicas según su tipo. La función concreta de cada compañero se definirá más adelante.",
+      "terms": [
+        "Mascotas",
+        "Compañeros",
+        "Utilidades únicas"
+      ]
+    },
+    {
+      "id": "campo-proteccion",
+      "category": "Habilidades",
+      "type": "Habilidad · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Campo de protección",
+      "summary": "Habilidad propuesta para el árbol de habilidades: crea una esfera protectora capaz de bloquear tres golpes antes de entrar en recarga.",
+      "terms": [
+        "Árbol de habilidades",
+        "Escudo",
+        "Tres golpes",
+        "Recarga"
+      ]
+    },
+    {
+      "id": "movimiento-inercia",
+      "category": "Habilidades",
+      "type": "Movimiento · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Movimiento en ocho direcciones con inercia",
+      "summary": "Mejora de movimiento propuesta para dar continuidad y peso al desplazamiento en ocho direcciones.",
+      "terms": [
+        "Ocho direcciones",
+        "Inercia",
+        "Movimiento"
+      ]
+    },
+    {
+      "id": "levitar",
+      "category": "Habilidades",
+      "type": "Habilidad · criterio registrado",
+      "status": "Diseño registrado",
+      "statusKind": "design",
+      "title": "Levitar",
+      "summary": "Habilidad para desplazarse flotando y superar obstáculos o caídas en zonas preparadas. Incluso desbloqueada, solo podrá usarse en áreas señalizadas para ello.",
+      "terms": [
+        "Árbol de habilidades",
+        "Zonas señalizadas",
+        "Exploración"
+      ]
+    }
+  ]
+}
