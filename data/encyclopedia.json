@@ -146,23 +146,84 @@
       }
     },
     {
-      "id": "duendes-esqueletos-zombis",
+      "id": "duendes",
       "category": "Criaturas",
-      "type": "Bestiario · grupo",
+      "type": "Bestiario · criatura",
       "status": "Idea registrada",
       "statusKind": "idea",
-      "title": "Duendes, esqueletos y zombis",
-      "summary": "Tres familias propuestas para poblar encuentros y zonas de exploración. Sus variantes y comportamiento se desarrollarán más adelante.",
+      "title": "Duendes",
+      "summary": "Criaturas incluidas en la lista inicial del bestiario. Su hábitat, comportamiento y variantes están por definir.",
       "terms": [
         "Duendes",
-        "Esqueletos",
-        "Zombis"
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
           {
-            "label": "Familias registradas",
-            "value": "Duendes, esqueletos y zombis."
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
+    },
+    {
+      "id": "esqueletos",
+      "category": "Criaturas",
+      "type": "Bestiario · criatura",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Esqueletos",
+      "summary": "Criaturas incluidas en la lista inicial del bestiario. Su hábitat, comportamiento y variantes están por definir.",
+      "terms": [
+        "Esqueletos",
+        "Bestiario"
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
+    },
+    {
+      "id": "zombis",
+      "category": "Criaturas",
+      "type": "Bestiario · criatura",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Zombis",
+      "summary": "Criaturas incluidas en la lista inicial del bestiario. Su hábitat, comportamiento y variantes están por definir.",
+      "terms": [
+        "Zombis",
+        "Bestiario"
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
           }
         ],
         "pending": [
@@ -210,23 +271,22 @@
       }
     },
     {
-      "id": "arpias-grifos-guivernos",
+      "id": "arpias",
       "category": "Criaturas",
-      "type": "Bestiario · grupo",
+      "type": "Bestiario · criatura",
       "status": "Idea registrada",
       "statusKind": "idea",
-      "title": "Arpías, grifos y guivernos",
-      "summary": "Criaturas aladas propuestas para ampliar la fauna y los desafíos de distintos biomas.",
+      "title": "Arpías",
+      "summary": "Criaturas aladas incluidas en la lista inicial del bestiario. Su diseño y comportamiento están por definir.",
       "terms": [
         "Arpías",
-        "Grifos",
-        "Guivernos"
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
           {
-            "label": "Familias registradas",
-            "value": "Arpías, grifos y guivernos."
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
           }
         ],
         "pending": [
@@ -242,23 +302,84 @@
       }
     },
     {
-      "id": "elementales-sombras",
+      "id": "grifos",
       "category": "Criaturas",
-      "type": "Bestiario · grupo",
+      "type": "Bestiario · criatura",
       "status": "Idea registrada",
       "statusKind": "idea",
-      "title": "Seres elementales y sombras",
-      "summary": "Entidades de naturaleza elemental y criaturas sombrías recogidas en el catálogo inicial.",
+      "title": "Grifos",
+      "summary": "Criaturas aladas incluidas en la lista inicial del bestiario. Su diseño y comportamiento están por definir.",
+      "terms": [
+        "Grifos",
+        "Bestiario"
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
+    },
+    {
+      "id": "guivernos",
+      "category": "Criaturas",
+      "type": "Bestiario · criatura",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Guivernos",
+      "summary": "Criaturas aladas incluidas en la lista inicial del bestiario. Su diseño y comportamiento están por definir.",
+      "terms": [
+        "Guivernos",
+        "Bestiario"
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
+    },
+    {
+      "id": "seres-elementales",
+      "category": "Criaturas",
+      "type": "Bestiario · criatura",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Seres elementales",
+      "summary": "Entidades elementales incluidas en la lista inicial del bestiario. Sus tipos y características están por definir.",
       "terms": [
         "Elementales",
-        "Sombras",
-        "Magia"
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
           {
-            "label": "Familias registradas",
-            "value": "Seres elementales y sombras."
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
           }
         ],
         "pending": [
@@ -274,23 +395,53 @@
       }
     },
     {
-      "id": "bisontes-fauna-cavernas",
+      "id": "sombras",
       "category": "Criaturas",
-      "type": "Bestiario · grupo",
+      "type": "Bestiario · criatura",
       "status": "Idea registrada",
       "statusKind": "idea",
-      "title": "Bisontes y fauna de cavernas",
-      "summary": "Fauna de distintas regiones, desde animales de gran tamaño hasta especies adaptadas a entornos subterráneos.",
+      "title": "Sombras",
+      "summary": "Criaturas sombrías incluidas en la lista inicial del bestiario. Su naturaleza y comportamiento están por definir.",
+      "terms": [
+        "Sombras",
+        "Bestiario"
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
+    },
+    {
+      "id": "bisontes",
+      "category": "Criaturas",
+      "type": "Bestiario · criatura",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Bisontes",
+      "summary": "Fauna incluida en la lista inicial del bestiario. Su región y comportamiento están por definir.",
       "terms": [
         "Bisontes",
-        "Cavernas",
-        "Fauna"
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
           {
-            "label": "Familias registradas",
-            "value": "Bisontes y fauna adaptada a cavernas."
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
           }
         ],
         "pending": [
@@ -306,23 +457,86 @@
       }
     },
     {
-      "id": "tritones-orcos",
+      "id": "fauna-cavernas",
       "category": "Criaturas",
-      "type": "Bestiario · grupo",
+      "type": "Bestiario · criatura",
       "status": "Idea registrada",
       "statusKind": "idea",
-      "title": "Tritones y orcos",
-      "summary": "Dos grupos incluidos en las ideas iniciales del bestiario. Su cultura, aspecto y papel en el mundo aún no están definidos.",
+      "title": "Fauna de cavernas",
+      "summary": "Grupo de criaturas de cavernas incluido en la lista inicial del bestiario. Las especies concretas están por definir.",
+      "terms": [
+        "Cavernas",
+        "Fauna",
+        "Bestiario"
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
+    },
+    {
+      "id": "tritones",
+      "category": "Criaturas",
+      "type": "Bestiario · criatura",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Tritones (sirenas)",
+      "summary": "Criaturas acuáticas incluidas en la lista inicial del bestiario. Su diseño y papel en el mundo están por definir.",
       "terms": [
         "Tritones",
         "Sirenas",
-        "Orcos"
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
           {
-            "label": "Familias registradas",
-            "value": "Tritones (sirenas) y orcos."
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
+    },
+    {
+      "id": "orcos",
+      "category": "Criaturas",
+      "type": "Bestiario · criatura",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Orcos",
+      "summary": "Pueblo o familia de criaturas incluida en la lista inicial del bestiario. Su cultura y comportamiento están por definir.",
+      "terms": [
+        "Orcos",
+        "Bestiario"
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
           }
         ],
         "pending": [
@@ -372,21 +586,53 @@
     {
       "id": "golems-menores",
       "category": "Criaturas",
-      "type": "Bestiario · grupo",
+      "type": "Bestiario · criatura",
       "status": "Idea registrada",
       "statusKind": "idea",
-      "title": "Golems menores y armaduras vivientes",
-      "summary": "Constructos y armaduras animadas propuestos como enemigos. Se mantienen separados de los posibles guardianes de mayor rango.",
+      "title": "Golems menores",
+      "summary": "Constructos de menor nivel incluidos en la lista inicial del bestiario. Sus variantes y comportamiento están por definir.",
       "terms": [
         "Golems",
-        "Armaduras vivientes",
-        "Constructos"
+        "Menor nivel",
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
           {
-            "label": "Familias registradas",
-            "value": "Golems de menor nivel y armaduras vivientes."
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
+    },
+    {
+      "id": "armaduras-vivientes",
+      "category": "Criaturas",
+      "type": "Bestiario · criatura",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Armaduras vivientes",
+      "summary": "Armaduras animadas incluidas en la lista inicial del bestiario. Su origen y comportamiento están por definir.",
+      "terms": [
+        "Armaduras vivientes",
+        "Constructos",
+        "Bestiario"
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
           }
         ],
         "pending": [
@@ -503,23 +749,54 @@
       }
     },
     {
-      "id": "elfos-bajos-druidas",
+      "id": "elfos-bajos",
       "category": "Criaturas",
-      "type": "Bestiario · grupo",
+      "type": "Bestiario · criatura",
       "status": "Idea registrada",
       "statusKind": "idea",
-      "title": "Elfos bajos y druidas",
-      "summary": "Ambos grupos figuran en las ideas del bestiario. Sus diseños y trasfondo se escribirán cuando avance la historia.",
+      "title": "Elfos bajos",
+      "summary": "Grupo incluido en la lista inicial del bestiario. Su cultura, diseño y relación con la historia están por definir.",
       "terms": [
         "Elfos bajos",
-        "Druidas",
-        "Naturaleza"
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
           {
-            "label": "Familias registradas",
-            "value": "Elfos bajos y druidas."
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
+    },
+    {
+      "id": "druidas",
+      "category": "Criaturas",
+      "type": "Bestiario · criatura",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Druidas",
+      "summary": "Grupo incluido en la lista inicial del bestiario. Sus características y papel en el mundo están por definir.",
+      "terms": [
+        "Druidas",
+        "Naturaleza",
+        "Bestiario"
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Entrada individual de la lista de bestiario del proyecto."
           }
         ],
         "pending": [
@@ -607,27 +884,55 @@
       }
     },
     {
-      "id": "kraken-leviatan",
+      "id": "kraken",
       "category": "Jefes y élites",
       "type": "Jefe o minijefe · idea",
       "status": "Idea registrada",
       "statusKind": "idea",
-      "title": "Kraken y Leviatán",
-      "summary": "Amenazas de escala gigantesca asociadas a entornos acuáticos. Sus escenarios y patrones no están definidos.",
+      "title": "Kraken",
+      "summary": "Criatura propuesta como jefe o minijefe. Su escenario, fases de combate, habilidades y trasfondo todavía están por definir.",
       "terms": [
         "Kraken",
-        "Leviatán",
-        "Acuático"
+        "Acuático",
+        "Jefe o minijefe"
       ],
       "dossier": {
         "facts": [
           {
-            "label": "Familias registradas",
-            "value": "Kraken y Leviatán."
-          },
+            "label": "Clasificación",
+            "value": "Propuesta de jefe o minijefe registrada en las ideas del proyecto."
+          }
+        ],
+        "pending": [
+          "Escenario y condiciones del encuentro",
+          "Fases y patrones de combate",
+          "Habilidades, resistencias y debilidades",
+          "Recompensas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
+    },
+    {
+      "id": "leviatan",
+      "category": "Jefes y élites",
+      "type": "Jefe o minijefe · idea",
+      "status": "Idea registrada",
+      "statusKind": "idea",
+      "title": "Leviatán",
+      "summary": "Criatura propuesta como jefe o minijefe. Su escenario, fases de combate, habilidades y trasfondo todavía están por definir.",
+      "terms": [
+        "Leviatán",
+        "Acuático",
+        "Jefe o minijefe"
+      ],
+      "dossier": {
+        "facts": [
           {
             "label": "Clasificación",
-            "value": "Propuestos como jefe o minijefe."
+            "value": "Propuesta de jefe o minijefe registrada en las ideas del proyecto."
           }
         ],
         "pending": [
@@ -1096,5 +1401,5 @@
       }
     }
   ],
-  "dossierVersion": 1
+  "dossierVersion": 2
 }
