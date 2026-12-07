@@ -30,7 +30,7 @@
     </a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">☰</button>
     <nav id="nav" class="nav" aria-label="Navegación principal">
-      <a href="#juego">El juego</a><a href="#progreso">Progreso</a><a href="#departamentos">Equipos</a><a href="#sistemas">Sistemas</a><a href="#futuro">Futuro</a><a href="#noticias">Noticias</a><a href="#universo">Universo</a><a href="#enciclopedia">Enciclopedia</a><a href="#desarrollo">Diario</a><a href="#galeria">Galería</a><a href="#preguntas">FAQ</a><a class="nav-cta" href="#seguimiento">Seguir el proyecto</a>
+      <a href="#juego">El juego</a><a href="#progreso">Progreso</a><a href="#departamentos">Equipos</a><a href="#sistemas">Sistemas</a><a href="#futuro">Futuro</a><a href="#noticias">Noticias</a><a href="#universo">Universo</a><a href="#enciclopedia">Enciclopedia</a><a href="#desarrollo">Diario</a><a href="#guardianes">Guardianes</a><a href="#galeria">Galería</a><a href="#preguntas">FAQ</a><a class="nav-cta" href="#seguimiento">Seguir el proyecto</a>
     </nav>
   </header>
   <main id="contenido">
@@ -147,21 +147,87 @@
       <div class="section-head"><div><div class="section-kicker">11 / MATERIAL VISUAL</div><h2>Una mirada al <em>proyecto.</em></h2></div><span class="section-aside">ARCHIVO VISUAL EN EVOLUCIÓN</span></div>
       <p class="gallery-intro">Una selección de recursos recuperados del desarrollo. Cada pieza indica su estado real: aceptada visualmente, provisional o candidata. Las vistas técnicas no son capturas de gameplay y no representan contenido final.</p>
 
-      <div class="gallery-group">
-        <div class="gallery-group-head"><div><span class="gallery-kicker">01 · PERSONAJES</span><h3>Los guardianes.</h3></div><span class="gallery-state">4 guardianes de VJ-01</span></div>
+      <div class="gallery-group" id="guardianes">
+        <div class="gallery-group-head"><div><span class="gallery-kicker">01 · PERSONAJES</span><h3>Los cuatro guardianes.</h3></div><span class="gallery-state">Personajes seleccionados para VJ-01</span></div>
+        <p class="gallery-intro">Sus identidades elementales proceden del canon recuperado. Las habilidades, estadísticas y estilos de combate que aparecen en prototipos técnicos siguen siendo propuestas de jugabilidad y no se presentan aquí como canon.</p>
         <div class="gallery-grid gallery-characters">
           <article class="gallery-card gallery-character-feature">
             <div class="gallery-image-pair">
               <a class="gallery-media gallery-sprite" href="https://raw.githubusercontent.com/rekias525/Guardianes-de-Gaia-2D/f87bbce27d6faffe15c8d90aa8af34512062504d/assets/characters/darien/idle_mobile.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/rekias525/Guardianes-de-Gaia-2D/f87bbce27d6faffe15c8d90aa8af34512062504d/assets/characters/darien/idle_mobile.png" alt="Atlas de animación idle de Darien, ocho direcciones" loading="lazy" decoding="async"></a>
               <a class="gallery-media gallery-sprite" href="https://raw.githubusercontent.com/rekias525/Guardianes-de-Gaia-2D/f87bbce27d6faffe15c8d90aa8af34512062504d/assets/characters/darien/walk_mobile.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/rekias525/Guardianes-de-Gaia-2D/f87bbce27d6faffe15c8d90aa8af34512062504d/assets/characters/darien/walk_mobile.png" alt="Atlas de caminata de Darien, ocho direcciones" loading="lazy" decoding="async"></a>
             </div>
-            <div class="gallery-card-copy"><div class="gallery-card-top"><span class="gallery-tag accepted">ACEPTADO VISUALMENTE</span><span class="gallery-tag">R42</span></div><h4>Darien</h4><p>Idle P08 y caminata P06. La validación de pisadas en juego y las pruebas físicas siguen pendientes.</p><a class="gallery-source" href="https://github.com/rekias525/Guardianes-de-Gaia-2D/tree/main/assets/characters/darien" target="_blank" rel="noopener noreferrer">Ver recursos de Darien ↗</a></div>
+            <div class="gallery-card-copy">
+              <div class="gallery-card-top"><span class="gallery-tag accepted">IDLE P08 · ACEPTADO VISUALMENTE</span><span class="gallery-tag accepted">WALK P06 · ACEPTADO VISUALMENTE</span><span class="gallery-tag provisional">RUN R01 · PROVISIONAL</span></div>
+              <h4>Darien</h4>
+              <div class="guardian-element"><span class="guardian-element-mark" aria-hidden="true">♨</span><span class="guardian-element-copy"><small>ELEMENTO CANÓNICO</small><strong>Fuego</strong></span></div>
+              <p>Es el único de los cuatro con atlas de reposo y caminata aceptados visualmente en la base R42. La carrera continúa provisional.</p>
+              <details class="guardian-details">
+                <summary>Consultar estado de desarrollo</summary>
+                <div class="guardian-details-body">
+                  <p><strong>Disponible:</strong> idle P08 y walk P06, ambos en ocho direcciones y aceptados visualmente.</p>
+                  <p><strong>Candidato:</strong> ataque ligero de espada P03, reconstruible de forma reproducible fuera del juego; todavía no está aprobado ni integrado.</p>
+                  <p><strong>Pendiente:</strong> calibración de pisadas en juego, revisión anatómica y de oclusiones de P03, más acciones definitivas y pruebas autorizadas de motor y dispositivos.</p>
+                </div>
+              </details>
+              <a class="gallery-source" href="https://github.com/rekias525/Guardianes-de-Gaia-2D/tree/f87bbce27d6faffe15c8d90aa8af34512062504d/assets/characters/darien" target="_blank" rel="noopener noreferrer">Ver recursos de Darien ↗</a>
+            </div>
           </article>
-          <article class="gallery-card gallery-character-pending"><div class="gallery-placeholder"><span>✧</span><b>Lía</b><small>Originales y atlas definitivos pendientes</small></div><div class="gallery-card-copy"><div class="gallery-card-top"><span class="gallery-tag pending">EN PREPARACIÓN</span></div><h4>Lía</h4><p>Hay referencias recuperadas, pero no se publican como diseño canónico hasta validar sus recursos originales.</p></div></article>
-          <article class="gallery-card gallery-character-pending"><div class="gallery-placeholder"><span>✧</span><b>Mirea</b><small>Originales y atlas definitivos pendientes</small></div><div class="gallery-card-copy"><div class="gallery-card-top"><span class="gallery-tag pending">EN PREPARACIÓN</span></div><h4>Mirea</h4><p>Su material histórico requiere revisión frente a los conceptos originales antes de presentarlo como definitivo.</p></div></article>
-          <article class="gallery-card gallery-character-pending"><div class="gallery-placeholder"><span>✧</span><b>Ivar</b><small>Originales y atlas definitivos pendientes</small></div><div class="gallery-card-copy"><div class="gallery-card-top"><span class="gallery-tag pending">EN PREPARACIÓN</span></div><h4>Ivar</h4><p>Los sockets, agarres y animaciones deben validarse con los recursos originales del personaje.</p></div></article>
+          <article class="gallery-card gallery-character-pending">
+            <div class="gallery-placeholder guardian-placeholder"><span aria-hidden="true">≈</span><b>Sin atlas canónico publicado</b><small>Referencias y prototipos históricos en revisión</small></div>
+            <div class="gallery-card-copy">
+              <div class="gallery-card-top"><span class="gallery-tag pending">ORIGINALES PENDIENTES</span></div>
+              <h4>Lía</h4>
+              <div class="guardian-element"><span class="guardian-element-mark" aria-hidden="true">≈</span><span class="guardian-element-copy"><small>ELEMENTO CANÓNICO</small><strong>Agua</strong></span></div>
+              <p>Se conservan referencias y prototipos históricos. Aún no se consideran un diseño original definitivo.</p>
+              <details class="guardian-details">
+                <summary>Consultar estado de desarrollo</summary>
+                <div class="guardian-details-body">
+                  <p><strong>Disponible:</strong> referencias y prototipos históricos recuperados para revisión.</p>
+                  <p><strong>Pendiente:</strong> originales completos, ocho orientaciones, idle, walk/run, ataque, daño, derrota y sockets; después, aceptación visual e integración.</p>
+                  <p><strong>Validación:</strong> no se han acreditado nuevas pruebas de Godot ni pruebas físicas para este personaje.</p>
+                </div>
+              </details>
+              <a class="gallery-source" href="https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/100" target="_blank" rel="noopener noreferrer">Consultar auditoría Visual 2 ↗</a>
+            </div>
+          </article>
+          <article class="gallery-card gallery-character-pending">
+            <div class="gallery-placeholder guardian-placeholder"><span aria-hidden="true">✦</span><b>Sin atlas canónico publicado</b><small>Referencias y prototipos históricos en revisión</small></div>
+            <div class="gallery-card-copy">
+              <div class="gallery-card-top"><span class="gallery-tag pending">ORIGINALES PENDIENTES</span></div>
+              <h4>Mirea</h4>
+              <div class="guardian-element"><span class="guardian-element-mark" aria-hidden="true">✦</span><span class="guardian-element-copy"><small>ELEMENTO CANÓNICO</small><strong>Estrella</strong></span></div>
+              <p>Se conservan referencias y prototipos históricos. Aún no se consideran un diseño original definitivo.</p>
+              <details class="guardian-details">
+                <summary>Consultar estado de desarrollo</summary>
+                <div class="guardian-details-body">
+                  <p><strong>Disponible:</strong> referencias y prototipos históricos recuperados para revisión.</p>
+                  <p><strong>Pendiente:</strong> originales completos, ocho orientaciones, idle, walk/run, ataque, daño, derrota y sockets; después, aceptación visual e integración.</p>
+                  <p><strong>Validación:</strong> no se han acreditado nuevas pruebas de Godot ni pruebas físicas para este personaje.</p>
+                </div>
+              </details>
+              <a class="gallery-source" href="https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/100" target="_blank" rel="noopener noreferrer">Consultar auditoría Visual 2 ↗</a>
+            </div>
+          </article>
+          <article class="gallery-card gallery-character-pending">
+            <div class="gallery-placeholder guardian-placeholder"><span aria-hidden="true">ϟ</span><b>Sin atlas canónico publicado</b><small>Referencias y prototipos históricos en revisión</small></div>
+            <div class="gallery-card-copy">
+              <div class="gallery-card-top"><span class="gallery-tag pending">ORIGINALES PENDIENTES</span></div>
+              <h4>Ivar</h4>
+              <div class="guardian-element"><span class="guardian-element-mark" aria-hidden="true">ϟ</span><span class="guardian-element-copy"><small>ELEMENTO CANÓNICO</small><strong>Rayo</strong></span></div>
+              <p>Se conservan referencias y prototipos históricos. Aún no se consideran un diseño original definitivo.</p>
+              <details class="guardian-details">
+                <summary>Consultar estado de desarrollo</summary>
+                <div class="guardian-details-body">
+                  <p><strong>Disponible:</strong> referencias y prototipos históricos recuperados para revisión.</p>
+                  <p><strong>Pendiente:</strong> originales completos, ocho orientaciones, idle, walk/run, ataque, daño, derrota y sockets; después, aceptación visual e integración.</p>
+                  <p><strong>Validación:</strong> no se han acreditado nuevas pruebas de Godot ni pruebas físicas para este personaje.</p>
+                </div>
+              </details>
+              <a class="gallery-source" href="https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/100" target="_blank" rel="noopener noreferrer">Consultar auditoría Visual 2 ↗</a>
+            </div>
+          </article>
         </div>
-        <p class="gallery-disclaimer">Estado de V02: Darien es el único guardián con idle P08 y caminata P06 aceptados visualmente en R42. Su carrera R01 sigue provisional y el ataque P03 es un candidato reconstruible, no aprobado ni integrado. Lía, Mirea e Ivar conservan referencias y prototipos históricos, pero sus originales completos y aceptación siguen pendientes. La revisión documental no certifica pruebas nuevas de Godot, Windows, Android ni pruebas físicas.</p>
+        <p class="gallery-disclaimer">Canon recuperado: Darien representa el fuego, Lía el agua, Mirea la estrella e Ivar el rayo. Las habilidades, estadísticas, pasivas y estilos de arma de los documentos V0.3 son propuestas jugables, no afirmaciones del canon. La auditoría disponible es documental y de recursos: no certifica pruebas físicas nuevas en Godot, Windows ni Android.</p>
         <a class="gallery-source" href="https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/100" target="_blank" rel="noopener noreferrer">Consultar auditoría Visual 2 · PR #100 ↗</a>
       </div>
 
