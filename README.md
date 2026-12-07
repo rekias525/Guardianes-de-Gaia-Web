@@ -52,3 +52,15 @@ Cada cifra incluye su propio significado:
 - M01 y C02: trabajo preparado o bloqueado que aún no tiene validación de motor.
 
 No se deben sumar los porcentajes de tarjetas ni usarlos como porcentaje global del juego. La primera versión jugable sigue pendiente.
+
+## Galería visual pública
+
+La galería usa recursos existentes del repositorio del videojuego y mantiene enlaces fijados a commits concretos para preservar la procedencia:
+
+- Darien: atlas idle P08 y walk P06 de la base R42. Aceptados visualmente; las pruebas físicas siguen pendientes.
+- Lía, Mirea e Ivar: se muestran como material pendiente. Las referencias históricas recuperadas no se presentan como sprites canónicos o definitivos.
+- Arsenal W11–W17: comparativas originales de la entrega candidata Visual 1 (PR #105). Se etiquetan como provisionales; no tienen aprobación artística definitiva ni validación corporal/completa.
+- Marcas de Ceniza M17: previews SVG de la entrega candidata Mundos (PR #97). Son vistas técnicas, no capturas del juego ni mapas activados en producción.
+- Criaturas, habilidades y gameplay: se mantienen como pendientes hasta disponer de material original aprobado y capturas verificadas.
+
+Las imágenes se abren desde sus recursos originales en GitHub. No se generan ilustraciones sustitutivas ni se presentan prototipos como contenido final.
