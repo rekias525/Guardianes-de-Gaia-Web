@@ -69,12 +69,21 @@ Las imágenes se abren desde sus recursos originales en GitHub. No se generan il
 
 La sección **Enciclopedia de Gaia** se alimenta de `data/encyclopedia.json` y se presenta en `#enciclopedia` dentro de la portada.
 
-- 32 entradas iniciales en cinco categorías: criaturas, jefes y élites, mundos y biomas, compañeros y habilidades.
-- Filtros por categoría y búsqueda de texto en títulos, descripciones y etiquetas.
+- 42 fichas individuales en cinco categorías: 22 criaturas, 12 jefes y élites, 4 entradas de mundos y biomas, 1 de compañeros y 3 habilidades.
+- Las especies que antes estaban agrupadas se separaron en entradas individuales, sin añadir historia ni mecánicas no confirmadas.
+- Filtros por categoría y búsqueda en títulos, descripciones, etiquetas y datos registrados.
+- Cada ficha se puede desplegar para consultar los datos confirmados, los aspectos pendientes, las relaciones con otras entradas y el estado de su ilustración.
+- Los enlaces entre fichas permiten abrir la entrada relacionada aunque haya un filtro activo.
 - Cada entrada muestra su estado editorial: base aprobada, idea registrada o diseño registrado.
-- Marcas de Ceniza es el único reino presentado como piloto aprobado para el primer vertical slice.
+- Marcas de Ceniza es el reino piloto aprobado como base del primer vertical slice: cinco mapas grandes y una sexta escena de jefe; los otros diez mapas se reservan para futuras expediciones.
 - El resto de criaturas, jefes, compañeros, sistemas ambientales y habilidades se presenta como ideas de desarrollo, no como contenido final.
 - No se redacta lore individual ni se publican diseños como canónicos antes de completar la historia principal y revisar las entradas.
 - La idea de Levitar conserva su criterio registrado: se desbloquea en el árbol de habilidades y solo funciona en zonas señalizadas, incluso después de desbloquearla.
 
-Para añadir o corregir entradas, editar `data/encyclopedia.json`. Mantener los campos `id`, `category`, `type`, `status`, `statusKind`, `title`, `summary` y `terms`; los valores de `statusKind` admitidos son `approved`, `idea`, `design` y `pending`.
+Para añadir o corregir entradas, editar `data/encyclopedia.json`. Mantener los campos `id`, `category`, `type`, `status`, `statusKind`, `title`, `summary`, `terms` y `dossier`. El objeto `dossier` contiene:
+- `facts`: datos que ya están registrados.
+- `pending`: aspectos que todavía deben decidirse.
+- `related`: enlaces a otras fichas mediante su `id`.
+- `illustration`: estado editorial del arte asociado.
+
+Los valores de `statusKind` admitidos son `approved`, `idea`, `design` y `pending`.
