@@ -24,7 +24,7 @@ La sección pública resume H02–H09 del Plan Maestro R47. H02 sigue activa y l
 
 **Objetivo VJ-01: 07/01/2027.** Es una meta de planificación ambiciosa, no una fecha comprometida ni un anuncio de lanzamiento público. El alcance obligatorio mantiene los tres modos (Roguelite, Coliseo y Panteón), los cuatro guardianes (Darien, Lía, Mirea e Ivar) y las plataformas Windows y Android.
 
-La jerarquía de Mundos queda definida como **Reino → Mundos → Niveles**, con desbloqueo progresivo entre mundos. Marcas de Ceniza es el reino piloto; no hay un límite fijo de cinco mapas. Los quince mapas grandes candidatos y la escena de jefe deben clasificarse y validarse antes de contarlos como contenido integrado.
+La jerarquía de Mundos queda definida como **Reino → Mundos → Niveles**, con desbloqueo progresivo entre mundos. Marcas de Ceniza es el reino piloto; no hay un límite fijo de cinco mapas. Se estudia una propuesta de tres mundos con cinco niveles candidatos cada uno, todavía no aprobada y sin asignación definitiva de mapas. Los quince mapas grandes candidatos y la arena técnica de jefe deben clasificarse y validarse antes de contarlos como contenido integrado.
 
 Para VJ-01 se requiere un arsenal inicial seleccionado y logros imprescindibles para las actividades reales; no se exige completar las 350 armas ni los 120 logros. Los catálogos completos siguen como objetivos del juego completo.
 
@@ -60,7 +60,7 @@ Cada cifra incluye su propio significado:
 - Logros: validación histórica de reglas en R42, no certificación de la candidata actual.
 - Recursos visuales: recursos provisionales, no aprobaciones definitivas.
 - G03: tasa de comprobaciones locales superadas; no equivale a CI remota ni a finalización del sistema.
-- M01 y C02: trabajo preparado o bloqueado que aún no tiene validación de motor.
+- M01 y C02: trabajo preparado o bloqueado que aún no tiene validación de motor. M01 necesita pruebas de extremo a extremo en los tres modos oficiales; los eventos simulados en fixtures no bastan.
 
 No se deben sumar los porcentajes de tarjetas ni usarlos como porcentaje global del juego. La primera versión jugable sigue pendiente.
 
@@ -69,7 +69,7 @@ No se deben sumar los porcentajes de tarjetas ni usarlos como porcentaje global 
 La galería usa recursos existentes del repositorio del videojuego y mantiene enlaces fijados a commits concretos para preservar la procedencia:
 
 - Darien: atlas idle P08 y walk P06 de la base R42, aceptados visualmente. Run R01 sigue provisional; ataque P03 es candidato reconstruible, no aprobado ni integrado. No hay nuevas pruebas de motor o físicas acreditadas.
-- Lía, Mirea e Ivar: referencias y prototipos históricos, no sprites canónicos. Sus originales completos y aceptación siguen pendientes. La galería enlaza la auditoría Visual 2 PR #100.
+- Lía, Mirea e Ivar: referencias y prototipos históricos, no sprites canónicos. Sus originales completos y aceptación siguen pendientes. En R42, Darien es el único con idle P08 y walk P06 aceptados visualmente; run R01 sigue provisional y ataque P03 es candidato. La galería enlaza la auditoría Visual 2 PR #100.
 - Arsenal W11–W17: comparativas originales de la entrega candidata Visual 1 (PR #105). Se etiquetan como provisionales; no tienen aprobación artística definitiva ni validación corporal/completa.
 - Marcas de Ceniza M17: previews SVG de la entrega candidata Mundos (PR #97). Son vistas técnicas, no capturas del juego ni mapas activados en producción. La galería permite consultar los 15 IDs candidatos; la arena técnica de jefe se muestra aparte y Mundos aún debe clasificar el inventario como mundos/niveles.
 - Criaturas, habilidades y gameplay: se mantienen como pendientes hasta disponer de material original aprobado y capturas verificadas.
@@ -110,3 +110,11 @@ El contenido público de la web debe mantenerse alineado con la última decisió
 - Distinguir el arsenal inicial y los logros imprescindibles de los catálogos completos de 350 armas y 120 logros, que no son requisitos completos de VJ-01.
 - Mantener la fecha del panel sincronizada con `data/progress.json`; comprobar el estado de PRs antes de cambiar porcentajes o marcar tareas como aceptadas.
 - La web es pública e informativa; el videojuego sigue siendo un proyecto privado pensado inicialmente para el creador y sus amigos. No añadir descarga pública ni formulario de acceso sin autorización.
+
+
+## Actualización editorial — propuesta de Mundos y validación de M01 (08/12/2026)
+
+- Se estudia una distribución candidata de Marcas de Ceniza de tres mundos con cinco niveles cada uno. No está aprobada y no se asignan todavía los 15 mapas a niveles concretos; la arena técnica de jefe permanece separada.
+- M01 sigue sin aceptación: las pruebas E2E reales de esquivas en Roguelite, Coliseo y Panteón no se han ejecutado. Un evento emitido manualmente en un fixture no demuestra el flujo de juego.
+- V02 sigue en desarrollo. En R42, Darien es el único con idle P08 y walk P06 aceptados visualmente; Lía, Mirea e Ivar requieren originales completos y aceptación. No convertir recursos provisionales en contenido definitivo.
+- Mantener todos los porcentajes del panel vinculados a su definición y no inferir finalización global del videojuego.
