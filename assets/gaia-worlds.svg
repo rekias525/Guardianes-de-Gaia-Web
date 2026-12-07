@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Ruinas antiguas en el bosque</title>
+<desc id="desc">Ilustración ambiental de ruinas de piedra cubiertas de raíces bajo una luz tenue.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#1d3028"/><stop offset=".55" stop-color="#18271f"/><stop offset="1" stop-color="#0b1510"/></linearGradient>
+ <radialGradient id="sun"><stop stop-color="#d8c28e" stop-opacity=".5"/><stop offset="1" stop-color="#b6a879" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ruin" x2="1" y2="1"><stop stop-color="#78816b"/><stop offset=".55" stop-color="#3a4d3e"/><stop offset="1" stop-color="#1b2b23"/></linearGradient>
+ <filter id="fog"><feGaussianBlur stdDeviation="28"/></filter>
+</defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<circle cx="780" cy="310" r="350" fill="url(#sun)"/>
+<path d="M0 510 180 350 330 470 510 290 690 470 880 320 1050 455 1200 350V900H0Z" fill="#314438" opacity=".7"/>
+<path d="M0 640Q220 535 420 625T830 600T1200 630V900H0Z" fill="#1d3025"/>
+<ellipse cx="680" cy="650" rx="600" ry="120" fill="#c2b58b" opacity=".14" filter="url(#fog)"/>
+<!-- broken temple -->
+<g transform="translate(470 180)">
+ <path d="M0 580V230L70 145 145 215 225 125 310 220 385 160 470 245V580Z" fill="url(#ruin)" stroke="#829078" stroke-opacity=".55" stroke-width="8"/>
+ <path d="M65 580V270L135 210 205 270V580M265 580V275L340 220 405 280V580" fill="#14231b" stroke="#71806b" stroke-width="9"/>
+ <path d="M-25 245 70 125 145 190 225 100 310 190 385 130 495 250" fill="none" stroke="#8a9278" stroke-width="22" stroke-linejoin="round"/>
+ <path d="M35 580H435M10 545H460" stroke="#9a9c7e" stroke-width="13" opacity=".65"/>
+ <path d="M225 125v-60m-25 30h50m-25-30-13 13 13 13 13-13Z" stroke="#d6c18a" stroke-width="5" fill="none" opacity=".75"/>
+ <path d="M225 310v160m-35-80h70m-35-35-20 20 20 20 20-20Z" stroke="#d6c18a" stroke-width="4" fill="none" opacity=".55"/>
+</g>
+<!-- foreground roots and stones -->
+<g fill="#101c15">
+ <path d="M0 900V520Q80 460 135 540T240 575Q170 640 225 720T290 900Z"/>
+ <path d="M1200 900V490Q1120 445 1060 535T960 585Q1030 660 980 735T910 900Z"/>
+ <path d="M0 800q160-75 310-10t300 25 300-30 290 15v100H0Z"/>
+</g>
+<g fill="none" stroke="#5b7255" stroke-width="14" opacity=".7">
+ <path d="M80 900q-50-150 40-260t15-140M180 900q60-130 0-210t45-130M1110 900q50-150-40-260t-15-140M1010 900q-60-130 0-210t-45-130"/>
+</g>
+<g fill="#d5c18b" opacity=".8"><circle cx="310" cy="650" r="4"/><circle cx="850" cy="700" r="3"/><circle cx="930" cy="525" r="4"/></g>
+</svg>
