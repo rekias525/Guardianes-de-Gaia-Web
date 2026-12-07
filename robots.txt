@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rekias525.github.io/Guardianes-de-Gaia-Web/sitemap.xml
