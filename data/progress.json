@@ -1,5 +1,5 @@
 {
-  "updatedAt": "7 de diciembre de 2026",
+  "updatedAt": "8 de diciembre de 2026",
   "methodology": "Porcentaje departamental = tareas del backlog R47 aceptadas ÷ tareas asignadas a ese departamento. Las tareas compartidas aparecen en cada departamento responsable. No se pondera por esfuerzo ni por tamaño: este dato mide cierre del backlog, no cuánto trabajo ha realizado cada equipo. Una entrega en borrador, una prueba preparada o una función provisional no cuenta como aceptada.",
   "departments": [
     {
@@ -8,10 +8,10 @@
       "accepted": 4,
       "total": 16,
       "percent": 25,
-      "status": "H02 en coordinación",
+      "status": "H02 · coordinación y puertas de integración",
       "kind": "progress",
-      "summary": "G01, G02 y D01 aceptadas; G03 aceptada excepcionalmente para continuar H02. La integración común y la regresión siguen pendientes.",
-      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/89"
+      "summary": "G01/G02 están validadas automáticamente y D01 aceptada. G03 fue aceptada excepcionalmente por Dirección General para continuar H02 sobre evidencia local; no equivale a CI remota ni a pruebas físicas. El Plan Maestro vigente es PR99, actualizado el 08/12 con el alcance VJ-01 y su objetivo de planificación del 07/01/2027. La cadena M01 → C01 → W01 → V01 → U01 sigue pendiente de revisión e integración secuencial.",
+      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/99"
     },
     {
       "name": "Mecánicas",
@@ -19,9 +19,9 @@
       "accepted": 0,
       "total": 10,
       "percent": 0,
-      "status": "M01 en revisión",
+      "status": "M01 candidata · pruebas pendientes",
       "kind": "review",
-      "summary": "La reconciliación selectiva de seis logros está en PR #106. Código y pruebas preparados, pero las pruebas no se han ejecutado y faltan dos interacciones físicas.",
+      "summary": "PR106 está en borrador con seis incrementos autorizados y pruebas preparadas, pero no ejecutadas. Dirección eligió la opción A para M01-016: si se interrumpe una sala activa, reanudar desde el último checkpoint de sala despejada inicia un intento nuevo y reinicia el contador; no se autoriza checkpoint a mitad de sala. Las interacciones físicas del secreto y del objeto destructible siguen pendientes.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/106"
     },
     {
@@ -30,9 +30,9 @@
       "accepted": 0,
       "total": 7,
       "percent": 0,
-      "status": "C01 candidata · C02 bloqueada",
+      "status": "C01 candidata · arsenal inicial por definir",
       "kind": "blocked",
-      "summary": "C01 está preparada como entrega acumulada y sigue pendiente de integración. El catálogo auténtico de 350 armas no está disponible; no se certifica el balance final.",
+      "summary": "PR101 sigue como candidata acumulada pendiente de revisión e integración. Para VJ-01 se necesita un arsenal inicial seleccionado, equilibrado y utilizable; no se exige importar las 350 armas. El catálogo completo sigue siendo objetivo del juego completo y sus IDs auténticos no deben inventarse.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/101"
     },
     {
@@ -41,9 +41,9 @@
       "accepted": 0,
       "total": 7,
       "percent": 0,
-      "status": "W01 en revisión",
+      "status": "W01 candidata · jerarquía Reino → Mundos → Niveles",
       "kind": "review",
-      "summary": "Hay 15 mapas grandes candidatos y una arena técnica. La combinación todavía no tiene certificación de motor ni aceptación de integración.",
+      "summary": "PR97 contiene 15 mapas grandes candidatos y una arena técnica. La decisión DG del 08/12 establece Reino → Mundos → Niveles, con desbloqueo progresivo entre mundos y sin límite fijo de cinco mapas. Mundos debe clasificar los recursos y proponer un recorrido compacto; la candidata aún no está integrada ni aceptada.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/97"
     },
     {
@@ -52,9 +52,9 @@
       "accepted": 0,
       "total": 2,
       "percent": 0,
-      "status": "V01 candidata",
+      "status": "V01 candidata · 0 aprobaciones definitivas",
       "kind": "review",
-      "summary": "La entrega conserva recursos provisionales y documentación. No hay aprobaciones definitivas de los recursos del catálogo.",
+      "summary": "PR105 documenta 30 recursos provisionales: 5 equipables y 25 de laboratorio; hay 0 aprobaciones artísticas definitivas. Para VJ-01 se prioriza únicamente el arsenal inicial que apruebe Combate, con IDs y recursos auténticos. Las 350 armas completas quedan para el juego completo.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/105"
     },
     {
@@ -63,9 +63,9 @@
       "accepted": 0,
       "total": 4,
       "percent": 0,
-      "status": "V02 en desarrollo",
+      "status": "V02 en desarrollo · guardianes prioritarios",
       "kind": "progress",
-      "summary": "Recuperación reproducible de fuentes y atlas documentada. Los sprites, locomoción y sockets de los cuatro guardianes aún requieren integración y pruebas.",
+      "summary": "PR100 conserva la recuperación documental y reproducible de fuentes. Para VJ-01 la prioridad son Darien, Lía, Mirea e Ivar: sprites, locomoción, ataques, daño/derrota y sockets necesarios para el arsenal inicial. Las skins no esenciales se aplazan; la integración en motor y sus pruebas siguen pendientes.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/100"
     },
     {
@@ -74,9 +74,9 @@
       "accepted": 0,
       "total": 2,
       "percent": 0,
-      "status": "U01 en revisión",
+      "status": "U01 candidata · regresión pendiente",
       "kind": "review",
-      "summary": "La entrega UX acumulada incluye navegación, HUD, guardados y taller, pero sigue en borrador y sin regresión aceptada.",
+      "summary": "PR98 sigue en borrador y sin regresión aceptada. VJ-01 requiere navegación, HUD, guardados y controles para Roguelite, Coliseo y Panteón; selección funcional de los cuatro guardianes y soporte verificable para Windows y Android.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/98"
     },
     {
@@ -85,9 +85,9 @@
       "accepted": 0,
       "total": 5,
       "percent": 0,
-      "status": "Preparación documental",
+      "status": "Preparación documental · depende de G04",
       "kind": "planning",
-      "summary": "PR #104 conserva el inventario y los criterios. Los recorridos de Roguelite, Coliseo y Panteón dependen de la base común G04.",
+      "summary": "PR104 es un inventario documental, no una implementación jugable. GM01, GM02 y GM03 cubren los recorridos completos de Roguelite, Coliseo y Panteón tras certificar la base común G04; GM04 resuelve la relación mapas/niveles y G09 el refugio y comercio.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/104"
     }
   ],
@@ -98,52 +98,52 @@
       "percent": 11,
       "status": "H01 cerrada · H02 activa",
       "kind": "progress",
-      "description": "Un hito de nueve está cerrado. El 11% mide hitos, no el porcentaje global del videojuego.",
+      "description": "Un hito de nueve está cerrado. H02 sigue activa. Objetivo de planificación para VJ-01: 07/01/2027; es ambicioso y no constituye una fecha prometida.",
       "percentMeaning": "de hitos cerrados"
     },
     {
       "title": "Reglas de logros",
       "value": "74 / 120",
       "percent": 62,
-      "status": "Validación histórica R42",
+      "status": "74/120 validadas históricamente · M01 candidata",
       "kind": "review",
-      "description": "74 reglas estaban validadas en la base histórica. La candidata actual programa 80/120, pero todavía no ha sido aceptada.",
+      "description": "74/120 reglas estaban validadas históricamente en R42; la PR92 histórica registraba 80/120 programadas sobre otra base. La candidata M01 actual prepara seis incrementos seleccionados, aún sin pruebas ejecutadas. VJ-01 no exige completar los 120 logros.",
       "percentMeaning": "de reglas validadas históricamente"
     },
     {
       "title": "Recursos visuales",
       "value": "30 / 350",
       "percent": 9,
-      "status": "Provisionales · 0 definitivos",
+      "status": "30 provisionales · 0 aprobados",
       "kind": "review",
-      "description": "30 recursos provisionales: 5 equipables y 25 de laboratorio. No equivalen a 30 recursos aprobados para el juego.",
-      "percentMeaning": "de recursos provisionales, no aprobados"
+      "description": "30 recursos documentados como provisionales: 5 equipables y 25 de laboratorio. No hay aprobaciones artísticas definitivas. VJ-01 requiere un arsenal inicial seleccionado y auténtico; las 350 armas completas siguen como objetivo del juego completo.",
+      "percentMeaning": "de recursos provisionales frente al catálogo global"
     },
     {
       "title": "Persistencia G03",
       "value": "70 / 70",
       "percent": 100,
-      "status": "Comprobaciones locales",
+      "status": "Aceptación excepcional · evidencia local",
       "kind": "progress",
-      "description": "70 comprobaciones locales y 3.455 aserciones contadas, sin fallos. G03 fue aceptada excepcionalmente para continuar H02; CI remota, exportaciones y pruebas físicas siguen pendientes.",
+      "description": "70 comprobaciones locales y 3.455 aserciones contadas, sin fallos; suites específicas 17/17 y 10/10. Dirección aceptó G03 excepcionalmente para continuar H02. CI remota no ejecutó pasos; exportaciones Windows/Android y pruebas físicas siguen pendientes.",
       "percentMeaning": "de comprobaciones locales superadas"
     },
     {
       "title": "M01 · reglas seleccionadas",
       "value": "0 / 6",
       "percent": 0,
-      "status": "Pruebas de motor pendientes",
+      "status": "PR106 candidata · pruebas no ejecutadas",
       "kind": "blocked",
-      "description": "Seis reglas están preparadas en la candidata. Sus pruebas no se han ejecutado; el secreto y el objeto destructible aún necesitan interacción física.",
+      "description": "Seis incrementos M01 están preparados, pero sus pruebas no se han ejecutado. El secreto y el objeto destructible aún necesitan interacciones físicas en el anfitrión. La decisión DG para M01-016 define que una sala interrumpida reinicia el intento al reanudar desde el último checkpoint de sala despejada; no hay checkpoint mid-room.",
       "percentMeaning": "de reglas con prueba de motor superada"
     },
     {
       "title": "Catálogo auténtico de armas",
       "value": "0 / 350",
       "percent": 0,
-      "status": "C02 bloqueada",
+      "status": "C02 bloqueada · no exigida completa en VJ-01",
       "kind": "blocked",
-      "description": "Los bytes de los paquetes originales y la referencia M3-I no están disponibles en GitHub. No se inventan IDs ni se cuentan recursos provisionales como auténticos.",
+      "description": "No hay 350 IDs auténticos verificados porque faltan los bytes de las fuentes originales. VJ-01 no exige el catálogo completo: necesita un arsenal inicial seleccionado con recursos auténticos. El objetivo de 350 armas se conserva para el juego completo.",
       "percentMeaning": "de IDs auténticos verificados"
     }
   ]
