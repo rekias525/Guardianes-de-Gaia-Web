@@ -21,7 +21,35 @@
         "Reino piloto",
         "Expedición",
         "Vertical slice"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Reino piloto del primer vertical slice."
+          },
+          {
+            "label": "Estructura aprobada",
+            "value": "Cinco mapas grandes como niveles de expedición y una sexta escena dedicada al jefe."
+          },
+          {
+            "label": "Recorrido",
+            "value": "La ruta fija de demostración está aprobada como base del recorrido."
+          },
+          {
+            "label": "Mapas reservados",
+            "value": "Los otros diez mapas se conservan para futuras expediciones."
+          }
+        ],
+        "pending": [
+          "Distribución detallada de regiones y rutas",
+          "Encuentros y reglas ambientales concretas",
+          "Diseño visual final",
+          "Historia y trasfondo"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "clima-y-hora",
@@ -35,7 +63,23 @@
         "Clima",
         "Entorno",
         "Variantes"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Idea registrada",
+            "value": "El clima o el momento del día puede otorgar ventajas especiales a determinadas criaturas."
+          }
+        ],
+        "pending": [
+          "Distribución detallada de regiones y rutas",
+          "Encuentros y reglas ambientales concretas",
+          "Diseño visual final",
+          "Historia y trasfondo"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "noches-hostiles",
@@ -49,7 +93,23 @@
         "Noche",
         "Apariciones",
         "Encuentros"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Idea registrada",
+            "value": "Las escenas nocturnas contemplan una mayor aparición de monstruos."
+          }
+        ],
+        "pending": [
+          "Distribución detallada de regiones y rutas",
+          "Encuentros y reglas ambientales concretas",
+          "Diseño visual final",
+          "Historia y trasfondo"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "criaturas-mejoradas",
@@ -63,7 +123,27 @@
         "Más vida",
         "Habilidades extra",
         "Variantes raras"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Idea registrada",
+            "value": "Se podrán encontrar criaturas hostiles mejoradas con más vida o habilidades adicionales o raras."
+          },
+          {
+            "label": "Frecuencia",
+            "value": "La probabilidad de aparición todavía no está definida."
+          }
+        ],
+        "pending": [
+          "Distribución detallada de regiones y rutas",
+          "Encuentros y reglas ambientales concretas",
+          "Diseño visual final",
+          "Historia y trasfondo"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "duendes-esqueletos-zombis",
@@ -77,7 +157,25 @@
         "Duendes",
         "Esqueletos",
         "Zombis"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Familias registradas",
+            "value": "Duendes, esqueletos y zombis."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "tribus-antiguas",
@@ -91,7 +189,25 @@
         "Tribus",
         "Antiguas",
         "Civilizaciones"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Incluidas en el listado inicial del bestiario."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "arpias-grifos-guivernos",
@@ -105,7 +221,25 @@
         "Arpías",
         "Grifos",
         "Guivernos"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Familias registradas",
+            "value": "Arpías, grifos y guivernos."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "elementales-sombras",
@@ -119,7 +253,25 @@
         "Elementales",
         "Sombras",
         "Magia"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Familias registradas",
+            "value": "Seres elementales y sombras."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "bisontes-fauna-cavernas",
@@ -133,7 +285,25 @@
         "Bisontes",
         "Cavernas",
         "Fauna"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Familias registradas",
+            "value": "Bisontes y fauna adaptada a cavernas."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "tritones-orcos",
@@ -147,7 +317,25 @@
         "Tritones",
         "Sirenas",
         "Orcos"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Familias registradas",
+            "value": "Tritones (sirenas) y orcos."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "gusanos",
@@ -161,7 +349,25 @@
         "Gusanos",
         "Subterráneo",
         "Cavernas"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Criaturas propuestas para el bestiario."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "golems-menores",
@@ -175,7 +381,25 @@
         "Golems",
         "Armaduras vivientes",
         "Constructos"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Familias registradas",
+            "value": "Golems de menor nivel y armaduras vivientes."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "aracnidos",
@@ -189,7 +413,25 @@
         "Arañas",
         "Arácnidos",
         "Cavernas"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Familia registrada",
+            "value": "Arañas y otros arácnidos."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "flora-hostil",
@@ -203,7 +445,25 @@
         "Plantas",
         "Entorno",
         "Trampas naturales"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Familia registrada",
+            "value": "Flora hostil incorporada al catálogo de ideas."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "demonios-menores",
@@ -217,7 +477,30 @@
         "Demonios",
         "Bajo nivel",
         "Variantes"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Demonios de bajo nivel, diferenciados de la propuesta de demonios de alto nivel."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [
+          {
+            "id": "demonios-alto-nivel",
+            "label": "Demonios de alto nivel · rango diferenciado"
+          }
+        ],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "elfos-bajos-druidas",
@@ -231,7 +514,25 @@
         "Elfos bajos",
         "Druidas",
         "Naturaleza"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Familias registradas",
+            "value": "Elfos bajos y druidas."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "guardianes-ancestrales",
@@ -245,7 +546,34 @@
         "Guardianes",
         "Ancestrales",
         "Linaje"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Familia registrada",
+            "value": "Guardianes ancestrales."
+          },
+          {
+            "label": "Relación registrada",
+            "value": "Su líder también figura como propuesta de jefe o minijefe."
+          }
+        ],
+        "pending": [
+          "Hábitat y bioma específico",
+          "Comportamiento y patrones de ataque",
+          "Variantes",
+          "Nivel de amenaza y estadísticas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [
+          {
+            "id": "lider-guardianes-ancestrales",
+            "label": "Líder de los Guardianes Ancestrales"
+          }
+        ],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "dragones",
@@ -258,7 +586,25 @@
       "terms": [
         "Dragones",
         "Criatura colosal"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Propuestos como jefe o minijefe."
+          }
+        ],
+        "pending": [
+          "Escenario y condiciones del encuentro",
+          "Fases y patrones de combate",
+          "Habilidades, resistencias y debilidades",
+          "Recompensas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "kraken-leviatan",
@@ -272,7 +618,29 @@
         "Kraken",
         "Leviatán",
         "Acuático"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Familias registradas",
+            "value": "Kraken y Leviatán."
+          },
+          {
+            "label": "Clasificación",
+            "value": "Propuestos como jefe o minijefe."
+          }
+        ],
+        "pending": [
+          "Escenario y condiciones del encuentro",
+          "Fases y patrones de combate",
+          "Habilidades, resistencias y debilidades",
+          "Recompensas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "cthulhu",
@@ -286,7 +654,25 @@
         "Entidad",
         "Misterio",
         "Jefe"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Propuesto como jefe o minijefe."
+          }
+        ],
+        "pending": [
+          "Escenario y condiciones del encuentro",
+          "Fases y patrones de combate",
+          "Habilidades, resistencias y debilidades",
+          "Recompensas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "minotauro",
@@ -299,7 +685,25 @@
       "terms": [
         "Minotauro",
         "Laberinto"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Propuesto como jefe o minijefe."
+          }
+        ],
+        "pending": [
+          "Escenario y condiciones del encuentro",
+          "Fases y patrones de combate",
+          "Habilidades, resistencias y debilidades",
+          "Recompensas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "demonios-alto-nivel",
@@ -313,7 +717,30 @@
         "Demonios",
         "Alto nivel",
         "Élite"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Demonios de alto nivel propuestos como jefe o minijefe; se distinguen de los demonios de bajo nivel del bestiario."
+          }
+        ],
+        "pending": [
+          "Escenario y condiciones del encuentro",
+          "Fases y patrones de combate",
+          "Habilidades, resistencias y debilidades",
+          "Recompensas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [
+          {
+            "id": "demonios-menores",
+            "label": "Demonios de bajo nivel · rango diferenciado"
+          }
+        ],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "ciempiés-gigantes",
@@ -327,7 +754,25 @@
         "Ciempiés",
         "Gigantes",
         "Subterráneo"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Ciempiés gigantes propuestos como jefe o minijefe."
+          }
+        ],
+        "pending": [
+          "Escenario y condiciones del encuentro",
+          "Fases y patrones de combate",
+          "Habilidades, resistencias y debilidades",
+          "Recompensas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "gusanos-gigantes",
@@ -341,7 +786,25 @@
         "Gusanos",
         "Gigantes",
         "Subterráneo"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Gusanos gigantes propuestos como jefe o minijefe."
+          }
+        ],
+        "pending": [
+          "Escenario y condiciones del encuentro",
+          "Fases y patrones de combate",
+          "Habilidades, resistencias y debilidades",
+          "Recompensas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "altos-elfos",
@@ -354,7 +817,25 @@
       "terms": [
         "Altos elfos",
         "Élite"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Altos elfos propuestos como jefe o minijefe."
+          }
+        ],
+        "pending": [
+          "Escenario y condiciones del encuentro",
+          "Fases y patrones de combate",
+          "Habilidades, resistencias y debilidades",
+          "Recompensas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "cambiaformas",
@@ -368,7 +849,25 @@
         "Transformación",
         "Identidad",
         "Jefe"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Cambiaformas propuestos como jefe o minijefe."
+          }
+        ],
+        "pending": [
+          "Escenario y condiciones del encuentro",
+          "Fases y patrones de combate",
+          "Habilidades, resistencias y debilidades",
+          "Recompensas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "ciclope",
@@ -381,7 +880,25 @@
       "terms": [
         "Cíclope",
         "Gigante"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Cíclope propuesto como jefe o minijefe."
+          }
+        ],
+        "pending": [
+          "Escenario y condiciones del encuentro",
+          "Fases y patrones de combate",
+          "Habilidades, resistencias y debilidades",
+          "Recompensas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "lider-guardianes-ancestrales",
@@ -395,7 +912,34 @@
         "Guardianes ancestrales",
         "Líder",
         "Jefe"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Clasificación",
+            "value": "Líder de los Guardianes Ancestrales propuesto como jefe o minijefe."
+          },
+          {
+            "label": "Relación registrada",
+            "value": "Vinculado a la familia de Guardianes Ancestrales del bestiario."
+          }
+        ],
+        "pending": [
+          "Escenario y condiciones del encuentro",
+          "Fases y patrones de combate",
+          "Habilidades, resistencias y debilidades",
+          "Recompensas",
+          "Diseño visual e ilustración",
+          "Historia individual"
+        ],
+        "related": [
+          {
+            "id": "guardianes-ancestrales",
+            "label": "Familia de Guardianes Ancestrales"
+          }
+        ],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "mascotas-companeros",
@@ -409,7 +953,24 @@
         "Mascotas",
         "Compañeros",
         "Utilidades únicas"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Idea registrada",
+            "value": "Las mascotas podrían tener usos únicos según su tipo."
+          }
+        ],
+        "pending": [
+          "Tipos de mascotas y compañeros",
+          "Utilidad concreta de cada tipo",
+          "Obtención y progresión",
+          "Diseño visual",
+          "Trasfondo"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "campo-proteccion",
@@ -424,7 +985,35 @@
         "Escudo",
         "Tres golpes",
         "Recarga"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Desbloqueo",
+            "value": "Habilidad propuesta para obtenerse en el árbol de habilidades."
+          },
+          {
+            "label": "Efecto",
+            "value": "Crea una esfera alrededor del jugador para protegerlo de ataques."
+          },
+          {
+            "label": "Resistencia",
+            "value": "Puede proteger de tres golpes antes de entrar en recarga."
+          },
+          {
+            "label": "Recarga",
+            "value": "La duración de la recarga todavía no está definida."
+          }
+        ],
+        "pending": [
+          "Requisitos exactos y coste de desbloqueo",
+          "Consumo de energía y duración",
+          "Tiempo de recarga y equilibrio",
+          "Animaciones y efectos visuales"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "movimiento-inercia",
@@ -438,7 +1027,27 @@
         "Ocho direcciones",
         "Inercia",
         "Movimiento"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Tipo",
+            "value": "Mejora del movimiento del jugador."
+          },
+          {
+            "label": "Direcciones",
+            "value": "Movimiento en ocho direcciones con inercia."
+          }
+        ],
+        "pending": [
+          "Requisitos exactos y coste de desbloqueo",
+          "Consumo de energía y duración",
+          "Tiempo de recarga y equilibrio",
+          "Animaciones y efectos visuales"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     },
     {
       "id": "levitar",
@@ -452,7 +1061,40 @@
         "Árbol de habilidades",
         "Zonas señalizadas",
         "Exploración"
-      ]
+      ],
+      "dossier": {
+        "facts": [
+          {
+            "label": "Desbloqueo",
+            "value": "Se obtiene mediante el árbol de habilidades."
+          },
+          {
+            "label": "Efecto",
+            "value": "Permite desplazarse flotando para esquivar obstáculos o caídas inminentes."
+          },
+          {
+            "label": "Uso delimitado",
+            "value": "Solo funciona en escenarios o zonas preparadas para ello, incluso después de desbloquearla."
+          },
+          {
+            "label": "Señalización",
+            "value": "Habrá carteles que indiquen dónde se puede utilizar."
+          },
+          {
+            "label": "Progresión",
+            "value": "Algunos tramos podrán requerir Levitar para avanzar."
+          }
+        ],
+        "pending": [
+          "Requisitos exactos y coste de desbloqueo",
+          "Consumo de energía y duración",
+          "Tiempo de recarga y equilibrio",
+          "Animaciones y efectos visuales"
+        ],
+        "related": [],
+        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+      }
     }
-  ]
+  ],
+  "dossierVersion": 1
 }
