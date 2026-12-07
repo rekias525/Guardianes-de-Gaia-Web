@@ -64,3 +64,17 @@ La galería usa recursos existentes del repositorio del videojuego y mantiene en
 - Criaturas, habilidades y gameplay: se mantienen como pendientes hasta disponer de material original aprobado y capturas verificadas.
 
 Las imágenes se abren desde sus recursos originales en GitHub. No se generan ilustraciones sustitutivas ni se presentan prototipos como contenido final.
+
+## Enciclopedia pública
+
+La sección **Enciclopedia de Gaia** se alimenta de `data/encyclopedia.json` y se presenta en `#enciclopedia` dentro de la portada.
+
+- 32 entradas iniciales en cinco categorías: criaturas, jefes y élites, mundos y biomas, compañeros y habilidades.
+- Filtros por categoría y búsqueda de texto en títulos, descripciones y etiquetas.
+- Cada entrada muestra su estado editorial: base aprobada, idea registrada o diseño registrado.
+- Marcas de Ceniza es el único reino presentado como piloto aprobado para el primer vertical slice.
+- El resto de criaturas, jefes, compañeros, sistemas ambientales y habilidades se presenta como ideas de desarrollo, no como contenido final.
+- No se redacta lore individual ni se publican diseños como canónicos antes de completar la historia principal y revisar las entradas.
+- La idea de Levitar conserva su criterio registrado: se desbloquea en el árbol de habilidades y solo funciona en zonas señalizadas, incluso después de desbloquearla.
+
+Para añadir o corregir entradas, editar `data/encyclopedia.json`. Mantener los campos `id`, `category`, `type`, `status`, `statusKind`, `title`, `summary` y `terms`; los valores de `statusKind` admitidos son `approved`, `idea`, `design` y `pending`.
