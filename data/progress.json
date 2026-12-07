@@ -98,7 +98,8 @@
       "percent": 11,
       "status": "H01 cerrada · H02 activa",
       "kind": "progress",
-      "description": "Un hito de nueve está cerrado. El 11% mide hitos, no el porcentaje global del videojuego."
+      "description": "Un hito de nueve está cerrado. El 11% mide hitos, no el porcentaje global del videojuego.",
+      "percentMeaning": "de hitos cerrados"
     },
     {
       "title": "Reglas de logros",
@@ -106,7 +107,8 @@
       "percent": 62,
       "status": "Validación histórica R42",
       "kind": "review",
-      "description": "74 reglas estaban validadas en la base histórica. La candidata actual programa 80/120, pero todavía no ha sido aceptada."
+      "description": "74 reglas estaban validadas en la base histórica. La candidata actual programa 80/120, pero todavía no ha sido aceptada.",
+      "percentMeaning": "de reglas validadas históricamente"
     },
     {
       "title": "Recursos visuales",
@@ -114,7 +116,8 @@
       "percent": 9,
       "status": "Provisionales · 0 definitivos",
       "kind": "review",
-      "description": "30 recursos provisionales: 5 equipables y 25 de laboratorio. No equivalen a 30 recursos aprobados para el juego."
+      "description": "30 recursos provisionales: 5 equipables y 25 de laboratorio. No equivalen a 30 recursos aprobados para el juego.",
+      "percentMeaning": "de recursos provisionales, no aprobados"
     },
     {
       "title": "Persistencia G03",
@@ -122,7 +125,8 @@
       "percent": 100,
       "status": "Comprobaciones locales",
       "kind": "progress",
-      "description": "70 comprobaciones locales y 3.455 aserciones contadas, sin fallos. G03 fue aceptada excepcionalmente para continuar H02; CI remota, exportaciones y pruebas físicas siguen pendientes."
+      "description": "70 comprobaciones locales y 3.455 aserciones contadas, sin fallos. G03 fue aceptada excepcionalmente para continuar H02; CI remota, exportaciones y pruebas físicas siguen pendientes.",
+      "percentMeaning": "de comprobaciones locales superadas"
     },
     {
       "title": "M01 · reglas seleccionadas",
@@ -130,7 +134,8 @@
       "percent": 0,
       "status": "Pruebas de motor pendientes",
       "kind": "blocked",
-      "description": "Seis reglas están preparadas en la candidata. Sus pruebas no se han ejecutado; el secreto y el objeto destructible aún necesitan interacción física."
+      "description": "Seis reglas están preparadas en la candidata. Sus pruebas no se han ejecutado; el secreto y el objeto destructible aún necesitan interacción física.",
+      "percentMeaning": "de reglas con prueba de motor superada"
     },
     {
       "title": "Catálogo auténtico de armas",
@@ -138,7 +143,8 @@
       "percent": 0,
       "status": "C02 bloqueada",
       "kind": "blocked",
-      "description": "Los bytes de los paquetes originales y la referencia M3-I no están disponibles en GitHub. No se inventan IDs ni se cuentan recursos provisionales como auténticos."
+      "description": "Los bytes de los paquetes originales y la referencia M3-I no están disponibles en GitHub. No se inventan IDs ni se cuentan recursos provisionales como auténticos.",
+      "percentMeaning": "de IDs auténticos verificados"
     }
   ]
 }
