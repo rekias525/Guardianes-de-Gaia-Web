@@ -233,3 +233,99 @@ async function loadEncyclopedia(){
   }
 }
 loadEncyclopedia();
+
+
+
+async function loadDevelopmentDiary(){
+  const overview=document.querySelector("#devlog-overview");
+  const workstreamsRoot=document.querySelector("#devlog-workstreams");
+  const entriesRoot=document.querySelector("#devlog-entries");
+  const timelineRoot=document.querySelector("#devlog-timeline");
+  if(!overview||!workstreamsRoot||!entriesRoot||!timelineRoot)return;
+  const make=(tag,className,text)=>{
+    const node=document.createElement(tag);
+    if(className)node.className=className;
+    if(text!==undefined)node.textContent=text;
+    return node;
+  };
+  const safeKind=value=>["accepted","active","review","blocked","planned","done","current"].includes(value)?value:"review";
+  try{
+    const response=await fetch(new URL("data/devlog.json",document.baseURI),{cache:"no-store"});
+    if(!response.ok)throw new Error("No se pudo leer el diario");
+    const data=await response.json();
+    const phase=data.phase||{};
+    const base=data.base||{};
+    const target=data.target||{};
+    overview.replaceChildren();
+    const main=make("article","devlog-overview-main");
+    const top=make("div","devlog-overview-top");
+    top.append(make("span","","FASE ACTUAL"));
+    top.append(make("span","devlog-state active",(phase.code||"")+" · "+(phase.status||"En curso").toUpperCase()));
+    main.append(top);
+    main.append(make("h3","",phase.title||"Fase actual"));
+    main.append(make("p","",phase.summary||"Sin descripción disponible."));
+    const scope=make("div","devlog-scope");
+    (Array.isArray(data.scope)?data.scope:[]).forEach(item=>scope.append(make("span","",item)));
+    main.append(scope);
+    const side=make("article","devlog-overview-side");
+    const baseBlock=make("div","");
+    baseBlock.append(make("small","","BASE ESTABLE"));
+    baseBlock.append(make("strong","",base.name||"—"));
+    baseBlock.append(make("p","",base.status||"Estado no indicado"));
+    baseBlock.append(make("p","devlog-base-note",base.summary||""));
+    side.append(baseBlock);
+    const targetBlock=make("div","devlog-target");
+    targetBlock.append(make("small","",target.status||"OBJETIVO DE PLANIFICACIÓN"));
+    targetBlock.append(make("strong","",target.date||"—"));
+    targetBlock.append(make("span","",target.summary||""));
+    side.append(targetBlock);
+    overview.append(main,side);
+
+    workstreamsRoot.replaceChildren();
+    (Array.isArray(data.workstreams)?data.workstreams:[]).forEach(item=>{
+      const card=make("article","devlog-work-card");
+      const topRow=make("div","devlog-work-top");
+      topRow.append(make("span","devlog-work-code",item.code||""));
+      topRow.append(make("span","devlog-state "+safeKind(item.kind),item.status||"Estado no indicado"));
+      card.append(topRow);
+      card.append(make("h4","",item.title||"Entrega"));
+      card.append(make("p","",item.summary||"Sin detalle disponible."));
+      workstreamsRoot.append(card);
+    });
+    if(!workstreamsRoot.childElementCount)workstreamsRoot.append(make("p","devlog-loading","No hay entregas registradas."));
+
+    entriesRoot.replaceChildren();
+    (Array.isArray(data.entries)?data.entries:[]).forEach(item=>{
+      const card=make("article","devlog-entry");
+      const meta=make("div","devlog-entry-meta");
+      meta.append(make("span","",item.date||""));
+      meta.append(make("span","",item.tag||"ACTUALIZACIÓN"));
+      card.append(meta);
+      card.append(make("h4","",item.title||"Actualización"));
+      card.append(make("p","",item.summary||""));
+      entriesRoot.append(card);
+    });
+    if(!entriesRoot.childElementCount)entriesRoot.append(make("p","devlog-loading","No hay actualizaciones registradas."));
+
+    timelineRoot.replaceChildren();
+    (Array.isArray(data.milestones)?data.milestones:[]).forEach(item=>{
+      const kind=safeKind(item.kind);
+      const className=kind==="done"?"completed":kind==="current"?"current":"planned";
+      const card=make("div","timeline-item "+className);
+      card.append(make("span","timeline-dot"));
+      card.append(make("div","timeline-meta",(item.code||"")+" · "+(item.date||"")));
+      card.append(make("h3","",item.title||"Hito"));
+      card.append(make("p","",item.description||""));
+      const status=make("span","state "+(kind==="planned"?"muted":kind==="done"?"done":""),item.status||"Estado no indicado");
+      card.append(status);
+      timelineRoot.append(card);
+    });
+    if(!timelineRoot.childElementCount)timelineRoot.append(make("p","devlog-loading","No hay hitos registrados."));
+    const updated=document.querySelector("#devlog-updated");
+    if(updated)updated.textContent=data.updatedAt||"Sin fecha";
+  }catch(error){
+    workstreamsRoot.replaceChildren(make("p","devlog-loading","No se ha podido cargar el estado de las entregas. La cronología básica sigue disponible."));
+    entriesRoot.replaceChildren(make("p","devlog-loading","Las actualizaciones no están disponibles en este momento."));
+  }
+}
+loadDevelopmentDiary();
