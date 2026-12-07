@@ -1,1 +1,75 @@
 const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.nav');toggle?.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú')});nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle?.setAttribute('aria-expanded','false')}));
+
+async function loadDevelopmentDashboard(){
+  const departmentsRoot=document.querySelector("#department-grid");
+  const indicatorsRoot=document.querySelector("#indicator-grid");
+  if(!departmentsRoot||!indicatorsRoot)return;
+  const make=(tag,className,text)=>{
+    const node=document.createElement(tag);
+    if(className)node.className=className;
+    if(text!==undefined)node.textContent=text;
+    return node;
+  };
+  const safeKind=value=>["progress","review","blocked","planning"].includes(value)?value:"planning";
+  const addBar=(parent,percent,label)=>{
+    const track=make("div","dashboard-track");
+    track.setAttribute("role","progressbar");
+    track.setAttribute("aria-label",label);
+    track.setAttribute("aria-valuemin","0");
+    track.setAttribute("aria-valuemax","100");
+    track.setAttribute("aria-valuenow",String(Math.max(0,Math.min(100,percent))));
+    const fill=make("span","dashboard-fill");
+    fill.style.width=Math.max(0,Math.min(100,percent))+"%";
+    track.append(fill);
+    parent.append(track);
+  };
+  try{
+    const response=await fetch(new URL("data/progress.json",document.baseURI),{cache:"no-store"});
+    if(!response.ok)throw new Error("No se pudo leer el archivo de progreso");
+    const data=await response.json();
+    departmentsRoot.replaceChildren();
+    indicatorsRoot.replaceChildren();
+    const method=document.querySelector("#department-method");
+    if(method)method.textContent=data.methodology||"";
+    const updated=document.querySelector("#dashboard-updated");
+    if(updated)updated.textContent=data.updatedAt||"Sin fecha";
+    (data.departments||[]).forEach(item=>{
+      const card=make("article","department-card");
+      const top=make("div","department-top");
+      top.append(make("span","department-code",item.code||""));
+      top.append(make("span","dashboard-state "+safeKind(item.kind),item.status||"Estado no indicado"));
+      card.append(top);
+      card.append(make("h3","",item.name||"Departamento"));
+      const metric=make("div","department-metric");
+      metric.append(make("strong","",String(item.percent??0)+"%"));
+      metric.append(make("span","",String(item.accepted??0)+" de "+String(item.total??0)+" tareas aceptadas"));
+      card.append(metric);
+      addBar(card,item.percent||0,"Tareas aceptadas de "+(item.name||"departamento"));
+      card.append(make("p","department-summary",item.summary||"Sin detalle disponible."));
+      if(item.url){
+        const link=make("a","department-link","Consultar entrega ↗");
+        link.href=item.url;
+        link.target="_blank";
+        link.rel="noopener noreferrer";
+        card.append(link);
+      }
+      departmentsRoot.append(card);
+    });
+    (data.indicators||[]).forEach(item=>{
+      const card=make("article","indicator-card");
+      const top=make("div","indicator-top");
+      top.append(make("span","dashboard-state "+safeKind(item.kind),item.status||"Estado"));
+      card.append(top);
+      card.append(make("h3","",item.title||"Indicador"));
+      card.append(make("strong","indicator-value",item.value||"—"));
+      addBar(card,item.percent||0,"Porcentaje medido: "+(item.percent||0)+"% para "+(item.title||"indicador"));
+      card.append(make("p","indicator-description",item.description||""));
+      card.append(make("span","indicator-percent",String(item.percent??0)+"% del indicador descrito"));
+      indicatorsRoot.append(card);
+    });
+  }catch(error){
+    departmentsRoot.replaceChildren(make("p","dashboard-error","No se ha podido cargar el estado actualizado. Consulta la hoja de ruta general."));
+    indicatorsRoot.replaceChildren(make("p","dashboard-error","Los indicadores no están disponibles en este momento."));
+  }
+}
+loadDevelopmentDashboard();
