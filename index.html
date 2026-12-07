@@ -24,7 +24,7 @@
     </a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">☰</button>
     <nav id="nav" class="nav">
-      <a href="#juego">El juego</a><a href="#progreso">Progreso</a><a href="#departamentos">Equipos</a><a href="#sistemas">Sistemas</a><a href="#futuro">Futuro</a><a href="#noticias">Noticias</a><a href="#universo">Universo</a><a href="#desarrollo">Diario</a><a href="#galeria">Galería</a><a href="#preguntas">FAQ</a><a class="nav-cta" href="#seguimiento">Seguir el proyecto</a>
+      <a href="#juego">El juego</a><a href="#progreso">Progreso</a><a href="#departamentos">Equipos</a><a href="#sistemas">Sistemas</a><a href="#futuro">Futuro</a><a href="#noticias">Noticias</a><a href="#universo">Universo</a><a href="#enciclopedia">Enciclopedia</a><a href="#desarrollo">Diario</a><a href="#galeria">Galería</a><a href="#preguntas">FAQ</a><a class="nav-cta" href="#seguimiento">Seguir el proyecto</a>
     </nav>
   </header>
   <main>
@@ -103,16 +103,28 @@
       <p class="disclaimer">La hoja de ruta refleja el Plan Maestro R47. Las etapas futuras son objetivos de planificación, no fechas prometidas ni funcionalidades ya disponibles. Su alcance puede ajustarse tras las validaciones.</p>
     </section>
     <section class="feature-band" id="universo">
-      <div class="feature-image"></div><div class="feature-copy"><div class="section-kicker">07 / EL UNIVERSO</div><h2>Tierras por conocer.<br><em>Historias por revelar.</em></h2><p>Reinos, biomas, mazmorras y criaturas forman parte de un universo que irá tomando forma durante el desarrollo. Compartiremos únicamente contenido aprobado para su publicación.</p><a class="line-link" href="#seguimiento">Conoce la evolución <span>→</span></a></div>
+      <div class="feature-image"></div><div class="feature-copy"><div class="section-kicker">07 / EL UNIVERSO</div><h2>Tierras por conocer.<br><em>Historias por revelar.</em></h2><p>Reinos, biomas, mazmorras y criaturas forman parte de un universo que irá tomando forma durante el desarrollo. Compartiremos únicamente contenido aprobado para su publicación.</p><a class="line-link" href="#enciclopedia">Explorar la enciclopedia <span>→</span></a></div>
+    </section>
+    <section class="section encyclopedia" id="enciclopedia">
+      <div class="section-head"><div><div class="section-kicker">08 / ENCICLOPEDIA DE GAIA</div><h2>Un universo de <em>posibilidades.</em></h2></div><span class="section-aside">CÓDICE EN DESARROLLO</span></div>
+      <p class="encyclopedia-intro">Un archivo vivo de criaturas, regiones, compañeros y habilidades que forman parte de las ideas de Guardianes de Gaia. Explora las entradas y descubre cómo va tomando forma el mundo.</p>
+      <div class="encyclopedia-notice"><span class="encyclopedia-notice-mark">✧</span><p><strong>Una enciclopedia en construcción.</strong> Las entradas marcadas como ideas registradas son conceptos compartidos durante el desarrollo, no contenido definitivo. La historia de cada criatura se escribirá cuando la historia principal esté terminada. Solo Marcas de Ceniza aparece como reino piloto aprobado.</p></div>
+      <div class="encyclopedia-toolbar">
+        <label class="encyclopedia-search"><span>BUSCAR EN LA ENCICLOPEDIA</span><input id="encyclopedia-search" type="search" placeholder="Buscar criaturas, reinos, habilidades..." autocomplete="off"></label>
+        <div class="encyclopedia-filter-wrap"><span class="encyclopedia-filter-label">EXPLORAR POR CATEGORÍA</span><div class="encyclopedia-filters" id="encyclopedia-filters" role="group" aria-label="Filtrar entradas de la enciclopedia"></div></div>
+      </div>
+      <p class="encyclopedia-count" id="encyclopedia-count" aria-live="polite">Cargando las entradas...</p>
+      <div class="encyclopedia-grid" id="encyclopedia-grid"><p class="encyclopedia-loading">El códice se está abriendo...</p></div>
+      <div class="encyclopedia-footer"><span>✦</span> El contenido puede cambiar a medida que se revisen y aprueben nuevas decisiones de diseño.</div>
     </section>
     <section class="section news" id="noticias">
-      <div class="section-head"><div><div class="section-kicker">08 / COMUNICACIÓN OFICIAL</div><h2>Noticias y <em>anuncios.</em></h2></div><span class="section-aside">NOVEDADES DEL PROYECTO</span></div>
+      <div class="section-head"><div><div class="section-kicker">09 / COMUNICACIÓN OFICIAL</div><h2>Noticias y <em>anuncios.</em></h2></div><span class="section-aside">NOVEDADES DEL PROYECTO</span></div>
       <article class="news-card"><div class="news-date"><b>07</b><span>DIC · 2026</span></div><div class="news-body"><span class="tag">MATERIAL VISUAL · GALERÍA ABIERTA</span><h3>La galería reúne los primeros recursos originales</h3><p>Ya puedes consultar atlas de Darien, comparativas de armas y vistas técnicas candidatas de Marcas de Ceniza. Cada material está identificado por su estado: aceptado visualmente, provisional o candidato. No son capturas de gameplay ni contenido final.</p></div><span class="news-arrow">↗</span></article>\n      <article class="news-card"><div class="news-date"><b>07</b><span>DIC · 2026</span></div><div class="news-body"><span class="tag">DESARROLLO · NUEVO PANEL PÚBLICO</span><h3>Ya puedes consultar el avance de cada departamento</h3><p>Incorporamos un panel de seguimiento con el estado del backlog, indicadores técnicos y cifras verificables de sistemas como logros, recursos visuales y persistencia. Los porcentajes distinguen tareas aceptadas, trabajo provisional y pruebas realizadas para no confundir preparación con contenido terminado.</p></div><span class="news-arrow">↗</span></article>
       <article class="news-card"><div class="news-date"><b>07</b><span>DIC · 2026</span></div><div class="news-body"><span class="tag">WEB OFICIAL · PRIMERA PUBLICACIÓN</span><h3>La web oficial de Guardianes de Gaia ya está en línea</h3><p>Estrenamos este espacio público para reunir información del juego, noticias y avances confirmados. La página crecerá con nuevos contenidos a medida que avance el desarrollo, manteniendo separada la información pública de la documentación interna.</p></div><span class="news-arrow">↗</span></article>
       <p class="disclaimer">Las fechas y estados reflejan la información confirmada disponible. No se anuncian fechas de lanzamiento hasta que estén aprobadas.</p>
     </section>
     <section class="progress section" id="desarrollo">
-      <div class="section-head"><div><div class="section-kicker">09 / DIARIO DE DESARROLLO</div><h2>El camino <em>hasta Gaia.</em></h2></div><span class="section-aside">PROGRESO TRANSPARENTE</span></div>
+      <div class="section-head"><div><div class="section-kicker">10 / DIARIO DE DESARROLLO</div><h2>El camino <em>hasta Gaia.</em></h2></div><span class="section-aside">PROGRESO TRANSPARENTE</span></div>
       <div class="timeline">
         <div class="timeline-item completed"><span class="timeline-dot"></span><div class="timeline-meta">H01 · CERRADA · 04 DIC 2026</div><h3>Orden y recuperación</h3><p>Revisión documental, recuperación de recursos disponibles y fijación de R42 como base estable validada.</p><span class="state done">COMPLETADO</span></div>
         <div class="timeline-item current"><span class="timeline-dot"></span><div class="timeline-meta">H02 · FASE ACTUAL</div><h3>Unificación del videojuego</h3><p>Revisión e integración secuencial de las entregas de los departamentos. Algunas candidatas siguen pendientes de pruebas y aceptación.</p><span class="state">EN CURSO</span></div>
@@ -122,7 +134,7 @@
     </section>
     <section class="world-strip"><div><div class="section-kicker">UN PRIMER HORIZONTE</div><h2>Marcas de <em>Ceniza.</em></h2><p>Reino piloto aprobado como base documental del primer vertical slice: un mundo jugable, cinco mapas principales y una escena de jefe. Su integración todavía depende de las validaciones del proyecto.</p></div><div class="world-seal"><img src="assets/rune.svg" alt="" width="110" height="110"><span>REINO PILOTO</span></div></section>
     <section class="section gallery" id="galeria">
-      <div class="section-head"><div><div class="section-kicker">10 / MATERIAL VISUAL</div><h2>Una mirada al <em>proyecto.</em></h2></div><span class="section-aside">ARCHIVO VISUAL EN EVOLUCIÓN</span></div>
+      <div class="section-head"><div><div class="section-kicker">11 / MATERIAL VISUAL</div><h2>Una mirada al <em>proyecto.</em></h2></div><span class="section-aside">ARCHIVO VISUAL EN EVOLUCIÓN</span></div>
       <p class="gallery-intro">Una selección de recursos recuperados del desarrollo. Cada pieza indica su estado real: aceptada visualmente, provisional o candidata. Las vistas técnicas no son capturas de gameplay y no representan contenido final.</p>
 
       <div class="gallery-group">
@@ -179,12 +191,13 @@
       <p class="gallery-footer-note">Los enlaces de las imágenes abren el recurso original en GitHub. Las referencias están fijadas a commits concretos para mantener la procedencia de cada material.</p>
     </section>
     <section class="faq section" id="preguntas">
-      <div class="section-head"><div><div class="section-kicker">11 / PREGUNTAS FRECUENTES</div><h2>Lo que conviene <em>saber.</em></h2></div><span class="section-aside">INFORMACIÓN DEL PROYECTO</span></div>
+      <div class="section-head"><div><div class="section-kicker">12 / PREGUNTAS FRECUENTES</div><h2>Lo que conviene <em>saber.</em></h2></div><span class="section-aside">INFORMACIÓN DEL PROYECTO</span></div>
       <div class="faq-list">
         <details><summary>¿Guardianes de Gaia es un juego comercial?</summary><p>No. Es un proyecto privado creado para disfrutarlo con amigos. Esta web es pública para compartir información sobre su desarrollo, pero eso no convierte al juego en un producto comercial.</p></details>
         <details><summary>¿Puedo descargar o jugar al videojuego ahora?</summary><p>Por el momento no hay una descarga pública disponible. Si se preparan versiones de prueba, se valorará compartirlas de forma privada con las personas invitadas.</p></details>
         <details><summary>¿Cuándo estará terminado?</summary><p>Todavía no hay una fecha de lanzamiento confirmada. Publicaremos fechas únicamente cuando exista una planificación suficientemente validada.</p></details>
         <details><summary>¿Qué puedo encontrar en esta web?</summary><p>Noticias, información general del universo, características del proyecto y avances de desarrollo que hayan sido revisados para su publicación.</p></details>
+        <details><summary>¿Las criaturas y sus historias ya son definitivas?</summary><p>No. La enciclopedia reúne ideas y conceptos de diseño. Las historias individuales se desarrollarán cuando la historia principal esté terminada y cada contenido haya sido revisado para su publicación.</p></details>
         <details><summary>¿El contenido de la web representa todo lo que tendrá el juego?</summary><p>No necesariamente. La web muestra una selección de información aprobada y puede no incluir ideas, pruebas o sistemas que todavía estén en fase de diseño.</p></details>
       </div>
     </section>
