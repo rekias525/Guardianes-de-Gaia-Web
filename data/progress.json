@@ -1,0 +1,144 @@
+{
+  "updatedAt": "7 de diciembre de 2026",
+  "methodology": "Porcentaje departamental = tareas del backlog R47 aceptadas ÷ tareas asignadas a ese departamento. Las tareas compartidas aparecen en cada departamento responsable. No se pondera por esfuerzo ni por tamaño: este dato mide cierre del backlog, no cuánto trabajo ha realizado cada equipo. Una entrega en borrador, una prueba preparada o una función provisional no cuenta como aceptada.",
+  "departments": [
+    {
+      "name": "Dirección General",
+      "code": "GEN",
+      "accepted": 4,
+      "total": 16,
+      "percent": 25,
+      "status": "H02 en coordinación",
+      "kind": "progress",
+      "summary": "G01, G02 y D01 aceptadas; G03 aceptada excepcionalmente para continuar H02. La integración común y la regresión siguen pendientes.",
+      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/89"
+    },
+    {
+      "name": "Mecánicas",
+      "code": "MEC",
+      "accepted": 0,
+      "total": 10,
+      "percent": 0,
+      "status": "M01 en revisión",
+      "kind": "review",
+      "summary": "La reconciliación selectiva de seis logros está en PR #106. Código y pruebas preparados, pero las pruebas no se han ejecutado y faltan dos interacciones físicas.",
+      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/106"
+    },
+    {
+      "name": "Combate",
+      "code": "COM",
+      "accepted": 0,
+      "total": 7,
+      "percent": 0,
+      "status": "C01 candidata · C02 bloqueada",
+      "kind": "blocked",
+      "summary": "C01 está preparada como entrega acumulada y sigue pendiente de integración. El catálogo auténtico de 350 armas no está disponible; no se certifica el balance final.",
+      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/101"
+    },
+    {
+      "name": "Mundos",
+      "code": "MUN",
+      "accepted": 0,
+      "total": 7,
+      "percent": 0,
+      "status": "W01 en revisión",
+      "kind": "review",
+      "summary": "Hay 15 mapas grandes candidatos y una arena técnica. La combinación todavía no tiene certificación de motor ni aceptación de integración.",
+      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/97"
+    },
+    {
+      "name": "Visual 1",
+      "code": "VIS 1",
+      "accepted": 0,
+      "total": 2,
+      "percent": 0,
+      "status": "V01 candidata",
+      "kind": "review",
+      "summary": "La entrega conserva recursos provisionales y documentación. No hay aprobaciones definitivas de los recursos del catálogo.",
+      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/105"
+    },
+    {
+      "name": "Visual 2",
+      "code": "VIS 2",
+      "accepted": 0,
+      "total": 4,
+      "percent": 0,
+      "status": "V02 en desarrollo",
+      "kind": "progress",
+      "summary": "Recuperación reproducible de fuentes y atlas documentada. Los sprites, locomoción y sockets de los cuatro guardianes aún requieren integración y pruebas.",
+      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/100"
+    },
+    {
+      "name": "Visual Móvil",
+      "code": "UX",
+      "accepted": 0,
+      "total": 2,
+      "percent": 0,
+      "status": "U01 en revisión",
+      "kind": "review",
+      "summary": "La entrega UX acumulada incluye navegación, HUD, guardados y taller, pero sigue en borrador y sin regresión aceptada.",
+      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/98"
+    },
+    {
+      "name": "General Móvil",
+      "code": "GM",
+      "accepted": 0,
+      "total": 5,
+      "percent": 0,
+      "status": "Preparación documental",
+      "kind": "planning",
+      "summary": "PR #104 conserva el inventario y los criterios. Los recorridos de Roguelite, Coliseo y Panteón dependen de la base común G04.",
+      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/104"
+    }
+  ],
+  "indicators": [
+    {
+      "title": "Plan Maestro R47",
+      "value": "1 / 9",
+      "percent": 11,
+      "status": "H01 cerrada · H02 activa",
+      "kind": "progress",
+      "description": "Un hito de nueve está cerrado. El 11% mide hitos, no el porcentaje global del videojuego."
+    },
+    {
+      "title": "Reglas de logros",
+      "value": "74 / 120",
+      "percent": 62,
+      "status": "Validación histórica R42",
+      "kind": "review",
+      "description": "74 reglas estaban validadas en la base histórica. La candidata actual programa 80/120, pero todavía no ha sido aceptada."
+    },
+    {
+      "title": "Recursos visuales",
+      "value": "30 / 350",
+      "percent": 9,
+      "status": "Provisionales · 0 definitivos",
+      "kind": "review",
+      "description": "30 recursos provisionales: 5 equipables y 25 de laboratorio. No equivalen a 30 recursos aprobados para el juego."
+    },
+    {
+      "title": "Persistencia G03",
+      "value": "70 / 70",
+      "percent": 100,
+      "status": "Comprobaciones locales",
+      "kind": "progress",
+      "description": "70 comprobaciones locales y 3.455 aserciones contadas, sin fallos. G03 fue aceptada excepcionalmente para continuar H02; CI remota, exportaciones y pruebas físicas siguen pendientes."
+    },
+    {
+      "title": "M01 · reglas seleccionadas",
+      "value": "0 / 6",
+      "percent": 0,
+      "status": "Pruebas de motor pendientes",
+      "kind": "blocked",
+      "description": "Seis reglas están preparadas en la candidata. Sus pruebas no se han ejecutado; el secreto y el objeto destructible aún necesitan interacción física."
+    },
+    {
+      "title": "Catálogo auténtico de armas",
+      "value": "0 / 350",
+      "percent": 0,
+      "status": "C02 bloqueada",
+      "kind": "blocked",
+      "description": "Los bytes de los paquetes originales y la referencia M3-I no están disponibles en GitHub. No se inventan IDs ni se cuentan recursos provisionales como auténticos."
+    }
+  ]
+}
