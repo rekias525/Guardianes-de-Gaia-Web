@@ -47,6 +47,39 @@
 .roadmap-card h3{font:500 18px var(--serif);margin:18px 0 9px;color:var(--cream)}
 .roadmap-card p{font-size:11px;color:#aeb9af;margin:0}
 .timeline-item.completed .timeline-dot{background:#78977d;border-color:#a9c5a5;box-shadow:0 0 12px #78977d66}
-@media(min-width:851px) and (max-width:1120px){.menu-toggle{display:block}.nav{display:none;position:absolute;top:84px;left:0;right:0;background:#111b17;padding:18px 6.5% 25px;flex-direction:column;align-items:stretch;gap:15px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.nav .nav-cta{text-align:center}}
+@media(min-width:851px) and (max-width:1350px){.menu-toggle{display:block}.nav{display:none;position:absolute;top:84px;left:0;right:0;background:#111b17;padding:18px 6.5% 25px;flex-direction:column;align-items:stretch;gap:15px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.nav .nav-cta{text-align:center}}
 @media(max-width:850px){.progress-overview{grid-template-columns:1fr;gap:20px;padding:22px}.progress-number{border-right:0;border-bottom:1px solid var(--line);padding:0 0 18px}.progress-number strong{font-size:58px}.progress-status-grid{grid-template-columns:1fr}.progress-status-grid article{padding:13px}.roadmap-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.progress-label{font-size:10px}.progress-label strong{white-space:nowrap}.roadmap-grid{grid-template-columns:1fr}.roadmap-card{padding:20px}.roadmap-card h3{font-size:16px}}
+
+/* Department and system evidence dashboards */
+.department-dashboard{background:#141f1a}
+.system-dashboard{background:#101916}
+.dashboard-intro{max-width:850px;margin:-20px 0 30px;color:#b1bdb2;font-size:12px}
+.department-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.department-card,.indicator-card{min-width:0;padding:20px;background:linear-gradient(145deg,#1b2b23,#14201b);border:1px solid var(--line)}
+.department-top,.indicator-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:25px}
+.department-code{font:600 10px var(--serif);letter-spacing:1.6px;color:var(--gold)}
+.dashboard-state{display:inline-block;padding:4px 7px;border:1px solid #536253;color:#aab8aa;font-size:8px;line-height:1.35;letter-spacing:.5px}
+.dashboard-state.progress{border-color:#6b8a6e;color:#b5cbb0}
+.dashboard-state.review{border-color:#8b7650;color:#d4bd88}
+.dashboard-state.blocked{border-color:#8b5e51;color:#d7a99a}
+.dashboard-state.planning{border-color:#52605a;color:#a0aba1}
+.department-card h3,.indicator-card h3{font:500 17px var(--serif);margin:16px 0 12px;color:var(--cream)}
+.department-metric{display:flex;align-items:baseline;gap:9px;margin-bottom:10px}
+.department-metric strong{font:600 30px/1 var(--serif);color:var(--gold)}
+.department-metric span{font-size:9px;color:#9eaa9f}
+.dashboard-track{height:7px;overflow:hidden;border-radius:20px;background:#35453a}
+.dashboard-fill{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#78977d,#d0b274);transition:width .3s ease}
+.department-summary,.indicator-description{font-size:10px;line-height:1.7;color:#aeb9af;margin:14px 0}
+.department-link{display:inline-block;margin-top:3px;color:var(--gold);font-size:9px;text-decoration:none;border-bottom:1px solid #786744;padding-bottom:3px}
+.department-link:hover{color:#ead49f}
+.dashboard-method{max-width:1000px;margin:22px 0 0;padding:15px 17px;border-left:2px solid #927b4f;background:#101914;color:#9eaa9f;font-size:10px;line-height:1.8}
+.dashboard-updated{margin:12px 0 0;color:#849287;font-size:9px;letter-spacing:.5px}
+.indicator-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.indicator-card h3{margin:14px 0 8px;font-size:16px}
+.indicator-value{display:block;margin:4px 0 12px;color:var(--gold);font:600 30px/1.2 var(--serif)}
+.indicator-percent{display:block;margin-top:9px;color:#849287;font-size:8px;letter-spacing:.8px;text-transform:uppercase}
+.dashboard-loading,.dashboard-error{grid-column:1/-1;padding:20px;border:1px dashed #536253;color:#aeb9af;font-size:11px}
+.dashboard-error{color:#d7a99a;border-color:#8b5e51}
+@media(max-width:1100px){.department-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.indicator-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.department-grid,.indicator-grid{grid-template-columns:1fr}.department-card,.indicator-card{padding:18px}.department-card h3{font-size:16px}.dashboard-intro{font-size:11px;margin-top:-12px}.department-metric strong,.indicator-value{font-size:27px}}
