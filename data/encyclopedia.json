@@ -16,7 +16,7 @@
       "status": "Base aprobada",
       "statusKind": "approved",
       "title": "Marcas de Ceniza",
-      "summary": "Reino piloto del primer vertical slice. Su estructura es Reino → varios Mundos → varios Niveles por Mundo, con desbloqueo progresivo entre mundos. El inventario contiene 15 mapas grandes candidatos y una arena técnica de jefe; su clasificación y validación siguen pendientes. No existe un límite fijo de cinco mapas.",
+      "summary": "Reino piloto del primer vertical slice. Su estructura es Reino → varios Mundos → varios Niveles por Mundo, con desbloqueo progresivo entre mundos. El inventario contiene 15 mapas grandes candidatos y una arena técnica de jefe. Se estudia una distribución de tres mundos con cinco niveles candidatos cada uno, todavía pendiente de validación y sin asignación definitiva de mapas.",
       "terms": [
         "Reino piloto",
         "Expedición",
@@ -43,6 +43,10 @@
           {
             "label": "Clasificación pendiente",
             "value": "El número exacto de mundos y niveles y su recorrido se decidirán a partir del inventario real y de una propuesta de Mundos. Un mapa o escena no equivale automáticamente a un mundo ni a un nivel."
+          },
+          {
+            "label": "Propuesta de distribución en estudio",
+            "value": "Se contempla una distribución candidata de tres mundos con cinco niveles cada uno. No está aprobada ni asigna todavía los 15 mapas a niveles concretos; Mundos debe validarla."
           }
         ],
         "pending": [
@@ -51,7 +55,8 @@
           "Proponer y validar un recorrido compacto y la conectividad entre niveles y mundos",
           "Validar las escenas candidatas en Godot, con sus encuentros, salidas y funcionamiento",
           "Revisar el arte y realizar pruebas físicas en Windows y Android",
-          "Historia y trasfondo del reino"
+          "Historia y trasfondo del reino",
+          "Validar la propuesta candidata de tres mundos con cinco niveles y asignar los mapas concretos solo después de revisar conectividad y recorrido"
         ],
         "related": [],
         "illustration": "Las vistas de galería son previews técnicos candidatos, no capturas de gameplay ni diseños finales aprobados."
