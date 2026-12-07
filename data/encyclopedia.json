@@ -247,9 +247,8 @@
       "title": "Tribus antiguas",
       "summary": "Pueblos y grupos ancestrales incluidos en el primer listado de criaturas. Su identidad y relación con la historia siguen pendientes.",
       "terms": [
-        "Tribus",
-        "Antiguas",
-        "Civilizaciones"
+        "Tribus antiguas",
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
@@ -557,12 +556,11 @@
       "type": "Bestiario · grupo",
       "status": "Idea registrada",
       "statusKind": "idea",
-      "title": "Gusanos y criaturas subterráneas",
+      "title": "Gusanos",
       "summary": "Criaturas incluidas en la lista inicial del bestiario. Su hábitat, comportamiento y variantes están por definir.",
       "terms": [
         "Gusanos",
-        "Subterráneo",
-        "Cavernas"
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
@@ -658,7 +656,7 @@
       "terms": [
         "Arañas",
         "Arácnidos",
-        "Cavernas"
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
@@ -688,9 +686,8 @@
       "title": "Flora hostil",
       "summary": "Flora hostil incluida en la lista inicial del bestiario. Sus especies, efectos y condiciones de aparición están por definir.",
       "terms": [
-        "Plantas",
-        "Entorno",
-        "Trampas naturales"
+        "Flora hostil",
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
@@ -722,7 +719,7 @@
       "terms": [
         "Demonios",
         "Bajo nivel",
-        "Variantes"
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
@@ -789,7 +786,6 @@
       "summary": "Druidas incluidos en la lista inicial del bestiario. Su diseño, habilidades y trasfondo están por definir.",
       "terms": [
         "Druidas",
-        "Naturaleza",
         "Bestiario"
       ],
       "dossier": {
@@ -820,9 +816,8 @@
       "title": "Guardianes ancestrales",
       "summary": "Una familia de criaturas propuesta para el universo. Su líder aparece también entre las ideas de jefes y minijefes.",
       "terms": [
-        "Guardianes",
-        "Ancestrales",
-        "Linaje"
+        "Guardianes ancestrales",
+        "Bestiario"
       ],
       "dossier": {
         "facts": [
@@ -862,7 +857,7 @@
       "summary": "Dragones propuestos como jefe o minijefe. Sus tipos, diseño y mecánicas de combate están por definir.",
       "terms": [
         "Dragones",
-        "Criatura colosal"
+        "Jefe o minijefe"
       ],
       "dossier": {
         "facts": [
@@ -893,7 +888,6 @@
       "summary": "Criatura propuesta como jefe o minijefe. Su escenario, habilidades y mecánicas de combate están por definir.",
       "terms": [
         "Kraken",
-        "Acuático",
         "Jefe o minijefe"
       ],
       "dossier": {
@@ -925,7 +919,6 @@
       "summary": "Criatura propuesta como jefe o minijefe. Su escenario, habilidades y mecánicas de combate están por definir.",
       "terms": [
         "Leviatán",
-        "Acuático",
         "Jefe o minijefe"
       ],
       "dossier": {
@@ -956,9 +949,8 @@
       "title": "Cthulhu",
       "summary": "Entidad propuesta como jefe o minijefe. Su diseño, escenario y mecánicas de combate están por definir.",
       "terms": [
-        "Entidad",
-        "Misterio",
-        "Jefe"
+        "Cthulhu",
+        "Jefe o minijefe"
       ],
       "dossier": {
         "facts": [
@@ -989,7 +981,7 @@
       "summary": "Criatura propuesta como jefe o minijefe. Su diseño, escenario y mecánicas de combate están por definir.",
       "terms": [
         "Minotauro",
-        "Laberinto"
+        "Jefe o minijefe"
       ],
       "dossier": {
         "facts": [
@@ -1021,7 +1013,7 @@
       "terms": [
         "Demonios",
         "Alto nivel",
-        "Élite"
+        "Jefe o minijefe"
       ],
       "dossier": {
         "facts": [
@@ -1056,9 +1048,8 @@
       "title": "Ciempiés gigantes",
       "summary": "Ciempiés gigantes propuestos como jefe o minijefe. Su diseño, escenario y mecánicas de combate están por definir.",
       "terms": [
-        "Ciempiés",
-        "Gigantes",
-        "Subterráneo"
+        "Ciempiés gigantes",
+        "Jefe o minijefe"
       ],
       "dossier": {
         "facts": [
@@ -1088,9 +1079,8 @@
       "title": "Gusanos gigantes",
       "summary": "Gusanos gigantes propuestos como jefe o minijefe. Su diseño, escenario y mecánicas de combate están por definir.",
       "terms": [
-        "Gusanos",
-        "Gigantes",
-        "Subterráneo"
+        "Gusanos gigantes",
+        "Jefe o minijefe"
       ],
       "dossier": {
         "facts": [
@@ -1121,7 +1111,7 @@
       "summary": "Altos elfos propuestos como jefe o minijefe. Su diseño, escenario y mecánicas de combate están por definir.",
       "terms": [
         "Altos elfos",
-        "Élite"
+        "Jefe o minijefe"
       ],
       "dossier": {
         "facts": [
@@ -1151,9 +1141,8 @@
       "title": "Cambiaformas",
       "summary": "Concepto de cambiaformas propuesto como jefe o minijefe. Su diseño y mecánicas están por definir.",
       "terms": [
-        "Transformación",
-        "Identidad",
-        "Jefe"
+        "Cambiaformas",
+        "Jefe o minijefe"
       ],
       "dossier": {
         "facts": [
@@ -1184,7 +1173,7 @@
       "summary": "Cíclope propuesto como jefe o minijefe. Su diseño, escenario y mecánicas de combate están por definir.",
       "terms": [
         "Cíclope",
-        "Gigante"
+        "Jefe o minijefe"
       ],
       "dossier": {
         "facts": [
@@ -1216,7 +1205,7 @@
       "terms": [
         "Guardianes ancestrales",
         "Líder",
-        "Jefe"
+        "Jefe o minijefe"
       ],
       "dossier": {
         "facts": [
