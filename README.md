@@ -5,7 +5,8 @@ Web pública informativa del proyecto privado Guardianes de Gaia 2D.
 ## Archivos
 - `index.html`: portada, noticias, progreso, hoja de ruta, universo y preguntas frecuentes.
 - `styles.css`: diseño adaptable para escritorio y móvil.
-- `script.js`: navegación móvil accesible.
+- `script.js`: navegación móvil y renderizado de los paneles de progreso.
+- `data/progress.json`: datos públicos del backlog por departamento e indicadores técnicos.
 - `assets/rune.svg`: símbolo mágico vectorial original.
 
 ## Progreso público
@@ -32,3 +33,22 @@ La sección pública resume H02–H09 del Plan Maestro R47. Los estados y objeti
 - No anunciar fechas de lanzamiento sin aprobación.
 - Revisar fechas, porcentajes y textos antes de cada publicación.
 - Mantener la web pública separada del repositorio privado del videojuego.
+
+## Paneles de progreso por departamento y sistema
+
+Los paneles se alimentan de `data/progress.json` y se actualizan editando ese archivo.
+
+### Porcentajes departamentales
+Se calculan como tareas del backlog R47 aceptadas ÷ tareas asignadas a ese departamento. Las tareas compartidas se contabilizan en cada departamento responsable. No se ponderan por esfuerzo, tamaño ni horas. Por tanto, miden cierre de tareas del backlog, no el porcentaje de trabajo realizado ni el porcentaje de videojuego terminado.
+
+Una tarea en borrador, candidata, en desarrollo o pendiente de pruebas no se cuenta como aceptada. Los estados especiales y las limitaciones se explican en cada tarjeta.
+
+### Indicadores de sistemas
+Cada cifra incluye su propio significado:
+- Hitos: hitos R47 cerrados de nueve.
+- Logros: validación histórica de reglas en R42, no certificación de la candidata actual.
+- Recursos visuales: recursos provisionales, no aprobaciones definitivas.
+- G03: tasa de comprobaciones locales superadas; no equivale a CI remota ni a finalización del sistema.
+- M01 y C02: trabajo preparado o bloqueado que aún no tiene validación de motor.
+
+No se deben sumar los porcentajes de tarjetas ni usarlos como porcentaje global del juego. La primera versión jugable sigue pendiente.
