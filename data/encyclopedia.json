@@ -16,7 +16,7 @@
       "status": "Base aprobada",
       "statusKind": "approved",
       "title": "Marcas de Ceniza",
-      "summary": "Reino elegido como primer vertical slice: una expedición de demostración con cinco mapas grandes y una escena de jefe. El recorrido fijo sirve como base para validar la experiencia jugable.",
+      "summary": "Reino piloto del primer vertical slice. Su estructura es Reino → varios Mundos → varios Niveles por Mundo, con desbloqueo progresivo entre mundos. El inventario contiene 15 mapas grandes candidatos y una arena técnica de jefe; su clasificación y validación siguen pendientes. No existe un límite fijo de cinco mapas.",
       "terms": [
         "Reino piloto",
         "Expedición",
@@ -26,29 +26,35 @@
         "facts": [
           {
             "label": "Clasificación",
-            "value": "Reino piloto del primer vertical slice."
+            "value": "Marcas de Ceniza es el reino piloto del primer vertical slice."
           },
           {
-            "label": "Estructura aprobada",
-            "value": "Cinco mapas grandes como niveles de expedición y una sexta escena dedicada al jefe."
+            "label": "Jerarquía aprobada",
+            "value": "Reino → Mundos → Niveles. Cada reino contiene varios mundos y cada mundo varios niveles o escenarios jugables. Completar los niveles requeridos de un mundo permite desbloquear el siguiente mundo del mismo reino."
           },
           {
-            "label": "Recorrido",
-            "value": "La ruta fija de demostración está aprobada como base del recorrido."
+            "label": "Inventario candidato",
+            "value": "La entrega M17 reúne 15 mapas grandes candidatos y una arena técnica de jefe. Son recursos candidatos, no contenido integrado ni escenas certificadas como jugables."
           },
           {
-            "label": "Mapas reservados",
-            "value": "Los otros diez mapas se conservan para futuras expediciones."
+            "label": "Alcance actualizado",
+            "value": "La antigua propuesta de cinco mapas más una escena de jefe queda sustituida como límite de alcance. Sus recursos se conservan; no se descarta ningún mapa por esta actualización."
+          },
+          {
+            "label": "Clasificación pendiente",
+            "value": "El número exacto de mundos y niveles y su recorrido se decidirán a partir del inventario real y de una propuesta de Mundos. Un mapa o escena no equivale automáticamente a un mundo ni a un nivel."
           }
         ],
         "pending": [
-          "Detalles de ambientación y encuentros de cada mapa",
-          "Diseño visual final de los mapas y de la escena del jefe",
-          "Integración y validación de la expedición jugable",
+          "Clasificar los 15 mapas candidatos y la arena técnica dentro de la jerarquía Reino → Mundos → Niveles",
+          "Definir el número real de mundos y niveles a partir de los recursos existentes",
+          "Proponer y validar un recorrido compacto y la conectividad entre niveles y mundos",
+          "Validar las escenas candidatas en Godot, con sus encuentros, salidas y funcionamiento",
+          "Revisar el arte y realizar pruebas físicas en Windows y Android",
           "Historia y trasfondo del reino"
         ],
         "related": [],
-        "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
+        "illustration": "Las vistas de galería son previews técnicos candidatos, no capturas de gameplay ni diseños finales aprobados."
       }
     },
     {
