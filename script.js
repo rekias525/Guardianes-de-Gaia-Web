@@ -64,7 +64,7 @@ async function loadDevelopmentDashboard(){
       card.append(make("strong","indicator-value",item.value||"—"));
       addBar(card,item.percent||0,"Porcentaje medido: "+(item.percent||0)+"% para "+(item.title||"indicador"));
       card.append(make("p","indicator-description",item.description||""));
-      card.append(make("span","indicator-percent",String(item.percent??0)+"% del indicador descrito"));
+      card.append(make("span","indicator-percent",String(item.percent??0)+"% "+(item.percentMeaning||"del indicador descrito")));
       indicatorsRoot.append(card);
     });
   }catch(error){
