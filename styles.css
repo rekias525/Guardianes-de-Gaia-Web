@@ -83,3 +83,62 @@
 .dashboard-error{color:#d7a99a;border-color:#8b5e51}
 @media(max-width:1100px){.department-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.indicator-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.department-grid,.indicator-grid{grid-template-columns:1fr}.department-card,.indicator-card{padding:18px}.department-card h3{font-size:16px}.dashboard-intro{font-size:11px;margin-top:-12px}.department-metric strong,.indicator-value{font-size:27px}}
+
+
+/* Official gallery: source-linked assets with explicit approval states */
+.gallery-intro{max-width:850px;margin:-20px 0 34px;color:#b1bdb2;font-size:12px;line-height:1.85}
+.gallery-group{margin-top:42px}
+.gallery-group-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:17px;padding-bottom:13px;border-bottom:1px solid var(--line)}
+.gallery-kicker{display:block;color:var(--gold);font-size:8px;letter-spacing:1.8px;margin-bottom:7px}
+.gallery-group-head h3{margin:0;color:var(--cream);font:500 24px var(--serif)}
+.gallery-state{color:#91a094;font-size:9px;letter-spacing:.7px;text-align:right}
+.gallery-grid{display:grid;gap:14px}
+.gallery-characters{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gallery-weapons{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gallery-worlds{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gallery-pending-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gallery-card{min-width:0;overflow:hidden;background:linear-gradient(145deg,#1b2b23,#14201b);border:1px solid var(--line)}
+.gallery-character-feature{grid-column:span 2}
+.gallery-image-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:8px;background:#0d1511}
+.gallery-media{display:flex;align-items:center;justify-content:center;overflow:hidden;background-color:#101a15;background-image:linear-gradient(45deg,#1a2820 25%,transparent 25%),linear-gradient(-45deg,#1a2820 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#1a2820 75%),linear-gradient(-45deg,transparent 75%,#1a2820 75%);background-size:18px 18px;background-position:0 0,0 9px,9px -9px,-9px 0}
+.gallery-media img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .25s ease}
+.gallery-media:hover img{transform:scale(1.035)}
+.gallery-sprite{height:245px}
+.gallery-sprite img{image-rendering:pixelated}
+.gallery-weapon-media{height:190px;padding:10px}
+.gallery-weapon-media img{image-rendering:pixelated}
+.gallery-world-media{height:190px;padding:8px}
+.gallery-world-media img{object-fit:contain}
+.gallery-card-copy{padding:14px 15px 16px}
+.gallery-card-top{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:9px}
+.gallery-tag{display:inline-block;padding:4px 6px;border:1px solid #536253;color:#aab8aa;font-size:7px;letter-spacing:.8px;line-height:1.2}
+.gallery-tag.accepted{border-color:#6b8a6e;color:#b5cbb0}
+.gallery-tag.provisional{border-color:#8b7650;color:#d4bd88}
+.gallery-tag.candidate{border-color:#657b88;color:#b1c6d0}
+.gallery-tag.pending{border-color:#52605a;color:#a0aba1}
+.gallery-card h4{margin:0 0 7px;color:var(--cream);font:500 17px var(--serif)}
+.gallery-card p{margin:0;color:#aeb9af;font-size:10px;line-height:1.7}
+.gallery-source{display:inline-block;margin-top:12px;color:var(--gold);font-size:9px;text-decoration:none;border-bottom:1px solid #786744;padding-bottom:3px}
+.gallery-source:hover{color:#ead49f}
+.gallery-disclaimer{margin:15px 0 8px;padding:12px 14px;border-left:2px solid #927b4f;background:#101914;color:#9eaa9f;font-size:9px;line-height:1.8}
+.gallery-placeholder{min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;text-align:center;background:radial-gradient(ellipse at center,#253a2d 0%,#14201a 72%);border-bottom:1px solid var(--line)}
+.gallery-placeholder>span{font-size:27px;color:var(--gold);opacity:.85}
+.gallery-placeholder b{color:var(--cream);font:500 17px var(--serif)}
+.gallery-placeholder small{max-width:190px;color:#8f9d91;font-size:9px;line-height:1.6}
+.gallery-footer-note{margin:32px 0 0;color:#829084;font-size:9px;line-height:1.7}
+.gallery-media:focus-visible,.gallery-source:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:1100px){
+  .gallery-characters,.gallery-weapons,.gallery-worlds{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery-pending-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:620px){
+  .gallery-intro{font-size:11px;margin-top:-12px}
+  .gallery-group{margin-top:32px}
+  .gallery-group-head{align-items:start;flex-direction:column;gap:7px}
+  .gallery-state{text-align:left}
+  .gallery-characters,.gallery-weapons,.gallery-worlds,.gallery-pending-grid{grid-template-columns:1fr}
+  .gallery-character-feature{grid-column:auto}
+  .gallery-sprite{height:205px}
+  .gallery-weapon-media,.gallery-world-media{height:210px}
+  .gallery-placeholder{min-height:150px}
+}
