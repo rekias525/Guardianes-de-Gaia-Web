@@ -70,6 +70,20 @@ Cada cifra incluye su propio significado:
 
 No se deben sumar los porcentajes de tarjetas ni usarlos como porcentaje global del juego. La primera versión jugable sigue pendiente.
 
+
+## Fichas públicas de los cuatro guardianes
+
+La sección `#guardianes` de la galería muestra únicamente identidades elementales respaldadas por el canon recuperado y el estado real de los recursos visuales.
+
+- Darien: fuego. Idle P08 y walk P06 aceptados visualmente en R42; run R01 provisional; P03 es un candidato reproducible, no aprobado ni integrado.
+- Lía: agua. Referencias y prototipos históricos; originales completos y aceptación pendientes.
+- Mirea: estrella. Referencias y prototipos históricos; originales completos y aceptación pendientes.
+- Ivar: rayo. Referencias y prototipos históricos; originales completos y aceptación pendientes.
+- El dossier V0.3 y el catálogo técnico identifican los elementos como canon, pero advierten que habilidades, cifras y estilos de arma son propuestas jugables, no hechos canónicos. Por eso la web no publica poderes ni estadísticas como definitivos.
+- Para Lía, Mirea e Ivar faltan originales completos, ocho orientaciones, idle, walk/run, ataque, daño, derrota, sockets y aceptación. La revisión documental no equivale a pruebas nuevas de Godot o dispositivos.
+
+La ficha se mantiene en HTML estático para no crear un segundo catálogo de personajes ni duplicar los datos del juego. Su fuente editorial es `docs/GUARDIANS_V03.md`, `scripts/guardian_catalog.gd` y la auditoría Visual 2 PR #100 en el repositorio privado del videojuego.
+
 ## Galería visual pública
 
 La galería usa recursos existentes del repositorio del videojuego y mantiene enlaces fijados a commits concretos para preservar la procedencia:
