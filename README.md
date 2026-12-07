@@ -30,6 +30,12 @@ Para VJ-01 se requiere un arsenal inicial seleccionado y logros imprescindibles 
 
 Ventanas orientativas: H02 08–14 dic; H03 15–21 dic; H04/H05 22–28 dic; H06 29 dic–02 ene; H07 03–07 ene. Son objetivos de coordinación sujetos a dependencias, pruebas y disponibilidad del entorno.
 
+## Indexación y página de error
+
+- `robots.txt` permite rastreo público e indica el sitemap.
+- `sitemap.xml` publica la URL canónica de la portada.
+- `404.html` ofrece una salida accesible y coherente con el diseño cuando una ruta no existe.
+
 ## Publicación con GitHub Pages
 1. Abre **Settings** en este repositorio.
 2. En el menú lateral, entra en **Pages**.
