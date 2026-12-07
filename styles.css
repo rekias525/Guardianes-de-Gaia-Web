@@ -219,3 +219,13 @@
   .dossier-facts dt{margin-top:6px;color:#c5ae7a}
   .dossier-facts dd{padding-left:7px}
 }
+
+
+/* Accessibility and reduced-motion support */
+.skip-link{position:fixed;top:12px;left:12px;z-index:10000;transform:translateY(-180%);padding:12px 16px;background:var(--gold);color:#142019;font:700 11px var(--sans);text-decoration:none;border:2px solid #142019;transition:transform .18s ease}
+.skip-link:focus{transform:translateY(0);outline:3px solid #fff;outline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){
+  html:focus-within{scroll-behavior:auto}
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
