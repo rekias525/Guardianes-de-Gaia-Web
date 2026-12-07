@@ -191,3 +191,31 @@
   .encyclopedia-toolbar{gap:16px}
   .encyclopedia-filter{padding:8px 9px;font-size:8px}
 }
+
+
+/* Expandable individual encyclopedia dossiers */
+.encyclopedia-dossier{margin-top:17px;border-top:1px solid #405044}
+.encyclopedia-dossier>summary{position:relative;display:block;padding:12px 23px 2px 0;color:var(--gold);font-size:9px;letter-spacing:.5px;cursor:pointer;list-style:none}
+.encyclopedia-dossier>summary::-webkit-details-marker{display:none}
+.encyclopedia-dossier>summary:after{content:"+";position:absolute;right:2px;top:7px;color:var(--gold);font:18px var(--sans)}
+.encyclopedia-dossier[open]>summary:after{content:"−"}
+.encyclopedia-dossier>summary:hover{color:#ead49f}
+.encyclopedia-dossier>summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.encyclopedia-dossier-body{padding:13px 0 2px}
+.dossier-section{margin:0 0 15px}
+.dossier-section h4{margin:0 0 8px;color:#d9c79e;font:500 10px var(--serif);letter-spacing:.5px}
+.dossier-facts{display:grid;grid-template-columns:minmax(85px,.42fr) 1fr;gap:7px 10px;margin:0}
+.dossier-facts dt{color:#91a092;font-size:9px;line-height:1.6}
+.dossier-facts dd{margin:0;color:#bdc7bc;font-size:9px;line-height:1.65}
+.dossier-pending{margin:0;padding-left:16px;color:#929f93;font-size:9px;line-height:1.8}
+.dossier-pending li{padding-left:2px;margin:2px 0}
+.dossier-muted{margin:0;color:#929f93;font-size:9px}
+.dossier-related{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.dossier-related-link{color:#c8b17e;font-size:9px;text-decoration:none;border-bottom:1px solid #68583b}
+.dossier-related-link:hover{color:#ead49f}
+.dossier-illustration{margin:10px 0 0;padding:9px 10px;background:#101914;border-left:2px solid #596b58;color:#87968a;font-size:8px;line-height:1.7}
+@media(max-width:620px){
+  .dossier-facts{grid-template-columns:1fr;gap:2px}
+  .dossier-facts dt{margin-top:6px;color:#c5ae7a}
+  .dossier-facts dd{padding-left:7px}
+}
