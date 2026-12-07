@@ -42,10 +42,10 @@
           }
         ],
         "pending": [
-          "Distribución detallada de regiones y rutas",
-          "Encuentros y reglas ambientales concretas",
-          "Diseño visual final",
-          "Historia y trasfondo"
+          "Detalles de ambientación y encuentros de cada mapa",
+          "Diseño visual final de los mapas y de la escena del jefe",
+          "Integración y validación de la expedición jugable",
+          "Historia y trasfondo del reino"
         ],
         "related": [],
         "illustration": "Pendiente de crear o aprobar. No se muestra arte conceptual como diseño canónico."
@@ -432,7 +432,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Bisontes",
-      "summary": "Fauna incluida en la lista inicial del bestiario. Su región y comportamiento están por definir.",
+      "summary": "Fauna incluida en la lista inicial del bestiario. Su hábitat, comportamiento y variantes están por definir.",
       "terms": [
         "Bisontes",
         "Bestiario"
@@ -463,7 +463,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Fauna de cavernas",
-      "summary": "Grupo de criaturas de cavernas incluido en la lista inicial del bestiario. Las especies concretas están por definir.",
+      "summary": "Grupo de fauna de cavernas incluido en la lista inicial del bestiario. Las especies concretas están por definir.",
       "terms": [
         "Cavernas",
         "Fauna",
@@ -495,7 +495,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Tritones (sirenas)",
-      "summary": "Criaturas acuáticas incluidas en la lista inicial del bestiario. Su diseño y papel en el mundo están por definir.",
+      "summary": "Tritones (sirenas) incluidos en la lista inicial del bestiario. Su diseño, comportamiento y papel en el mundo están por definir.",
       "terms": [
         "Tritones",
         "Sirenas",
@@ -527,7 +527,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Orcos",
-      "summary": "Pueblo o familia de criaturas incluida en la lista inicial del bestiario. Su cultura y comportamiento están por definir.",
+      "summary": "Orcos incluidos en la lista inicial del bestiario. Su diseño, comportamiento y papel en el mundo están por definir.",
       "terms": [
         "Orcos",
         "Bestiario"
@@ -558,7 +558,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Gusanos y criaturas subterráneas",
-      "summary": "Criaturas de túneles, cavernas y zonas profundas; algunas podrían evolucionar hacia encuentros de gran tamaño.",
+      "summary": "Criaturas incluidas en la lista inicial del bestiario. Su hábitat, comportamiento y variantes están por definir.",
       "terms": [
         "Gusanos",
         "Subterráneo",
@@ -654,7 +654,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Arañas y arácnidos",
-      "summary": "Familia añadida a la enciclopedia de ideas para explorar distintas formas y comportamientos de criaturas arácnidas.",
+      "summary": "Arañas y arácnidos incluidos en la lista inicial del bestiario. Sus especies, variantes y comportamiento están por definir.",
       "terms": [
         "Arañas",
         "Arácnidos",
@@ -686,7 +686,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Flora hostil",
-      "summary": "Vegetación peligrosa y organismos vegetales capaces de convertir el propio entorno en una amenaza.",
+      "summary": "Flora hostil incluida en la lista inicial del bestiario. Sus especies, efectos y condiciones de aparición están por definir.",
       "terms": [
         "Plantas",
         "Entorno",
@@ -718,7 +718,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Demonios de bajo nivel",
-      "summary": "Criaturas demoníacas de menor rango, diferenciadas de los demonios de alto nivel planteados como jefes o grandes amenazas.",
+      "summary": "Demonios de bajo nivel incluidos en el bestiario. Sus características están por definir y se distinguen de la propuesta de demonios de alto nivel.",
       "terms": [
         "Demonios",
         "Bajo nivel",
@@ -755,7 +755,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Elfos bajos",
-      "summary": "Grupo incluido en la lista inicial del bestiario. Su cultura, diseño y relación con la historia están por definir.",
+      "summary": "Elfos bajos incluidos en la lista inicial del bestiario. Su diseño, cultura y trasfondo están por definir.",
       "terms": [
         "Elfos bajos",
         "Bestiario"
@@ -786,7 +786,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Druidas",
-      "summary": "Grupo incluido en la lista inicial del bestiario. Sus características y papel en el mundo están por definir.",
+      "summary": "Druidas incluidos en la lista inicial del bestiario. Su diseño, habilidades y trasfondo están por definir.",
       "terms": [
         "Druidas",
         "Naturaleza",
@@ -859,7 +859,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Dragones",
-      "summary": "Una de las grandes criaturas propuestas para encuentros de jefe o minijefe. Tipos, escala y mecánicas aún por decidir.",
+      "summary": "Dragones propuestos como jefe o minijefe. Sus tipos, diseño y mecánicas de combate están por definir.",
       "terms": [
         "Dragones",
         "Criatura colosal"
@@ -890,7 +890,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Kraken",
-      "summary": "Criatura propuesta como jefe o minijefe. Su escenario, fases de combate, habilidades y trasfondo todavía están por definir.",
+      "summary": "Criatura propuesta como jefe o minijefe. Su escenario, habilidades y mecánicas de combate están por definir.",
       "terms": [
         "Kraken",
         "Acuático",
@@ -922,7 +922,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Leviatán",
-      "summary": "Criatura propuesta como jefe o minijefe. Su escenario, fases de combate, habilidades y trasfondo todavía están por definir.",
+      "summary": "Criatura propuesta como jefe o minijefe. Su escenario, habilidades y mecánicas de combate están por definir.",
       "terms": [
         "Leviatán",
         "Acuático",
@@ -954,7 +954,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Cthulhu",
-      "summary": "Entidad propuesta como posible jefe o minijefe. Su adaptación al universo de Gaia queda pendiente de desarrollo.",
+      "summary": "Entidad propuesta como jefe o minijefe. Su diseño, escenario y mecánicas de combate están por definir.",
       "terms": [
         "Entidad",
         "Misterio",
@@ -986,7 +986,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Minotauro",
-      "summary": "Criatura propuesta para un encuentro destacado. Su diseño y comportamiento todavía no están especificados.",
+      "summary": "Criatura propuesta como jefe o minijefe. Su diseño, escenario y mecánicas de combate están por definir.",
       "terms": [
         "Minotauro",
         "Laberinto"
@@ -1017,7 +1017,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Demonios de alto nivel",
-      "summary": "Amenazas de rango superior, diferenciadas de los demonios menores del bestiario.",
+      "summary": "Demonios de alto nivel propuestos como jefe o minijefe, diferenciados de los demonios de bajo nivel del bestiario. Sus características están por definir.",
       "terms": [
         "Demonios",
         "Alto nivel",
@@ -1054,7 +1054,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Ciempiés gigantes",
-      "summary": "Criaturas de gran tamaño propuestas para encuentros especiales, posiblemente vinculados a zonas subterráneas.",
+      "summary": "Ciempiés gigantes propuestos como jefe o minijefe. Su diseño, escenario y mecánicas de combate están por definir.",
       "terms": [
         "Ciempiés",
         "Gigantes",
@@ -1086,7 +1086,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Gusanos gigantes",
-      "summary": "Una versión colosal de la fauna subterránea propuesta como posible jefe o minijefe.",
+      "summary": "Gusanos gigantes propuestos como jefe o minijefe. Su diseño, escenario y mecánicas de combate están por definir.",
       "terms": [
         "Gusanos",
         "Gigantes",
@@ -1118,7 +1118,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Altos elfos",
-      "summary": "Propuestos como posible jefe o minijefe. Su relación con los elfos bajos y con la historia todavía no está escrita.",
+      "summary": "Altos elfos propuestos como jefe o minijefe. Su diseño, escenario y mecánicas de combate están por definir.",
       "terms": [
         "Altos elfos",
         "Élite"
@@ -1149,7 +1149,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Cambiaformas",
-      "summary": "Enemigos capaces de adoptar otras apariencias, propuestos para encuentros de jefe o minijefe.",
+      "summary": "Concepto de cambiaformas propuesto como jefe o minijefe. Su diseño y mecánicas están por definir.",
       "terms": [
         "Transformación",
         "Identidad",
@@ -1181,7 +1181,7 @@
       "status": "Idea registrada",
       "statusKind": "idea",
       "title": "Cíclope",
-      "summary": "Criatura propuesta para un encuentro destacado. Su papel, aspecto y mecánicas siguen abiertos.",
+      "summary": "Cíclope propuesto como jefe o minijefe. Su diseño, escenario y mecánicas de combate están por definir.",
       "terms": [
         "Cíclope",
         "Gigante"
