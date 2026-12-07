@@ -19,9 +19,9 @@
       "accepted": 0,
       "total": 10,
       "percent": 0,
-      "status": "M01 candidata · pruebas pendientes",
-      "kind": "review",
-      "summary": "PR106 está en borrador con seis incrementos autorizados y pruebas preparadas, pero no ejecutadas. Dirección eligió la opción A para M01-016: si se interrumpe una sala activa, reanudar desde el último checkpoint de sala despejada inicia un intento nuevo y reinicia el contador; no se autoriza checkpoint a mitad de sala. Las interacciones físicas del secreto y del objeto destructible siguen pendientes.",
+      "status": "M01 candidata · E2E pendiente en los tres modos",
+      "kind": "blocked",
+      "summary": "PR106 está en borrador con seis incrementos autorizados y suites preparadas, pero no ejecutadas. La aceptación sigue pendiente de demostrar esquivas reales de extremo a extremo en Roguelite, Coliseo y Panteón: evento, anfitrión, métrica y perfil, continuidad entre oleadas y reinicio entre encuentros. Emitir el evento manualmente en un fixture no acredita el flujo real. Dirección eligió la opción A para M01-016: si se interrumpe una sala activa, reanudar desde el último checkpoint de sala despejada inicia un intento nuevo y reinicia el contador; no se autoriza checkpoint a mitad de sala. Las interacciones físicas del secreto y del objeto destructible siguen pendientes.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/106"
     },
     {
@@ -41,9 +41,9 @@
       "accepted": 0,
       "total": 7,
       "percent": 0,
-      "status": "W01 candidata · jerarquía Reino → Mundos → Niveles",
+      "status": "W01 candidata · propuesta 3 × 5 en revisión",
       "kind": "review",
-      "summary": "PR97 contiene 15 mapas grandes candidatos y una arena técnica. La decisión DG del 08/12 establece Reino → Mundos → Niveles, con desbloqueo progresivo entre mundos y sin límite fijo de cinco mapas. Mundos debe clasificar los recursos y proponer un recorrido compacto; la candidata aún no está integrada ni aceptada.",
+      "summary": "PR97 contiene 15 mapas grandes candidatos y una arena técnica. Dirección aprobó la jerarquía Reino → Mundos → Niveles y se estudia una distribución candidata de tres mundos con cinco niveles cada uno. La propuesta no está aprobada ni asigna todavía los mapas a niveles concretos. Mundos debe validar el recorrido, la conectividad y las escenas; la candidata no está integrada.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/97"
     },
     {
@@ -63,9 +63,9 @@
       "accepted": 0,
       "total": 4,
       "percent": 0,
-      "status": "V02 en desarrollo · guardianes prioritarios",
-      "kind": "progress",
-      "summary": "PR100 conserva la recuperación documental y reproducible de fuentes. Para VJ-01 la prioridad son Darien, Lía, Mirea e Ivar: sprites, locomoción, ataques, daño/derrota y sockets necesarios para el arsenal inicial. Las skins no esenciales se aplazan; la integración en motor y sus pruebas siguen pendientes.",
+      "status": "V02 en desarrollo · cobertura de guardianes en riesgo",
+      "kind": "review",
+      "summary": "PR100 conserva la recuperación documental y reproducible de fuentes. En R42, Darien es el único guardián con idle P08 y caminata P06 aceptados visualmente; su carrera sigue provisional y el ataque es candidato. Lía, Mirea e Ivar conservan referencias y prototipos históricos, pero sus originales completos y aceptación siguen pendientes. VJ-01 mantiene como requisito a los cuatro guardianes; la integración en motor y las pruebas siguen pendientes.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/100"
     },
     {
@@ -132,9 +132,9 @@
       "title": "M01 · reglas seleccionadas",
       "value": "0 / 6",
       "percent": 0,
-      "status": "PR106 candidata · pruebas no ejecutadas",
+      "status": "PR106 candidata · E2E sin ejecutar",
       "kind": "blocked",
-      "description": "Seis incrementos M01 están preparados, pero sus pruebas no se han ejecutado. El secreto y el objeto destructible aún necesitan interacciones físicas en el anfitrión. La decisión DG para M01-016 define que una sala interrumpida reinicia el intento al reanudar desde el último checkpoint de sala despejada; no hay checkpoint mid-room.",
+      "description": "Seis incrementos M01 están preparados, pero sus pruebas no se han ejecutado. La aceptación requiere demostrar esquivas reales de extremo a extremo en Roguelite, Coliseo y Panteón; los eventos emitidos manualmente en fixtures no bastan. El secreto y el objeto destructible aún necesitan interacciones físicas en el anfitrión. La decisión DG para M01-016 define que una sala interrumpida reinicia el intento al reanudar desde el último checkpoint de sala despejada; no hay checkpoint mid-room.",
       "percentMeaning": "de reglas con prueba de motor superada"
     },
     {
