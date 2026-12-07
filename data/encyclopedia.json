@@ -447,7 +447,7 @@
       "status": "Diseño registrado",
       "statusKind": "design",
       "title": "Levitar",
-      "summary": "Habilidad para desplazarse flotando y superar obstáculos o caídas en zonas preparadas. Incluso desbloqueada, solo podrá usarse en áreas señalizadas para ello.",
+      "summary": "Habilidad que se desbloquea en el árbol para desplazarse flotando y superar obstáculos o caídas en escenarios preparados. Incluso desbloqueada, solo podrá usarse en áreas señalizadas; algunas rutas podrán requerirla para avanzar.",
       "terms": [
         "Árbol de habilidades",
         "Zonas señalizadas",
