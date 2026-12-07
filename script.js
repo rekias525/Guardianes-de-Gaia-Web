@@ -99,6 +99,7 @@ async function loadEncyclopedia(){
   let entries=[];
   let activeCategory="Todas";
   let searchTerm="";
+  let updatedAt="sin fecha";
 
   const render=()=>{
     const normalized=searchTerm.trim().toLocaleLowerCase("es");
@@ -107,7 +108,7 @@ async function loadEncyclopedia(){
       const searchable=[entry.title,entry.summary,entry.type,entry.category,...(entry.terms||[])].join(" ").toLocaleLowerCase("es");
       return categoryMatches&&(!normalized||searchable.includes(normalized));
     });
-    count.textContent=visible.length+" de "+entries.length+" entradas · Actualizado "+(window.encyclopediaUpdatedAt||"recientemente");
+    count.textContent=visible.length+" de "+entries.length+" entradas · Actualizado "+(updatedAt||"sin fecha");
     grid.replaceChildren();
     if(!visible.length){
       grid.append(make("p","encyclopedia-empty","No hay entradas que coincidan con tu búsqueda. Prueba con otro término o categoría."));
@@ -139,7 +140,7 @@ async function loadEncyclopedia(){
     if(!response.ok)throw new Error("No se pudo leer el códice");
     const data=await response.json();
     entries=Array.isArray(data.entries)?data.entries:[];
-    window.encyclopediaUpdatedAt=data.updatedAt||"sin fecha";
+    updatedAt=data.updatedAt||"sin fecha";
     filtersRoot.replaceChildren();
     ["Todas",...(Array.isArray(data.categories)?data.categories:[])].forEach(category=>{
       const button=make("button","encyclopedia-filter",category==="Todas"?"Todo":category);
@@ -156,7 +157,7 @@ async function loadEncyclopedia(){
       searchTerm=search.value||"";
       render();
     });
-    const notice=document.querySelector(".encyclopedia-notice p");
+    const notice=document.querySelector("#encyclopedia-editorial-note");
     if(notice&&data.editorialNote)notice.textContent=data.editorialNote;
     render();
   }catch(error){
