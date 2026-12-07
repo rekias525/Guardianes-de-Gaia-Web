@@ -173,10 +173,21 @@ async function loadEncyclopedia(){
         related.forEach(relation=>{
           const link=make("a","dossier-related-link",relation.label||relation.id||"Consultar entrada");
           link.href="#ficha-"+relation.id;
-          link.addEventListener("click",()=>{
-            const target=document.getElementById("ficha-"+relation.id);
+          link.addEventListener("click",event=>{
+            event.preventDefault();
+            const targetId="ficha-"+relation.id;
+            let target=document.getElementById(targetId);
+            if(!target){
+              activeCategory="Todas";
+              searchTerm="";
+              search.value="";
+              filtersRoot.querySelectorAll("button").forEach(item=>item.setAttribute("aria-pressed",String(item.textContent==="Todo")));
+              render();
+              target=document.getElementById(targetId);
+            }
             const targetDetails=target?.querySelector(".encyclopedia-dossier");
             if(targetDetails)targetDetails.open=true;
+            target?.scrollIntoView({behavior:"smooth",block:"start"});
           });
           relatedList.append(link);
         });
