@@ -1,0 +1,132 @@
+{
+  "updatedAt": "8 de diciembre de 2026",
+  "methodology": "El diario distingue decisiones aprobadas, entregas candidatas, aceptación documental, pruebas ejecutadas y validación física. Una Pull Request abierta o un dossier preparado no significa que el contenido esté integrado ni terminado.",
+  "phase": {
+    "code": "H02",
+    "title": "Unificación y validación del videojuego",
+    "status": "Fase activa",
+    "summary": "H02 está habilitada y avanza mediante puertas de revisión sucesivas. El orden de integración es G03 → M01 → C01 → W01 → V01 → U01. Las candidatas no se fusionan hasta su revisión y regresión."
+  },
+  "base": {
+    "name": "R42",
+    "status": "Única base estable aceptada",
+    "summary": "Las entregas nuevas se preparan en ramas independientes. R42 se conserva como referencia estable; las candidatas de H02 todavía no se consideran integradas."
+  },
+  "target": {
+    "date": "07/01/2027",
+    "status": "Objetivo de planificación ambicioso",
+    "summary": "No es una fecha garantizada ni un anuncio de lanzamiento público."
+  },
+  "scope": [
+    "Roguelite",
+    "Coliseo",
+    "Panteón",
+    "Darien · Lía · Mirea · Ivar",
+    "Windows",
+    "Android",
+    "Reino piloto: Marcas de Ceniza"
+  ],
+  "workstreams": [
+    {
+      "code": "G03",
+      "title": "Persistencia tras derrota",
+      "status": "Aceptación excepcional · evidencia local",
+      "kind": "accepted",
+      "summary": "Dirección aceptó G03 excepcionalmente sobre evidencia local: 70 comprobaciones y 3.455 aserciones contadas, sin fallos. La CI remota no se ejecutó; las exportaciones Windows/Android y las pruebas físicas siguen pendientes."
+    },
+    {
+      "code": "M01",
+      "title": "Logros imprescindibles",
+      "status": "Candidata · pruebas E2E pendientes",
+      "kind": "blocked",
+      "summary": "Seis incrementos están preparados en una candidata, pero sus suites no se han ejecutado. Faltan pruebas reales de esquivas en Roguelite, Coliseo y Panteón, además de las interacciones físicas del secreto y del objeto destructible."
+    },
+    {
+      "code": "C01",
+      "title": "Combate y arsenal inicial",
+      "status": "Candidata · revisión pendiente",
+      "kind": "review",
+      "summary": "La entrega acumulada sigue pendiente de revisión e integración. VJ-01 necesita un arsenal inicial seleccionado y auténtico; no exige completar ahora el catálogo de 350 armas."
+    },
+    {
+      "code": "W01",
+      "title": "Mundos · Marcas de Ceniza",
+      "status": "Candidata · estructura en revisión",
+      "kind": "review",
+      "summary": "Hay 15 mapas grandes candidatos y una arena técnica de jefe. Se estudia agruparlos en tres mundos de cinco niveles, pero la propuesta no está aprobada, los mapas no están asignados y la entrega no está integrada."
+    },
+    {
+      "code": "V01",
+      "title": "Arsenal visual",
+      "status": "Candidata · recursos provisionales",
+      "kind": "review",
+      "summary": "Se documentan 30 recursos provisionales: 5 equipables y 25 de laboratorio. No hay aprobaciones artísticas definitivas. El trabajo debe centrarse en el arsenal inicial que valide Combate."
+    },
+    {
+      "code": "V02",
+      "title": "Arte de los cuatro guardianes",
+      "status": "Recuperación documental · aceptación pendiente",
+      "kind": "review",
+      "summary": "Darien es el único con idle y caminata aceptados visualmente en R42. Lía, Mirea e Ivar conservan referencias y prototipos históricos, pero necesitan originales completos y aceptación. La integración en motor y las pruebas siguen pendientes."
+    },
+    {
+      "code": "U01",
+      "title": "Interfaz y controles",
+      "status": "Candidata · regresión pendiente",
+      "kind": "review",
+      "summary": "La entrega móvil sigue en borrador y sin regresión aceptada. VJ-01 requiere navegación, HUD, guardados y controles para los tres modos, selección funcional de los cuatro guardianes y soporte verificable en Windows y Android."
+    }
+  ],
+  "entries": [
+    {
+      "date": "08 DIC 2026",
+      "tag": "PLAN MAESTRO · ALCANCE VJ-01",
+      "title": "Se concreta el alcance de la primera versión jugable",
+      "summary": "VJ-01 mantiene los tres modos, los cuatro guardianes y Windows + Android. Marcas de Ceniza será el primer reino piloto. Se reduce el volumen inicial —arsenal seleccionado y logros imprescindibles— sin eliminar los pilares del juego completo."
+    },
+    {
+      "date": "08 DIC 2026",
+      "tag": "ROGUELITE · DECISIÓN DE DISEÑO",
+      "title": "Se define la reanudación de una sala interrumpida",
+      "summary": "Si se interrumpe una sala activa y se reanuda desde el último checkpoint de sala despejada, comienza un intento nuevo y el contador parcial se reinicia. Las oleadas comparten contador durante un intento continuo; no se autoriza checkpoint a mitad de sala."
+    },
+    {
+      "date": "08 DIC 2026",
+      "tag": "MUNDOS · PROPUESTA EN REVISIÓN",
+      "title": "Marcas de Ceniza estudia una estructura de tres mundos",
+      "summary": "Se evalúa una distribución candidata de tres mundos con cinco niveles cada uno. Todavía no está aprobada ni se han asignado los 15 mapas a niveles concretos. La arena técnica de jefe se mantiene separada."
+    },
+    {
+      "date": "08 DIC 2026",
+      "tag": "VISUAL · COBERTURA DEL ROSTER",
+      "title": "Se identifica un riesgo en los recursos de los guardianes",
+      "summary": "Darien cuenta con idle y caminata aceptados visualmente en R42. Lía, Mirea e Ivar siguen necesitando recuperar y validar sus originales completos. Los cuatro continúan siendo obligatorios para VJ-01."
+    }
+  ],
+  "milestones": [
+    {
+      "code": "H01",
+      "date": "04 DIC 2026",
+      "title": "Ordenación y recuperación",
+      "kind": "done",
+      "status": "Cerrada",
+      "description": "G01 y G02 quedaron validadas automáticamente sobre el árbol exacto de R42 y D01 fue aceptada. R42 se mantiene como referencia estable."
+    },
+    {
+      "code": "H02",
+      "date": "FASE ACTUAL",
+      "title": "Unificación y validación",
+      "kind": "current",
+      "status": "En curso",
+      "description": "Se avanza por las puertas G03 → M01 → C01 → W01 → V01 → U01. G03 tiene aceptación excepcional sobre evidencia local; las demás entregas siguen pendientes de revisión, pruebas o integración."
+    },
+    {
+      "code": "H03",
+      "date": "SIGUIENTE ETAPA",
+      "title": "Núcleo jugable común",
+      "kind": "planned",
+      "status": "Planificado",
+      "description": "La siguiente etapa se abordará tras completar las puertas de H02. No se presenta como trabajo terminado ni como fecha comprometida."
+    }
+  ]
+}
