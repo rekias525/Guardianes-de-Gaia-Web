@@ -138,3 +138,17 @@ El contenido público de la web debe mantenerse alineado con la última decisió
 - M01 sigue sin aceptación: las pruebas E2E reales de esquivas en Roguelite, Coliseo y Panteón no se han ejecutado. Un evento emitido manualmente en un fixture no demuestra el flujo de juego.
 - V02 sigue en desarrollo. En R42, Darien es el único con idle P08 y walk P06 aceptados visualmente; Lía, Mirea e Ivar requieren originales completos y aceptación. No convertir recursos provisionales en contenido definitivo.
 - Mantener todos los porcentajes del panel vinculados a su definición y no inferir finalización global del videojuego.
+
+
+## Diario de desarrollo público
+
+La sección `#desarrollo` se alimenta de `data/devlog.json`. Mantiene separadas las fases del Plan Maestro, las puertas de integración, las decisiones fechadas y los estados de validación.
+
+- `phase` y `base` identifican la fase activa y la base estable aceptada.
+- `target` presenta el objetivo de planificación con su advertencia de que no es una fecha garantizada.
+- `scope` enumera los pilares de VJ-01.
+- `workstreams` resume las entregas G03, M01, C01, W01, V01, V02 y U01; sus estados distinguen aceptación excepcional, candidatas y pruebas pendientes.
+- `entries` conserva decisiones fechadas, sin convertir propuestas en contenido aprobado.
+- `milestones` muestra H01, H02 y H03. Las fechas futuras solo se publican cuando el plan las confirma.
+
+El diario se contrasta con el Plan Maestro R47 y el panel `data/progress.json`. Una entrega en borrador, una prueba preparada o una aceptación basada en evidencia local no se presenta como integración completa, CI remota satisfactoria ni validación física.
