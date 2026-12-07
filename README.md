@@ -8,6 +8,8 @@ Web pública informativa del proyecto privado Guardianes de Gaia 2D.
 - `script.js`: navegación móvil y renderizado de los paneles de progreso.
 - `data/progress.json`: datos públicos del backlog por departamento e indicadores técnicos.
 - `assets/rune.svg`: símbolo mágico vectorial original.
+- `assets/gaia-hero.svg`: ilustración ambiental original para la portada; no es una captura del videojuego.
+- `assets/gaia-worlds.svg`: ilustración ambiental original para la sección del universo; no representa un mapa jugable aprobado.
 
 ## Progreso público
 El indicador visible en la web muestra el porcentaje de hitos cerrados del Plan Maestro R47, no un porcentaje de finalización del videojuego.
