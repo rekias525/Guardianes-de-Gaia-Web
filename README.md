@@ -68,13 +68,13 @@ No se deben sumar los porcentajes de tarjetas ni usarlos como porcentaje global 
 
 La galería usa recursos existentes del repositorio del videojuego y mantiene enlaces fijados a commits concretos para preservar la procedencia:
 
-- Darien: atlas idle P08 y walk P06 de la base R42. Aceptados visualmente; las pruebas físicas siguen pendientes.
-- Lía, Mirea e Ivar: se muestran como material pendiente. Las referencias históricas recuperadas no se presentan como sprites canónicos o definitivos.
+- Darien: atlas idle P08 y walk P06 de la base R42, aceptados visualmente. Run R01 sigue provisional; ataque P03 es candidato reconstruible, no aprobado ni integrado. No hay nuevas pruebas de motor o físicas acreditadas.
+- Lía, Mirea e Ivar: referencias y prototipos históricos, no sprites canónicos. Sus originales completos y aceptación siguen pendientes. La galería enlaza la auditoría Visual 2 PR #100.
 - Arsenal W11–W17: comparativas originales de la entrega candidata Visual 1 (PR #105). Se etiquetan como provisionales; no tienen aprobación artística definitiva ni validación corporal/completa.
-- Marcas de Ceniza M17: previews SVG de la entrega candidata Mundos (PR #97). Son vistas técnicas, no capturas del juego ni mapas activados en producción.
+- Marcas de Ceniza M17: previews SVG de la entrega candidata Mundos (PR #97). Son vistas técnicas, no capturas del juego ni mapas activados en producción. La galería permite consultar los 15 IDs candidatos; la arena técnica de jefe se muestra aparte y Mundos aún debe clasificar el inventario como mundos/niveles.
 - Criaturas, habilidades y gameplay: se mantienen como pendientes hasta disponer de material original aprobado y capturas verificadas.
 
-Las imágenes se abren desde sus recursos originales en GitHub. No se generan ilustraciones sustitutivas ni se presentan prototipos como contenido final.
+No se generan ilustraciones sustitutivas de personajes, criaturas, habilidades ni gameplay. Las dos ilustraciones ambientales de la web son decoración editorial original y están identificadas como ilustraciones de la web, no como arte del videojuego. No se presentan prototipos como contenido final.
 
 ## Enciclopedia pública
 
