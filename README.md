@@ -16,8 +16,17 @@ El indicador visible en la web muestra el porcentaje de hitos cerrados del Plan 
 - 1 de 9 hitos cerrados = 11% (redondeado).
 Las fases tienen alcances diferentes; no se debe presentar ese valor como porcentaje global de código, contenido o juego terminado. La primera versión jugable sigue pendiente de validación.
 
-## Hoja de ruta
-La sección pública resume H02–H09 del Plan Maestro R47. Los estados y objetivos deben actualizarse cuando Dirección General apruebe cambios. Las etapas futuras no son fechas comprometidas.
+## Hoja de ruta y VJ-01 (actualización 08/12/2026)
+
+La sección pública resume H02–H09 del Plan Maestro R47. H02 sigue activa y la secuencia de integración es G03 → M01 → C01 → W01 → V01 → U01. G03 fue aceptada excepcionalmente para continuar H02 sobre evidencia local; no equivale a CI remota ni a pruebas físicas. Las demás entregas siguen como candidatas o en desarrollo y no se consideran integradas por estar publicadas en PR.
+
+**Objetivo VJ-01: 07/01/2027.** Es una meta de planificación ambiciosa, no una fecha comprometida ni un anuncio de lanzamiento público. El alcance obligatorio mantiene los tres modos (Roguelite, Coliseo y Panteón), los cuatro guardianes (Darien, Lía, Mirea e Ivar) y las plataformas Windows y Android.
+
+La jerarquía de Mundos queda definida como **Reino → Mundos → Niveles**, con desbloqueo progresivo entre mundos. Marcas de Ceniza es el reino piloto; no hay un límite fijo de cinco mapas. Los quince mapas grandes candidatos y la escena de jefe deben clasificarse y validarse antes de contarlos como contenido integrado.
+
+Para VJ-01 se requiere un arsenal inicial seleccionado y logros imprescindibles para las actividades reales; no se exige completar las 350 armas ni los 120 logros. Los catálogos completos siguen como objetivos del juego completo.
+
+Ventanas orientativas: H02 08–14 dic; H03 15–21 dic; H04/H05 22–28 dic; H06 29 dic–02 ene; H07 03–07 ene. Son objetivos de coordinación sujetos a dependencias, pruebas y disponibilidad del entorno.
 
 ## Publicación con GitHub Pages
 1. Abre **Settings** en este repositorio.
@@ -75,7 +84,7 @@ La sección **Enciclopedia de Gaia** se alimenta de `data/encyclopedia.json` y s
 - Cada ficha se puede desplegar para consultar los datos confirmados, los aspectos pendientes, las relaciones con otras entradas y el estado de su ilustración.
 - Los enlaces entre fichas permiten abrir la entrada relacionada aunque haya un filtro activo.
 - Cada entrada muestra su estado editorial: base aprobada, idea registrada o diseño registrado.
-- Marcas de Ceniza es el reino piloto aprobado como base del primer vertical slice: cinco mapas grandes y una sexta escena de jefe; los otros diez mapas se reservan para futuras expediciones.
+- Marcas de Ceniza es el reino piloto aprobado. La estructura vigente es Reino → Mundos → Niveles, con desbloqueo entre mundos; no existe un límite fijo de cinco mapas. Los quince mapas grandes candidatos y la escena de jefe deben clasificarse y validarse, y no se cuentan como integrados.
 - El resto de criaturas, jefes, compañeros, sistemas ambientales y habilidades se presenta como ideas de desarrollo, no como contenido final.
 - No se redacta lore individual ni se publican diseños como canónicos antes de completar la historia principal y revisar las entradas.
 - La idea de Levitar conserva su criterio registrado: se desbloquea en el árbol de habilidades y solo funciona en zonas señalizadas, incluso después de desbloquearla.
@@ -87,3 +96,15 @@ Para añadir o corregir entradas, editar `data/encyclopedia.json`. Mantener los 
 - `illustration`: estado editorial del arte asociado.
 
 Los valores de `statusKind` admitidos son `approved`, `idea`, `design` y `pending`.
+
+
+## Actualización editorial VJ-01 — 08/12/2026
+
+El contenido público de la web debe mantenerse alineado con la última decisión de Dirección General en la PR #99 del repositorio del videojuego.
+
+- No presentar cinco mapas como límite del primer reino. Usar la jerarquía Reino → Mundos → Niveles.
+- Mantener como requisitos de VJ-01 los tres modos, los cuatro guardianes y Windows + Android.
+- Presentar 07/01/2027 únicamente como objetivo ambicioso de planificación, no como fecha garantizada ni lanzamiento público.
+- Distinguir el arsenal inicial y los logros imprescindibles de los catálogos completos de 350 armas y 120 logros, que no son requisitos completos de VJ-01.
+- Mantener la fecha del panel sincronizada con `data/progress.json`; comprobar el estado de PRs antes de cambiar porcentajes o marcar tareas como aceptadas.
+- La web es pública e informativa; el videojuego sigue siendo un proyecto privado pensado inicialmente para el creador y sus amigos. No añadir descarga pública ni formulario de acceso sin autorización.
