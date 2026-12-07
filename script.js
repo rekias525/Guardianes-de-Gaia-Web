@@ -73,3 +73,95 @@ async function loadDevelopmentDashboard(){
   }
 }
 loadDevelopmentDashboard();
+
+
+async function loadEncyclopedia(){
+  const grid=document.querySelector("#encyclopedia-grid");
+  const filtersRoot=document.querySelector("#encyclopedia-filters");
+  const search=document.querySelector("#encyclopedia-search");
+  const count=document.querySelector("#encyclopedia-count");
+  if(!grid||!filtersRoot||!search||!count)return;
+
+  const make=(tag,className,text)=>{
+    const node=document.createElement(tag);
+    if(className)node.className=className;
+    if(text!==undefined)node.textContent=text;
+    return node;
+  };
+  const safeKind=value=>["approved","idea","design","pending"].includes(value)?value:"idea";
+  const symbols={
+    "Criaturas":"✦",
+    "Jefes y élites":"♜",
+    "Mundos y biomas":"◇",
+    "Compañeros":"❋",
+    "Habilidades":"✧"
+  };
+  let entries=[];
+  let activeCategory="Todas";
+  let searchTerm="";
+
+  const render=()=>{
+    const normalized=searchTerm.trim().toLocaleLowerCase("es");
+    const visible=entries.filter(entry=>{
+      const categoryMatches=activeCategory==="Todas"||entry.category===activeCategory;
+      const searchable=[entry.title,entry.summary,entry.type,entry.category,...(entry.terms||[])].join(" ").toLocaleLowerCase("es");
+      return categoryMatches&&(!normalized||searchable.includes(normalized));
+    });
+    count.textContent=visible.length+" de "+entries.length+" entradas · Actualizado "+(window.encyclopediaUpdatedAt||"recientemente");
+    grid.replaceChildren();
+    if(!visible.length){
+      grid.append(make("p","encyclopedia-empty","No hay entradas que coincidan con tu búsqueda. Prueba con otro término o categoría."));
+      return;
+    }
+    visible.forEach(entry=>{
+      const card=make("article","encyclopedia-card");
+      const top=make("div","encyclopedia-card-top");
+      const symbol=make("span","encyclopedia-symbol",symbols[entry.category]||"✧");
+      symbol.setAttribute("aria-hidden","true");
+      top.append(symbol);
+      top.append(make("span","encyclopedia-type",entry.type||entry.category));
+      const status=make("span","encyclopedia-status status-"+safeKind(entry.statusKind),entry.status||"En desarrollo");
+      top.append(status);
+      card.append(top);
+      card.append(make("h3","",entry.title||"Entrada sin título"));
+      card.append(make("p","encyclopedia-summary",entry.summary||"Descripción pendiente."));
+      if(Array.isArray(entry.terms)&&entry.terms.length){
+        const tags=make("div","encyclopedia-tags");
+        entry.terms.forEach(term=>tags.append(make("span","encyclopedia-tag",term)));
+        card.append(tags);
+      }
+      grid.append(card);
+    });
+  };
+
+  try{
+    const response=await fetch(new URL("data/encyclopedia.json",document.baseURI),{cache:"no-store"});
+    if(!response.ok)throw new Error("No se pudo leer el códice");
+    const data=await response.json();
+    entries=Array.isArray(data.entries)?data.entries:[];
+    window.encyclopediaUpdatedAt=data.updatedAt||"sin fecha";
+    filtersRoot.replaceChildren();
+    ["Todas",...(Array.isArray(data.categories)?data.categories:[])].forEach(category=>{
+      const button=make("button","encyclopedia-filter",category==="Todas"?"Todo":category);
+      button.type="button";
+      button.setAttribute("aria-pressed",String(category===activeCategory));
+      button.addEventListener("click",()=>{
+        activeCategory=category;
+        filtersRoot.querySelectorAll("button").forEach(item=>item.setAttribute("aria-pressed",String(item===button)));
+        render();
+      });
+      filtersRoot.append(button);
+    });
+    search.addEventListener("input",()=>{
+      searchTerm=search.value||"";
+      render();
+    });
+    const notice=document.querySelector(".encyclopedia-notice p");
+    if(notice&&data.editorialNote)notice.textContent=data.editorialNote;
+    render();
+  }catch(error){
+    count.textContent="No se ha podido cargar la enciclopedia.";
+    grid.replaceChildren(make("p","encyclopedia-empty","El códice no está disponible en este momento. Vuelve a intentarlo más tarde."));
+  }
+}
+loadEncyclopedia();
