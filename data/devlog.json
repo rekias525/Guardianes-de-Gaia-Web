@@ -20,6 +20,7 @@
   "scope": [
     "Roguelite",
     "Coliseo",
+    "Panteón",
     "Darien · Lía · Mirea · Ivar",
     "Windows",
     "Android",
@@ -38,7 +39,7 @@
       "title": "Logros imprescindibles",
       "status": "Candidata · pruebas E2E pendientes",
       "kind": "blocked",
-      "summary": "Seis incrementos están preparados en una candidata, pero sus suites no se han ejecutado. Faltan pruebas reales de esquivas en Roguelite y Coliseo, los dos modos obligatorios de VJ-01, además de las interacciones físicas del secreto y del objeto destructible. La cobertura de Panteón se conserva para la ampliación posterior y no bloquea VJ-01."
+      "summary": "Seis incrementos están preparados en una candidata, pero sus suites no se han ejecutado. Faltan pruebas reales de esquivas en Roguelite, Coliseo y Panteón, los tres modos obligatorios de VJ-01, además de las interacciones físicas del secreto y del objeto destructible."
     },
     {
       "code": "C01",
@@ -73,7 +74,7 @@
       "title": "Interfaz y controles",
       "status": "Candidata · regresión pendiente",
       "kind": "review",
-      "summary": "La entrega móvil sigue en borrador y sin regresión aceptada. VJ-01 requiere navegación, HUD, guardados y controles para Roguelite y Coliseo, selección funcional de los cuatro guardianes y soporte verificable en Windows y Android. Panteón queda reservado como ampliación posterior."
+      "summary": "La entrega móvil sigue en borrador y sin regresión aceptada. VJ-01 requiere navegación, HUD, guardados y controles para Roguelite, Coliseo y Panteón, selección funcional de los cuatro guardianes y soporte verificable en Windows y Android. La fase específica de Panteón debe sincronizarse con el calendario R47."
     }
   ],
   "entries": [
@@ -81,7 +82,7 @@
       "date": "08 DIC 2026",
       "tag": "PLAN MAESTRO · ALCANCE VJ-01",
       "title": "Se concreta el alcance de la primera versión jugable",
-      "summary": "VJ-01 exige Roguelite y Coliseo, los cuatro guardianes y Windows + Android. Panteón queda aplazado a una ampliación posterior y se conserva íntegramente. Marcas de Ceniza será el primer reino piloto; el arsenal y los logros iniciales deben seleccionarse a partir de recursos auténticos."
+      "summary": "VJ-01 exige Roguelite, Coliseo y Panteón, los cuatro guardianes y Windows + Android. La última instrucción de Dirección General restablece los tres modos; la fase específica de Panteón queda pendiente de sincronización con el calendario R47. Marcas de Ceniza será el primer reino piloto; el arsenal y los logros iniciales deben seleccionarse a partir de recursos auténticos."
     },
     {
       "date": "08 DIC 2026",
