@@ -63,10 +63,13 @@ try {
 
   const initialCards = await page.locator("#roadmap-catalog-grid .roadmap-catalog-card").count();
   assert.equal(initialCards, 16, "El catálogo debe mostrar las 16 entradas.");
-  const pantheonCard = page.locator("#roadmap-catalog-grid .roadmap-catalog-card").filter({ hasText: "Panteón · modo oficial de VJ-01" });
-  assert.equal(await pantheonCard.count(), 1, "Panteón debe figurar como requisito de VJ-01, no como expansión futura.");
-  const firstVersionCard = page.locator("#roadmap-catalog-grid .roadmap-catalog-card").filter({ hasText: "Primera versión jugable · VJ-01" });
-  assert.match(await firstVersionCard.innerText(), /Roguelite[\s\S]*Coliseo[\s\S]*Panteón/, "VJ-01 debe incluir los tres modos oficiales.");
+  const firstReleaseCard = page.locator("#roadmap-catalog-grid .roadmap-catalog-card").filter({ hasText: "Primera versión jugable · VJ-01" });
+  assert.equal(await firstReleaseCard.count(), 1, "El catálogo debe mostrar la ficha de VJ-01.");
+  assert.match(await firstReleaseCard.innerText(), /Roguelite y Coliseo como únicos modos obligatorios de VJ-01/, "VJ-01 debe exigir solo Roguelite y Coliseo.");
+  assert.match(await firstReleaseCard.innerText(), /Panteón queda fuera de esta puerta/, "Panteón debe quedar fuera de la puerta VJ-01.");
+  const pantheonCard = page.locator("#roadmap-catalog-grid .roadmap-catalog-card").filter({ hasText: "Panteón · ampliación posterior" });
+  assert.equal(await pantheonCard.count(), 1, "Panteón debe conservarse como ampliación posterior.");
+  assert.match(await pantheonCard.innerText(), /ampliación posterior/i, "La ficha de Panteón debe indicar su aplazamiento.");
 
   const departments = await page.locator(".department-card").count();
   assert.equal(departments, 8, "El panel debe mostrar los ocho departamentos.");
@@ -137,7 +140,7 @@ try {
   assert.deepEqual(pageErrors, [], "La página no debe producir excepciones JavaScript.");
 
   console.log("Browser and accessibility tests passed.");
-  console.log("Desktop: 16 roadmap cards including all three VJ-01 modes, 8 departments, filters, search and encyclopedia OK.");
+  console.log("Desktop: 16 roadmap cards, 8 departments, filters, search and encyclopedia OK.");
   console.log("Gallery: 13 reserved placeholders, 7 internal notes, no private dashboard links.");
   console.log("Mobile: 390x844 viewport, keyboard menu and no horizontal overflow.");
   console.log("Privacy: no private repository requests; no uncaught page errors.");
