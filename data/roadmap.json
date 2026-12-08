@@ -66,8 +66,9 @@
       "statusGroup": "review",
       "summary": "Hay seis incrementos preparados, pero las suites de la candidata no se han ejecutado. La aceptación exige demostrar el flujo real de juego.",
       "details": [
-        "Probar esquivas de extremo a extremo en Roguelite, Coliseo y Panteón.",
+        "Probar esquivas de extremo a extremo en Roguelite y Coliseo, los dos modos obligatorios de VJ-01.",
         "Comprobar evento, anfitrión, métrica y perfil, continuidad entre oleadas y reinicio entre encuentros.",
+        "Conservar la cobertura de Panteón para la ampliación posterior; no es una puerta de VJ-01.",
         "Validar las interacciones físicas del secreto y del objeto destructible."
       ]
     },
@@ -93,11 +94,11 @@
       "category": "Mundos",
       "status": "Candidata · estructura en revisión",
       "statusGroup": "review",
-      "summary": "La entrega contiene 15 mapas grandes candidatos y una arena técnica de jefe. La jerarquía Reino → Mundos → Niveles está aceptada, pero la distribución y la asignación de mapas siguen pendientes.",
+      "summary": "La entrega contiene 15 mapas grandes candidatos y una arena técnica de jefe. La jerarquía Reino → Mundos → Niveles está aceptada, pero el inventario y el recorrido inicial siguen pendientes de validación.",
       "details": [
-        "Se estudia una propuesta de tres mundos con cinco niveles candidatos cada uno.",
-        "La propuesta 3 × 5 no está aprobada y no hay asignación definitiva de los mapas.",
-        "Mundos debe validar recorrido, conectividad y escenas; no se ha integrado la candidata."
+        "Mundos debe clasificar los 15 mapas candidatos y la arena técnica dentro de la jerarquía Reino → Mundos → Niveles.",
+        "La selección de cinco mapas y un jefe definitivo sigue siendo una propuesta pendiente de validación.",
+        "No constituye un límite productivo aprobado ni una asignación definitiva; la candidata no está integrada."
       ]
     },
     {
@@ -137,11 +138,12 @@
       "category": "Interfaz",
       "status": "Candidata · regresión pendiente",
       "statusGroup": "review",
-      "summary": "La entrega móvil sigue en borrador y sin regresión aceptada. VJ-01 necesita navegación, HUD, guardados y controles funcionales.",
+      "summary": "La entrega móvil sigue en borrador y sin regresión aceptada. VJ-01 necesita navegación, HUD, guardados y controles funcionales para Roguelite y Coliseo, con selección de los cuatro guardianes y soporte verificable en Windows y Android.",
       "details": [
-        "Cubrir Roguelite, Coliseo y Panteón.",
+        "Cubrir los dos modos obligatorios de VJ-01: Roguelite y Coliseo.",
         "Permitir seleccionar y utilizar a los cuatro guardianes.",
-        "Verificar soporte en Windows y Android."
+        "Verificar soporte en Windows y Android.",
+        "Conservar Panteón como ampliación posterior, sin presentarlo como modo jugable de VJ-01."
       ]
     },
     {
@@ -168,11 +170,11 @@
       "category": "Roguelite",
       "status": "Planificado · estructura de mapas en revisión",
       "statusGroup": "planned",
-      "summary": "Preparar el primer recorrido con la jerarquía Reino → Mundos → Niveles y desbloqueo progresivo entre mundos.",
+      "summary": "Preparar el primer recorrido con la jerarquía Reino → Mundos → Niveles y desbloqueo progresivo entre mundos, a partir del inventario real de Marcas de Ceniza.",
       "details": [
-        "Se estudia una propuesta de tres mundos con cinco niveles candidatos cada uno, todavía no aprobada.",
-        "Los 15 mapas grandes candidatos y la arena técnica de jefe deben clasificarse y validarse.",
-        "No existe un límite fijo de cinco mapas ni una asignación definitiva de niveles."
+        "Clasificar los 15 mapas grandes candidatos y la arena técnica de jefe.",
+        "La selección de cinco mapas y un jefe definitivo sigue siendo una propuesta pendiente de validación.",
+        "No existe un límite productivo aprobado ni una asignación definitiva de niveles."
       ]
     },
     {
@@ -183,26 +185,11 @@
       "category": "Modos de juego",
       "status": "Planificado",
       "statusGroup": "planned",
-      "summary": "Completar el bucle oficial del Coliseo para partidas de oleadas.",
+      "summary": "Completar el modo oficial de oleadas requerido por VJ-01.",
       "details": [
-        "Oleadas infinitas.",
-        "Intermisiones entre oleadas.",
-        "Escalado progresivo."
-      ]
-    },
-    {
-      "id": "h05-pantheon",
-      "phase": "H05",
-      "window": "22–28 dic 2026",
-      "title": "Panteón",
-      "category": "Modos de juego",
-      "status": "Planificado",
-      "statusGroup": "planned",
-      "summary": "Completar el bucle oficial de desafíos de jefes.",
-      "details": [
-        "Desbloqueo de jefes tras derrotarlos.",
-        "Mayor dificultad en los desafíos.",
-        "Sucesiones de encuentros."
+        "Oleadas sin una última oleada obligatoria, con dificultad progresiva y enemigos/élites.",
+        "Intermisiones, compras y mejoras.",
+        "Recompensas, récords, derrota/salida y regreso al refugio."
       ]
     },
     {
@@ -229,12 +216,13 @@
       "category": "Primera versión jugable",
       "status": "Objetivo VJ-01",
       "statusGroup": "planned",
-      "summary": "Validar una partida completa y funcional en los tres modos, con los cuatro guardianes y las plataformas previstas.",
+      "summary": "Validar una partida completa y funcional en Roguelite y Coliseo, con los cuatro guardianes y las plataformas previstas.",
       "details": [
-        "Roguelite, Coliseo y Panteón.",
+        "Roguelite y Coliseo como únicos modos obligatorios de VJ-01.",
         "Darien, Lía, Mirea e Ivar.",
-        "Guardados, controles y rendimiento.",
-        "Exportaciones Windows y Android."
+        "Recorrido completo: inicio, selección, refugio, actividad, recompensa, guardado/recuperación, salida y derrota.",
+        "Controles, rendimiento y exportaciones Windows y Android.",
+        "Panteón queda fuera de esta puerta y se conserva para una ampliación posterior."
       ],
       "caution": "07/01/2027 es un objetivo ambicioso de planificación, no una fecha garantizada ni un anuncio de lanzamiento público."
     },
@@ -256,6 +244,23 @@
       "caution": "Estos objetivos no forman parte del requisito de contenido completo de VJ-01."
     },
     {
+      "id": "h09-pantheon",
+      "phase": "H09",
+      "window": "Ampliación posterior",
+      "title": "Panteón · ampliación posterior",
+      "category": "Modos de juego",
+      "status": "Aplazado · conservar trabajo existente",
+      "statusGroup": "future",
+      "summary": "Panteón queda fuera de la puerta de publicación VJ-01 y se conserva íntegramente para una ampliación posterior.",
+      "details": [
+        "Conservar host, código, recursos, IDs, contratos, documentación y pruebas existentes.",
+        "Modo oficial con jefes descubiertos desde contenido productivo, variantes, desafíos y sucesiones.",
+        "Dificultad, victoria/derrota y registros de victorias.",
+        "No confundir la práctica técnica con el modo oficial ni presentarlo como jugable en VJ-01."
+      ],
+      "caution": "Panteón no bloquea la primera versión jugable y no se elimina del proyecto."
+    },
+    {
       "id": "h09-expansions",
       "phase": "H09",
       "window": "Expansiones futuras",
@@ -263,10 +268,10 @@
       "category": "Expansiones",
       "status": "Expansiones futuras",
       "statusGroup": "future",
-      "summary": "Ampliar el universo narrativo y valorar funciones sociales posteriores.",
+      "summary": "Ampliar el universo narrativo y valorar funciones y modos posteriores a VJ-01.",
       "details": [
-        "Historias individuales, comenzando por Darien.",
-        "Sael, Aylin y otros guardianes.",
+        "Panteón oficial, conservando el trabajo existente para su ampliación posterior.",
+        "Historias individuales, comenzando por Darien; Sael, Aylin y otros guardianes.",
         "Amigos y clasificaciones.",
         "Cooperativo fuera del modo Historia."
       ]
