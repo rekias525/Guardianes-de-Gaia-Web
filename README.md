@@ -22,7 +22,7 @@ Las fases tienen alcances diferentes; no se debe presentar ese valor como porcen
 
 La sección pública resume H02–H09 del Plan Maestro R47. H02 sigue activa y la secuencia de integración es G03 → M01 → C01 → W01 → V01 → U01. G03 fue aceptada excepcionalmente para continuar H02 sobre evidencia local; no equivale a CI remota ni a pruebas físicas. Las demás entregas siguen como candidatas o en desarrollo y no se consideran integradas por estar publicadas en PR.
 
-**Objetivo VJ-01: 07/01/2027.** Es una meta de planificación ambiciosa, no una fecha comprometida ni un anuncio de lanzamiento público. El alcance obligatorio incluye Roguelite, Coliseo y Panteón, los cuatro guardianes (Darien, Lía, Mirea e Ivar) y las plataformas Windows y Android. La última instrucción de Dirección General confirma los tres modos; la fase y ventana específicas de Panteón siguen pendientes de sincronización con el calendario R47.
+**Objetivo VJ-01: 07/01/2027.** Es una meta de planificación ambiciosa, no una fecha comprometida ni un anuncio de lanzamiento público. El alcance obligatorio mantiene Roguelite y Coliseo, los cuatro guardianes (Darien, Lía, Mirea e Ivar) y las plataformas Windows y Android. Panteón queda aplazado a una ampliación posterior y se conserva íntegramente.
 
 La jerarquía de Mundos queda definida como **Reino → Mundos → Niveles**, con desbloqueo progresivo entre mundos. Marcas de Ceniza es el reino piloto. Mundos debe clasificar los quince mapas grandes candidatos y la arena técnica; la selección de cinco mapas y un jefe definitivo sigue siendo una propuesta pendiente de validación, no un límite productivo ni una estructura 3 × 5 aprobada.
 
@@ -66,7 +66,7 @@ Cada cifra incluye su propio significado:
 - Logros: validación histórica de reglas en R42, no certificación de la candidata actual.
 - Recursos visuales: recursos provisionales, no aprobaciones definitivas.
 - G03: tasa de comprobaciones locales superadas; no equivale a CI remota ni a finalización del sistema.
-- M01 y C02: trabajo preparado o bloqueado que aún no tiene validación de motor. M01 necesita pruebas de extremo a extremo en Roguelite, Coliseo y Panteón, los tres modos obligatorios de VJ-01. Los eventos simulados en fixtures no bastan.
+- M01 y C02: trabajo preparado o bloqueado que aún no tiene validación de motor. M01 necesita pruebas de extremo a extremo en Roguelite y Coliseo, los dos modos obligatorios de VJ-01; la cobertura de Panteón se conserva para su ampliación posterior. Los eventos simulados en fixtures no bastan.
 
 No se deben sumar los porcentajes de tarjetas ni usarlos como porcentaje global del juego. La primera versión jugable sigue pendiente.
 
@@ -125,7 +125,7 @@ Los valores de `statusKind` admitidos son `approved`, `idea`, `design` y `pendin
 El contenido público de la web debe mantenerse alineado con las últimas decisiones aprobadas por Dirección General.
 
 - No presentar cinco mapas como límite del primer reino. Usar la jerarquía Reino → Mundos → Niveles.
-- Mantener como requisitos de VJ-01 Roguelite, Coliseo y Panteón, los cuatro guardianes y Windows + Android. No asignar una ventana específica a Panteón hasta sincronizar el calendario con la última instrucción de Dirección General.
+- Mantener como requisitos de VJ-01 Roguelite y Coliseo, los cuatro guardianes y Windows + Android. Panteón queda aplazado y conservado para una ampliación posterior.
 - Presentar 07/01/2027 únicamente como objetivo ambicioso de planificación, no como fecha garantizada ni lanzamiento público.
 - Distinguir el arsenal inicial y los logros imprescindibles de los catálogos completos de 350 armas y 120 logros, que no son requisitos completos de VJ-01.
 - Mantener la fecha del panel sincronizada con `data/progress.json`; comprobar el estado de PRs antes de cambiar porcentajes o marcar tareas como aceptadas.
@@ -135,7 +135,7 @@ El contenido público de la web debe mantenerse alineado con las últimas decisi
 ## Actualización editorial — propuesta de Mundos y validación de M01 (08/12/2026)
 
 - Mundos debe clasificar los 15 mapas candidatos y la arena técnica. La selección de cinco mapas y un jefe definitivo sigue siendo una propuesta pendiente de validación; no hay un límite productivo aprobado ni asignación definitiva.
-- M01 sigue sin aceptación: faltan pruebas E2E reales de esquivas en Roguelite, Coliseo y Panteón, los tres modos obligatorios de VJ-01. Un evento emitido manualmente en un fixture no demuestra el flujo de juego.
+- M01 sigue sin aceptación: faltan pruebas E2E reales de esquivas en Roguelite y Coliseo, los dos modos obligatorios de VJ-01. La cobertura de Panteón se conserva para la ampliación posterior. Un evento emitido manualmente en un fixture no demuestra el flujo de juego.
 - V02 sigue en desarrollo. En R42, Darien es el único con idle P08 y walk P06 aceptados visualmente; Lía, Mirea e Ivar requieren originales completos y aceptación. No convertir recursos provisionales en contenido definitivo.
 - Mantener todos los porcentajes del panel vinculados a su definición y no inferir finalización global del videojuego.
 
