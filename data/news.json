@@ -1,0 +1,132 @@
+{
+  "updatedAt": "8 de diciembre de 2026",
+  "methodology": "Este archivo es la fuente editorial de la sección pública de noticias. Publica únicamente hechos confirmados, separa propuestas de decisiones aprobadas y no convierte fechas objetivo en promesas de lanzamiento. Orden: fecha más reciente y prioridad descendente.",
+  "categories": [
+    {
+      "id": "all",
+      "label": "Todas"
+    },
+    {
+      "id": "development",
+      "label": "Desarrollo"
+    },
+    {
+      "id": "plan",
+      "label": "Plan maestro"
+    },
+    {
+      "id": "worlds",
+      "label": "Mundos"
+    },
+    {
+      "id": "universe",
+      "label": "Universo"
+    },
+    {
+      "id": "visual",
+      "label": "Arte y galería"
+    },
+    {
+      "id": "web",
+      "label": "Web oficial"
+    }
+  ],
+  "items": [
+    {
+      "id": "2026-12-08-progress-metrics",
+      "date": "2026-12-08",
+      "dateLabel": "08 DIC · 2026",
+      "order": 10,
+      "category": "web",
+      "categoryLabel": "WEB OFICIAL · PANEL DE PROGRESO",
+      "title": "El panel de progreso ahora explica qué mide cada cifra",
+      "summary": "Aclaramos la diferencia entre hitos del Plan R47, datos históricos de R42, recursos visuales provisionales y pruebas locales o pendientes. Cada indicador explica su alcance y evita comparaciones engañosas. Todavía no existe un porcentaje global fiable del videojuego terminado.",
+      "link": "#progreso",
+      "linkLabel": "Consultar el panel"
+    },
+    {
+      "id": "2026-12-08-devlog",
+      "date": "2026-12-08",
+      "dateLabel": "08 DIC · 2026",
+      "order": 9,
+      "category": "development",
+      "categoryLabel": "DIARIO · SEGUIMIENTO AMPLIADO",
+      "title": "El diario muestra las fases y las validaciones pendientes",
+      "summary": "Ampliamos el seguimiento público para distinguir la base estable, las entregas candidatas y las pruebas que todavía faltan. También se detallan el alcance de VJ-01 y las próximas puertas de integración, sin presentar objetivos de planificación como fechas garantizadas.",
+      "link": "#desarrollo",
+      "linkLabel": "Consultar el diario"
+    },
+    {
+      "id": "2026-12-08-vj01",
+      "date": "2026-12-08",
+      "dateLabel": "08 DIC · 2026",
+      "order": 8,
+      "category": "plan",
+      "categoryLabel": "PLAN MAESTRO · ALCANCE VJ-01",
+      "title": "Se actualiza el objetivo de la primera versión jugable",
+      "summary": "La primera versión mantiene los tres modos (Roguelite, Coliseo y Panteón), los cuatro guardianes (Darien, Lía, Mirea e Ivar) y las plataformas Windows y Android. Marcas de Ceniza se organizará como Reino → Mundos → Niveles. El 7 de enero de 2027 es un objetivo de planificación ambicioso, no una fecha garantizada ni un anuncio de lanzamiento público.",
+      "link": "#futuro",
+      "linkLabel": "Consultar la hoja de ruta"
+    },
+    {
+      "id": "2026-12-08-ash-marks-worlds",
+      "date": "2026-12-08",
+      "dateLabel": "08 DIC · 2026",
+      "order": 7,
+      "category": "worlds",
+      "categoryLabel": "MUNDOS · PROPUESTA EN REVISIÓN",
+      "title": "Marcas de Ceniza estudia una estructura de tres mundos",
+      "summary": "Se está evaluando una distribución candidata de tres mundos con cinco niveles cada uno. La propuesta aún debe validarse: los 15 mapas existentes no están asignados individualmente a esos niveles y la arena técnica de jefe permanece separada. No se considera contenido integrado ni una estructura definitiva.",
+      "link": "#galeria",
+      "linkLabel": "Consultar el inventario"
+    },
+    {
+      "id": "2026-12-08-encyclopedia",
+      "date": "2026-12-08",
+      "dateLabel": "08 DIC · 2026",
+      "order": 6,
+      "category": "universe",
+      "categoryLabel": "ENCICLOPEDIA · NUEVA SECCIÓN",
+      "title": "El códice de Gaia incorpora 42 fichas individuales",
+      "summary": "Ya puedes consultar 42 fichas individuales: criaturas, jefes, mundos, compañeros y habilidades. Cada una separa los datos registrados de los aspectos pendientes, muestra sus relaciones y señala si dispone de ilustración aprobada. Las historias individuales se escribirán cuando la historia principal esté terminada.",
+      "link": "#enciclopedia",
+      "linkLabel": "Explorar la enciclopedia"
+    },
+    {
+      "id": "2026-12-07-gallery",
+      "date": "2026-12-07",
+      "dateLabel": "07 DIC · 2026",
+      "order": 5,
+      "category": "visual",
+      "categoryLabel": "MATERIAL VISUAL · GALERÍA ABIERTA",
+      "title": "La galería reúne los primeros recursos originales",
+      "summary": "Ya puedes consultar atlas de Darien, comparativas de armas y vistas técnicas candidatas de Marcas de Ceniza. Cada material está identificado por su estado: aceptado visualmente, provisional o candidato. No son capturas de gameplay ni contenido final.",
+      "link": "#galeria",
+      "linkLabel": "Ver la galería"
+    },
+    {
+      "id": "2026-12-07-progress-dashboard",
+      "date": "2026-12-07",
+      "dateLabel": "07 DIC · 2026",
+      "order": 4,
+      "category": "web",
+      "categoryLabel": "DESARROLLO · NUEVO PANEL PÚBLICO",
+      "title": "Ya puedes consultar el avance de cada departamento",
+      "summary": "Incorporamos un panel de seguimiento con el estado del backlog, indicadores técnicos y cifras verificables de sistemas como logros, recursos visuales y persistencia. Los porcentajes distinguen tareas aceptadas, trabajo provisional y pruebas realizadas para no confundir preparación con contenido terminado.",
+      "link": "#departamentos",
+      "linkLabel": "Consultar los equipos"
+    },
+    {
+      "id": "2026-12-07-website-launch",
+      "date": "2026-12-07",
+      "dateLabel": "07 DIC · 2026",
+      "order": 3,
+      "category": "web",
+      "categoryLabel": "WEB OFICIAL · PRIMERA PUBLICACIÓN",
+      "title": "La web oficial de Guardianes de Gaia ya está en línea",
+      "summary": "Estrenamos este espacio público para reunir información del juego, noticias y avances confirmados. La página crecerá con nuevos contenidos a medida que avance el desarrollo, manteniendo separada la información pública de la documentación interna.",
+      "link": "#inicio",
+      "linkLabel": "Volver al inicio"
+    }
+  ]
+}
