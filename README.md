@@ -204,3 +204,14 @@ La sección `#futuro` conserva el resumen de las fases H02–H09 y añade un cat
 - Las ideas de la enciclopedia no se duplican en este catálogo: conservan su propio registro en `data/encyclopedia.json`.
 
 Para mantenerlo actualizado, editar `data/roadmap.json` y conservar la distinción entre estado real, planificación y objetivos futuros. No marcar una entrega como aceptada sin decisión y evidencia de Dirección General.
+
+
+## Publicación segura de la galería
+
+La galería pública no debe cargar imágenes ni enlazar documentación desde el repositorio privado `Guardianes-de-Gaia-2D`.
+
+- Los sprites de Darien, las siete comparativas del arsenal y las cuatro vistas técnicas de Marcas de Ceniza se muestran como marcadores de material reservado mientras no exista una copia expresamente autorizada para difusión pública.
+- No se copian recursos del videojuego al repositorio web por defecto.
+- No se enlazan PR ni carpetas del repositorio privado desde la web pública.
+- Para publicar una imagen, primero debe aprobarse su difusión y después incorporarse como archivo local a `assets/` en este repositorio.
+- La ficha, el nombre, la categoría y el estado editorial pueden mantenerse visibles sin exponer los archivos originales.
