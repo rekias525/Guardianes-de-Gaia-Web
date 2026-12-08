@@ -22,9 +22,9 @@ Las fases tienen alcances diferentes; no se debe presentar ese valor como porcen
 
 La sección pública resume H02–H09 del Plan Maestro R47. H02 sigue activa y la secuencia de integración es G03 → M01 → C01 → W01 → V01 → U01. G03 fue aceptada excepcionalmente para continuar H02 sobre evidencia local; no equivale a CI remota ni a pruebas físicas. Las demás entregas siguen como candidatas o en desarrollo y no se consideran integradas por estar publicadas en PR.
 
-**Objetivo VJ-01: 07/01/2027.** Es una meta de planificación ambiciosa, no una fecha comprometida ni un anuncio de lanzamiento público. El alcance obligatorio mantiene los tres modos (Roguelite, Coliseo y Panteón), los cuatro guardianes (Darien, Lía, Mirea e Ivar) y las plataformas Windows y Android.
+**Objetivo VJ-01: 07/01/2027.** Es una meta de planificación ambiciosa, no una fecha comprometida ni un anuncio de lanzamiento público. El alcance obligatorio mantiene Roguelite y Coliseo, los cuatro guardianes (Darien, Lía, Mirea e Ivar) y las plataformas Windows y Android. Panteón queda aplazado a una ampliación posterior y se conserva íntegramente.
 
-La jerarquía de Mundos queda definida como **Reino → Mundos → Niveles**, con desbloqueo progresivo entre mundos. Marcas de Ceniza es el reino piloto; no hay un límite fijo de cinco mapas. Se estudia una propuesta de tres mundos con cinco niveles candidatos cada uno, todavía no aprobada y sin asignación definitiva de mapas. Los quince mapas grandes candidatos y la arena técnica de jefe deben clasificarse y validarse antes de contarlos como contenido integrado.
+La jerarquía de Mundos queda definida como **Reino → Mundos → Niveles**, con desbloqueo progresivo entre mundos. Marcas de Ceniza es el reino piloto. Mundos debe clasificar los quince mapas grandes candidatos y la arena técnica; la selección de cinco mapas y un jefe definitivo sigue siendo una propuesta pendiente de validación, no un límite productivo ni una estructura 3 × 5 aprobada.
 
 Para VJ-01 se requiere un arsenal inicial seleccionado y logros imprescindibles para las actividades reales; no se exige completar las 350 armas ni los 120 logros. Los catálogos completos siguen como objetivos del juego completo.
 
@@ -66,7 +66,7 @@ Cada cifra incluye su propio significado:
 - Logros: validación histórica de reglas en R42, no certificación de la candidata actual.
 - Recursos visuales: recursos provisionales, no aprobaciones definitivas.
 - G03: tasa de comprobaciones locales superadas; no equivale a CI remota ni a finalización del sistema.
-- M01 y C02: trabajo preparado o bloqueado que aún no tiene validación de motor. M01 necesita pruebas de extremo a extremo en los tres modos oficiales; los eventos simulados en fixtures no bastan.
+- M01 y C02: trabajo preparado o bloqueado que aún no tiene validación de motor. M01 necesita pruebas de extremo a extremo en Roguelite y Coliseo, los dos modos obligatorios de VJ-01; la cobertura de Panteón se conserva para su ampliación posterior. Los eventos simulados en fixtures no bastan.
 
 No se deben sumar los porcentajes de tarjetas ni usarlos como porcentaje global del juego. La primera versión jugable sigue pendiente.
 
@@ -125,7 +125,7 @@ Los valores de `statusKind` admitidos son `approved`, `idea`, `design` y `pendin
 El contenido público de la web debe mantenerse alineado con la última decisión de Dirección General en la PR #99 del repositorio del videojuego.
 
 - No presentar cinco mapas como límite del primer reino. Usar la jerarquía Reino → Mundos → Niveles.
-- Mantener como requisitos de VJ-01 los tres modos, los cuatro guardianes y Windows + Android.
+- Mantener como requisitos de VJ-01 Roguelite y Coliseo, los cuatro guardianes y Windows + Android. Panteón queda aplazado y conservado para una ampliación posterior.
 - Presentar 07/01/2027 únicamente como objetivo ambicioso de planificación, no como fecha garantizada ni lanzamiento público.
 - Distinguir el arsenal inicial y los logros imprescindibles de los catálogos completos de 350 armas y 120 logros, que no son requisitos completos de VJ-01.
 - Mantener la fecha del panel sincronizada con `data/progress.json`; comprobar el estado de PRs antes de cambiar porcentajes o marcar tareas como aceptadas.
@@ -134,8 +134,8 @@ El contenido público de la web debe mantenerse alineado con la última decisió
 
 ## Actualización editorial — propuesta de Mundos y validación de M01 (08/12/2026)
 
-- Se estudia una distribución candidata de Marcas de Ceniza de tres mundos con cinco niveles cada uno. No está aprobada y no se asignan todavía los 15 mapas a niveles concretos; la arena técnica de jefe permanece separada.
-- M01 sigue sin aceptación: las pruebas E2E reales de esquivas en Roguelite, Coliseo y Panteón no se han ejecutado. Un evento emitido manualmente en un fixture no demuestra el flujo de juego.
+- Mundos debe clasificar los 15 mapas candidatos y la arena técnica. La selección de cinco mapas y un jefe definitivo sigue siendo una propuesta pendiente de validación; no hay un límite productivo aprobado ni asignación definitiva.
+- M01 sigue sin aceptación: faltan pruebas E2E reales de esquivas en Roguelite y Coliseo, los dos modos obligatorios de VJ-01. La cobertura de Panteón se conserva para la ampliación posterior. Un evento emitido manualmente en un fixture no demuestra el flujo de juego.
 - V02 sigue en desarrollo. En R42, Darien es el único con idle P08 y walk P06 aceptados visualmente; Lía, Mirea e Ivar requieren originales completos y aceptación. No convertir recursos provisionales en contenido definitivo.
 - Mantener todos los porcentajes del panel vinculados a su definición y no inferir finalización global del videojuego.
 
@@ -198,7 +198,7 @@ La sección `#futuro` conserva el resumen de las fases H02–H09 y añade un cat
 - El catálogo permite filtrar por estado y buscar por fase, título, categoría, resumen y detalles.
 - H02 y sus entregas G03, M01, C01, W01, V01, V02 y U01 mantienen sus estados diferenciados. Una aceptación excepcional basada en evidencia local no se presenta como CI remota ni como prueba física.
 - H03–H07 resumen el trabajo planificado para VJ-01. El objetivo del 07/01/2027 sigue siendo ambicioso y no garantizado.
-- La propuesta de Marcas de Ceniza de tres mundos con cinco niveles candidatos cada uno permanece en revisión; los mapas no están asignados ni se consideran integrados.
+- La selección propuesta de cinco mapas de los quince candidatos y un jefe definitivo permanece pendiente de validación por Mundos; no es un límite productivo aprobado y los recursos no se consideran integrados.
 - H08 identifica objetivos del juego completo, como siete reinos, 105–140 mapas normales de referencia, siete escenarios de jefe, 350 armas, 120 logros, equilibrio y evento del Vacío.
 - H09 recoge historia individual y funciones sociales como expansiones futuras.
 - Las ideas de la enciclopedia no se duplican en este catálogo: conservan su propio registro en `data/encyclopedia.json`.
