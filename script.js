@@ -492,6 +492,7 @@ async function loadRoadmapCatalog(){
       });
       filtersRoot.append(button);
     });
+    filtersRoot.hidden=false;
   };
 
   const createCard=item=>{
@@ -540,11 +541,15 @@ async function loadRoadmapCatalog(){
     updatedAt=data.updatedAt||"sin fecha";
     renderFilters();
     renderCatalog();
+    search.disabled=false;
     search.addEventListener("input",()=>{
       searchTerm=search.value;
       renderCatalog();
     });
   }catch(error){
+    filtersRoot.replaceChildren();
+    filtersRoot.hidden=true;
+    search.disabled=true;
     count.textContent="No se ha podido cargar el catálogo. La hoja de ruta general sigue disponible.";
     grid.replaceChildren(make("p","roadmap-empty","El catálogo detallado no está disponible en este momento."));
   }
