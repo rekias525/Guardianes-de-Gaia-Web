@@ -28,12 +28,17 @@ const publicFiles = [
 ];
 
 const privatePattern = /https?:\/\/(?:raw\.githubusercontent\.com|github\.com)\/rekias525\/Guardianes-de-Gaia-2D\//i;
+const privatePullRequestPattern = /\bPR\s*#?\s*\d+\b|\/pull\/\d+/i;
 for (const file of publicFiles) {
-  if (privatePattern.test(read(file))) {
+  const content = read(file);
+  if (privatePattern.test(content)) {
     fail(file + ": contiene un enlace directo al repositorio privado del videojuego");
   }
+  if (privatePullRequestPattern.test(content)) {
+    fail(file + ": contiene un identificador de PR interna del videojuego");
+  }
 }
-if (!errors.length) pass("Los archivos públicos no contienen enlaces directos al repositorio privado.");
+if (!errors.length) pass("Los archivos públicos no contienen enlaces ni referencias a PR privadas.");
 
 const html = read("index.html");
 const ids = [...html.matchAll(/\bid=["']([^"']+)["']/g)].map((match) => match[1]);
