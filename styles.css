@@ -435,3 +435,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .roadmap-empty{grid-column:1/-1;color:var(--muted);font-size:11px}
 @media(max-width:900px){.roadmap-catalog-heading{align-items:start;flex-direction:column;gap:10px}.roadmap-catalog-tools{align-items:stretch;flex-direction:column}.roadmap-search{min-width:0}}
 @media(max-width:620px){.roadmap-catalog{padding:18px}.roadmap-catalog-grid{grid-template-columns:1fr}.roadmap-catalog-card{padding:16px}.roadmap-catalog-state{margin-left:0}}
+
+
+/* Recursos internos reservados: la galería pública no carga archivos del juego privado. */
+.gallery-private-placeholder{border:1px solid #33473a;background:radial-gradient(ellipse at center,#24382b 0%,#142019 74%);cursor:default}
+.gallery-private-placeholder>span{font-size:25px;color:var(--gold);opacity:.8}
+.gallery-private-placeholder b{color:var(--cream);font:500 15px var(--serif)}
+.gallery-private-placeholder small{max-width:190px;color:#8f9d91;font-size:9px;line-height:1.6;text-align:center}
+.gallery-source-note{display:inline-block;margin:12px 0 0;padding-left:9px;border-left:2px solid #536253;color:#89968b;font-size:9px;line-height:1.7}
