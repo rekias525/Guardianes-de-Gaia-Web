@@ -188,3 +188,19 @@ Criterios editoriales:
 - No presentar una PR abierta como código integrado ni pruebas preparadas como pruebas ejecutadas.
 - No anunciar fechas de lanzamiento: los objetivos de planificación no son promesas.
 - No publicar información privada, enlaces de acceso interno ni materiales no autorizados.
+
+
+## Catálogo público de futuras implementaciones
+
+La sección `#futuro` conserva el resumen de las fases H02–H09 y añade un catálogo filtrable alimentado por `data/roadmap.json`.
+
+- Los estados disponibles son `active`, `review`, `planned` y `future`.
+- El catálogo permite filtrar por estado y buscar por fase, título, categoría, resumen y detalles.
+- H02 y sus entregas G03, M01, C01, W01, V01, V02 y U01 mantienen sus estados diferenciados. Una aceptación excepcional basada en evidencia local no se presenta como CI remota ni como prueba física.
+- H03–H07 resumen el trabajo planificado para VJ-01. El objetivo del 07/01/2027 sigue siendo ambicioso y no garantizado.
+- La propuesta de Marcas de Ceniza de tres mundos con cinco niveles candidatos cada uno permanece en revisión; los mapas no están asignados ni se consideran integrados.
+- H08 identifica objetivos del juego completo, como siete reinos, 105–140 mapas normales de referencia, siete escenarios de jefe, 350 armas, 120 logros, equilibrio y evento del Vacío.
+- H09 recoge historia individual y funciones sociales como expansiones futuras.
+- Las ideas de la enciclopedia no se duplican en este catálogo: conservan su propio registro en `data/encyclopedia.json`.
+
+Para mantenerlo actualizado, editar `data/roadmap.json` y conservar la distinción entre estado real, planificación y objetivos futuros. No marcar una entrega como aceptada sin decisión y evidencia de Dirección General.
