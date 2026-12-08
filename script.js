@@ -364,14 +364,14 @@ async function loadNews(){
   });
   const dateNode=item=>{
     const date=make("div","news-date");
-    const parts=String(item.dateLabel||"").trim().split(/\\s+/);
+    const parts=String(item.dateLabel||"").trim().split(" ").filter(Boolean);
     date.append(make("b","",parts.shift()||"—"));
     date.append(make("span","",parts.join(" ")||"FECHA NO INDICADA"));
     return date;
   };
   const safeHref=value=>{
     const href=String(value||"");
-    return href.startsWith("#")||/^https:\\/\\//i.test(href)?href:null;
+    return href.startsWith("#")||href.startsWith("https://")?href:null;
   };
   const addNewsLink=(parent,item,featured)=>{
     const href=safeHref(item.link);
@@ -379,7 +379,7 @@ async function loadNews(){
     const link=make("a",featured?"news-featured-link":"news-arrow");
     link.href=href;
     link.setAttribute("aria-label",(item.linkLabel||"Consultar noticia")+": "+(item.title||""));
-    if(/^https:\\/\\//i.test(href)){
+    if(href.startsWith("https://")){
       link.target="_blank";
       link.rel="noopener noreferrer";
     }
