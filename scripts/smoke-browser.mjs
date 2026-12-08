@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { chromium } from "playwright";
+import AxeBuilder from "@axe-core/playwright";
 
 const browser = await chromium.launch({ headless: true });
 const pageErrors = [];
@@ -13,12 +14,34 @@ page.on("request", (request) => {
   }
 });
 
+async function auditAccessibility(label) {
+  const results = await new AxeBuilder({ page })
+    .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
+    .analyze();
+  const serious = results.violations.filter((item) => ["critical", "serious"].includes(item.impact));
+  console.log("Accessibility " + label + ": " + results.violations.length + " violation groups.");
+  for (const violation of results.violations) {
+    console.log(
+      "  [" + violation.impact + "] " + violation.id + ": " +
+      violation.help + " (" + violation.nodes.length + " elements)"
+    );
+  }
+  assert.equal(
+    serious.length,
+    0,
+    "Axe found serious or critical accessibility violations on " + label + ": " +
+      serious.map((item) => item.id).join(", ")
+  );
+}
+
 try {
   const response = await page.goto("http://127.0.0.1:4173/", { waitUntil: "domcontentloaded" });
   assert.equal(response?.status(), 200, "La portada debe responder HTTP 200.");
 
   await page.waitForSelector("#roadmap-catalog-grid .roadmap-catalog-card");
   await page.waitForSelector(".department-card");
+  await page.waitForSelector("#encyclopedia-grid .encyclopedia-card");
+  await page.waitForSelector("#news-feature .news-featured");
 
   const initialCards = await page.locator("#roadmap-catalog-grid .roadmap-catalog-card").count();
   assert.equal(initialCards, 16, "El catálogo debe mostrar las 16 entradas.");
@@ -35,6 +58,11 @@ try {
   const privateDashboardLinks = await page.locator(".department-link").count();
   assert.equal(privateDashboardLinks, 0, "El panel no debe mostrar enlaces a entregas privadas.");
 
+  const galleryNews = page.locator("#news-feature .news-featured");
+  await assert.doesNotMatch(await galleryNews.innerText(), /atlas de Darien, comparativas de armas y vistas técnicas/i);
+
+  await auditAccessibility("escritorio");
+
   await page.locator('[data-roadmap-filter="review"]').click();
   const reviewCards = await page.locator("#roadmap-catalog-grid .roadmap-catalog-card").count();
   assert.ok(reviewCards > 0, "El filtro En revisión debe mostrar resultados.");
@@ -44,9 +72,29 @@ try {
   assert.ok(searchCards > 0, "La búsqueda M01 debe encontrar al menos una entrada.");
 
   await page.setViewportSize({ width: 390, height: 844 });
+  const menuButton = page.locator(".menu-toggle");
+  await menuButton.focus();
+  await menuButton.press("Enter");
+  assert.equal(await menuButton.getAttribute("aria-expanded"), "true");
+  assert.equal(await menuButton.getAttribute("aria-label"), "Cerrar menú");
+  await page.keyboard.press("Escape");
+  assert.equal(await menuButton.getAttribute("aria-expanded"), "false");
+  assert.equal(await menuButton.getAttribute("aria-label"), "Abrir menú");
+  assert.equal(
+    await menuButton.evaluate((element) => document.activeElement === element),
+    true,
+    "Al cerrar con Escape, el foco debe volver al botón del menú."
+  );
+
+  await menuButton.press("Enter");
+  await page.locator('#nav a[href="#progreso"]').click();
+  assert.equal(await menuButton.getAttribute("aria-expanded"), "false");
+  assert.equal(await menuButton.getAttribute("aria-label"), "Abrir menú");
+
   await page.reload({ waitUntil: "domcontentloaded" });
   await page.waitForSelector("#roadmap-catalog-grid .roadmap-catalog-card");
   await page.waitForSelector(".department-card");
+  await page.waitForSelector("#encyclopedia-grid .encyclopedia-card");
 
   const mobile = await page.evaluate(() => ({
     width: window.innerWidth,
@@ -58,13 +106,15 @@ try {
       mobile.documentWidth + "px > " + mobile.width + "px."
   );
 
+  await auditAccessibility("móvil");
+
   assert.deepEqual(privateRequests, [], "El navegador no debe solicitar recursos del repositorio privado.");
   assert.deepEqual(pageErrors, [], "La página no debe producir excepciones JavaScript.");
 
-  console.log("Browser smoke test passed.");
-  console.log("Desktop: 16 roadmap cards, 8 departments, filters and search OK.");
+  console.log("Browser and accessibility tests passed.");
+  console.log("Desktop: 16 roadmap cards, 8 departments, filters, search and encyclopedia OK.");
   console.log("Gallery: 13 reserved placeholders, 7 internal notes, no private dashboard links.");
-  console.log("Mobile: 390x844 viewport without horizontal overflow.");
+  console.log("Mobile: 390x844 viewport, keyboard menu and no horizontal overflow.");
   console.log("Privacy: no private repository requests; no uncaught page errors.");
 } finally {
   await browser.close();
