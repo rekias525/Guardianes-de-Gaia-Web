@@ -1,0 +1,275 @@
+{
+  "updatedAt": "8 de diciembre de 2026",
+  "methodology": "Este catálogo resume el Plan Maestro R47 y el estado editorial público disponible el 8 de diciembre de 2026. «En curso» describe una fase activa; «En revisión» identifica entregas candidatas, propuestas o validaciones pendientes; «Planificado» indica trabajo futuro de VJ-01; «Más adelante» agrupa objetivos del juego completo y expansiones. Ninguna tarjeta convierte una propuesta o fecha objetivo en una función disponible.",
+  "filters": [
+    {
+      "id": "all",
+      "label": "Todas"
+    },
+    {
+      "id": "active",
+      "label": "En curso"
+    },
+    {
+      "id": "review",
+      "label": "En revisión"
+    },
+    {
+      "id": "planned",
+      "label": "Planificado"
+    },
+    {
+      "id": "future",
+      "label": "Más adelante"
+    }
+  ],
+  "items": [
+    {
+      "id": "h02-unification",
+      "phase": "H02",
+      "window": "08–14 dic 2026",
+      "title": "Unificación y validación del videojuego",
+      "category": "Integración",
+      "status": "Fase activa",
+      "statusGroup": "active",
+      "summary": "Coordinar las puertas de integración G03 → M01 → C01 → W01 → V01 → U01. Las candidatas no se fusionan hasta completar revisión y regresión.",
+      "details": [
+        "G03: persistencia tras derrota.",
+        "M01: logros imprescindibles y pruebas de juego real.",
+        "C01: combate y arsenal inicial.",
+        "W01: mundos y recorrido de Marcas de Ceniza.",
+        "V01: recursos visuales del arsenal inicial.",
+        "U01: interfaz y controles."
+      ]
+    },
+    {
+      "id": "g03-persistence",
+      "phase": "H02 · G03",
+      "window": "Puerta de integración",
+      "title": "Persistencia tras derrota",
+      "category": "Guardado",
+      "status": "Aceptación excepcional · evidencia local",
+      "statusGroup": "review",
+      "summary": "Dirección aceptó excepcionalmente la entrega sobre evidencia local: 70 comprobaciones y 3.455 aserciones contabilizadas, sin fallos.",
+      "details": [
+        "La aceptación local permite continuar H02, pero no equivale a CI remota.",
+        "Siguen pendientes las exportaciones Windows y Android y las pruebas físicas."
+      ]
+    },
+    {
+      "id": "m01-achievements",
+      "phase": "H02 · M01",
+      "window": "Puerta de integración",
+      "title": "Logros imprescindibles",
+      "category": "Logros y validación",
+      "status": "Candidata · E2E pendiente",
+      "statusGroup": "review",
+      "summary": "Hay seis incrementos preparados, pero las suites de la candidata no se han ejecutado. La aceptación exige demostrar el flujo real de juego.",
+      "details": [
+        "Probar esquivas de extremo a extremo en Roguelite, Coliseo y Panteón.",
+        "Comprobar evento, anfitrión, métrica y perfil, continuidad entre oleadas y reinicio entre encuentros.",
+        "Validar las interacciones físicas del secreto y del objeto destructible."
+      ]
+    },
+    {
+      "id": "c01-combat",
+      "phase": "H02 · C01",
+      "window": "Puerta de integración",
+      "title": "Combate y arsenal inicial",
+      "category": "Combate",
+      "status": "Candidata · revisión pendiente",
+      "statusGroup": "review",
+      "summary": "La entrega acumulada sigue pendiente de revisión e integración. VJ-01 necesita un arsenal inicial seleccionado, equilibrado y utilizable.",
+      "details": [
+        "No se exige completar ahora el catálogo de 350 armas.",
+        "Los IDs y recursos del arsenal deben ser auténticos; no se deben inventar."
+      ]
+    },
+    {
+      "id": "w01-worlds",
+      "phase": "H02 · W01",
+      "window": "Puerta de integración",
+      "title": "Mundos · Marcas de Ceniza",
+      "category": "Mundos",
+      "status": "Candidata · estructura en revisión",
+      "statusGroup": "review",
+      "summary": "La entrega contiene 15 mapas grandes candidatos y una arena técnica de jefe. La jerarquía Reino → Mundos → Niveles está aceptada, pero la distribución y la asignación de mapas siguen pendientes.",
+      "details": [
+        "Se estudia una propuesta de tres mundos con cinco niveles candidatos cada uno.",
+        "La propuesta 3 × 5 no está aprobada y no hay asignación definitiva de los mapas.",
+        "Mundos debe validar recorrido, conectividad y escenas; no se ha integrado la candidata."
+      ]
+    },
+    {
+      "id": "v01-arsenal-art",
+      "phase": "H02 · V01",
+      "window": "Puerta de integración",
+      "title": "Arsenal visual inicial",
+      "category": "Arte",
+      "status": "Candidata · recursos provisionales",
+      "statusGroup": "review",
+      "summary": "Se documentan 30 recursos provisionales: 5 equipables y 25 de laboratorio. No hay aprobaciones artísticas definitivas.",
+      "details": [
+        "Priorizar únicamente el arsenal inicial que valide Combate.",
+        "Los recursos provisionales no se presentan como arte definitivo ni como armas integradas."
+      ]
+    },
+    {
+      "id": "v02-guardians-art",
+      "phase": "H02 · V02",
+      "window": "Dependencia de VJ-01",
+      "title": "Arte de los cuatro guardianes",
+      "category": "Personajes",
+      "status": "Recuperación documental · aceptación pendiente",
+      "statusGroup": "review",
+      "summary": "En R42, Darien es el único guardián con idle P08 y caminata P06 aceptados visualmente. Lía, Mirea e Ivar conservan referencias y prototipos históricos, pero necesitan originales completos y aceptación.",
+      "details": [
+        "Darien: carrera R01 provisional y ataque P03 candidato, no aprobado ni integrado.",
+        "Lía, Mirea e Ivar: originales completos y aceptación pendientes.",
+        "La integración en motor y las pruebas siguen pendientes."
+      ]
+    },
+    {
+      "id": "u01-interface",
+      "phase": "H02 · U01",
+      "window": "Puerta de integración",
+      "title": "Interfaz y controles",
+      "category": "Interfaz",
+      "status": "Candidata · regresión pendiente",
+      "statusGroup": "review",
+      "summary": "La entrega móvil sigue en borrador y sin regresión aceptada. VJ-01 necesita navegación, HUD, guardados y controles funcionales.",
+      "details": [
+        "Cubrir Roguelite, Coliseo y Panteón.",
+        "Permitir seleccionar y utilizar a los cuatro guardianes.",
+        "Verificar soporte en Windows y Android."
+      ]
+    },
+    {
+      "id": "h03-common-core",
+      "phase": "H03",
+      "window": "15–21 dic 2026",
+      "title": "Núcleo jugable común",
+      "category": "Núcleo jugable",
+      "status": "Planificado",
+      "statusGroup": "planned",
+      "summary": "Preparar el recorrido común que permite seleccionar y utilizar a Darien, Lía, Mirea e Ivar.",
+      "details": [
+        "Movimiento y combate.",
+        "Animaciones y sockets.",
+        "HUD y guardado.",
+        "Retorno al refugio."
+      ]
+    },
+    {
+      "id": "h04-roguelite",
+      "phase": "H04",
+      "window": "22–28 dic 2026",
+      "title": "Roguelite · Marcas de Ceniza",
+      "category": "Roguelite",
+      "status": "Planificado · estructura de mapas en revisión",
+      "statusGroup": "planned",
+      "summary": "Preparar el primer recorrido con la jerarquía Reino → Mundos → Niveles y desbloqueo progresivo entre mundos.",
+      "details": [
+        "Se estudia una propuesta de tres mundos con cinco niveles candidatos cada uno, todavía no aprobada.",
+        "Los 15 mapas grandes candidatos y la arena técnica de jefe deben clasificarse y validarse.",
+        "No existe un límite fijo de cinco mapas ni una asignación definitiva de niveles."
+      ]
+    },
+    {
+      "id": "h05-coliseo",
+      "phase": "H05",
+      "window": "22–28 dic 2026",
+      "title": "Coliseo",
+      "category": "Modos de juego",
+      "status": "Planificado",
+      "statusGroup": "planned",
+      "summary": "Completar el bucle oficial del Coliseo para partidas de oleadas.",
+      "details": [
+        "Oleadas infinitas.",
+        "Intermisiones entre oleadas.",
+        "Escalado progresivo."
+      ]
+    },
+    {
+      "id": "h05-pantheon",
+      "phase": "H05",
+      "window": "22–28 dic 2026",
+      "title": "Panteón",
+      "category": "Modos de juego",
+      "status": "Planificado",
+      "statusGroup": "planned",
+      "summary": "Completar el bucle oficial de desafíos de jefes.",
+      "details": [
+        "Desbloqueo de jefes tras derrotarlos.",
+        "Mayor dificultad en los desafíos.",
+        "Sucesiones de encuentros."
+      ]
+    },
+    {
+      "id": "h06-progression",
+      "phase": "H06",
+      "window": "29 dic 2026–02 ene 2027",
+      "title": "Progresión y contenido esencial",
+      "category": "Progresión",
+      "status": "Planificado",
+      "statusGroup": "planned",
+      "summary": "Priorizar el contenido necesario para que VJ-01 tenga progresión, recompensas y objetivos funcionales.",
+      "details": [
+        "Arsenal inicial seleccionado.",
+        "Progresión y recompensas.",
+        "Logros imprescindibles para las actividades reales.",
+        "Las 350 armas y los 120 logros completos siguen siendo objetivos del juego completo, no requisitos completos de VJ-01."
+      ]
+    },
+    {
+      "id": "h07-vj01",
+      "phase": "H07",
+      "window": "03–07 ene 2027",
+      "title": "Primera versión jugable · VJ-01",
+      "category": "Primera versión jugable",
+      "status": "Objetivo VJ-01",
+      "statusGroup": "planned",
+      "summary": "Validar una partida completa y funcional en los tres modos, con los cuatro guardianes y las plataformas previstas.",
+      "details": [
+        "Roguelite, Coliseo y Panteón.",
+        "Darien, Lía, Mirea e Ivar.",
+        "Guardados, controles y rendimiento.",
+        "Exportaciones Windows y Android."
+      ],
+      "caution": "07/01/2027 es un objetivo ambicioso de planificación, no una fecha garantizada ni un anuncio de lanzamiento público."
+    },
+    {
+      "id": "h08-full-game",
+      "phase": "H08",
+      "window": "Objetivo del juego completo",
+      "title": "Contenido global y evento del Vacío",
+      "category": "Juego completo",
+      "status": "Objetivo del juego completo",
+      "statusGroup": "future",
+      "summary": "Ampliar el alcance más allá de la primera versión jugable.",
+      "details": [
+        "Siete reinos y una referencia de 105–140 mapas normales.",
+        "Siete escenarios de jefe.",
+        "Catálogo de 350 armas y 120 logros catalogados.",
+        "Equilibrio global y evento del Vacío."
+      ],
+      "caution": "Estos objetivos no forman parte del requisito de contenido completo de VJ-01."
+    },
+    {
+      "id": "h09-expansions",
+      "phase": "H09",
+      "window": "Expansiones futuras",
+      "title": "Historia y funciones sociales",
+      "category": "Expansiones",
+      "status": "Expansiones futuras",
+      "statusGroup": "future",
+      "summary": "Ampliar el universo narrativo y valorar funciones sociales posteriores.",
+      "details": [
+        "Historias individuales, comenzando por Darien.",
+        "Sael, Aylin y otros guardianes.",
+        "Amigos y clasificaciones.",
+        "Cooperativo fuera del modo Historia."
+      ]
+    }
+  ]
+}
