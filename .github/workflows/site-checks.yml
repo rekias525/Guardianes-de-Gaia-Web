@@ -24,3 +24,18 @@ jobs:
         run: node scripts/validate-site.mjs
       - name: Check JavaScript syntax
         run: node --check script.js
+      - name: Install browser test dependency
+        run: npm install --no-package-lock
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Start local preview server
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 --directory . >/tmp/guardianes-web.log 2>&1 &
+          for attempt in {1..30}; do
+            if curl -fsS http://127.0.0.1:4173/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/guardianes-web.log
+          exit 1
+      - name: Run desktop and mobile browser smoke tests
+        run: node scripts/smoke-browser.mjs
