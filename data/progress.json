@@ -19,9 +19,9 @@
       "accepted": 0,
       "total": 10,
       "percent": 0,
-      "status": "M01 candidata · E2E pendiente en los tres modos",
+      "status": "M01 candidata · E2E pendiente en los dos modos VJ-01",
       "kind": "blocked",
-      "summary": "PR106 está en borrador con seis incrementos autorizados y suites preparadas, pero no ejecutadas. La aceptación sigue pendiente de demostrar esquivas reales de extremo a extremo en Roguelite, Coliseo y Panteón: evento, anfitrión, métrica y perfil, continuidad entre oleadas y reinicio entre encuentros. Emitir el evento manualmente en un fixture no acredita el flujo real. Dirección eligió la opción A para M01-016: si se interrumpe una sala activa, reanudar desde el último checkpoint de sala despejada inicia un intento nuevo y reinicia el contador; no se autoriza checkpoint a mitad de sala. Las interacciones físicas del secreto y del objeto destructible siguen pendientes.",
+      "summary": "PR106 está en borrador con seis incrementos autorizados y suites preparadas, pero no ejecutadas. La aceptación exige demostrar esquivas reales de extremo a extremo en Roguelite y Coliseo: evento, anfitrión, métrica y perfil, continuidad entre oleadas y reinicio entre encuentros. La cobertura de Panteón se conserva para la ampliación posterior y no bloquea VJ-01. Emitir el evento manualmente en un fixture no acredita el flujo real. Dirección eligió la opción A para M01-016: si se interrumpe una sala activa, reanudar desde el último checkpoint de sala despejada inicia un intento nuevo y reinicia el contador; no se autoriza checkpoint a mitad de sala. Las interacciones físicas del secreto y del objeto destructible siguen pendientes.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/106"
     },
     {
@@ -41,9 +41,9 @@
       "accepted": 0,
       "total": 7,
       "percent": 0,
-      "status": "W01 candidata · propuesta 3 × 5 en revisión",
+      "status": "W01 candidata · recorrido inicial en revisión",
       "kind": "review",
-      "summary": "PR97 contiene 15 mapas grandes candidatos y una arena técnica. Dirección aprobó la jerarquía Reino → Mundos → Niveles y se estudia una distribución candidata de tres mundos con cinco niveles cada uno. La propuesta no está aprobada ni asigna todavía los mapas a niveles concretos. Mundos debe validar el recorrido, la conectividad y las escenas; la candidata no está integrada.",
+      "summary": "PR97 contiene 15 mapas grandes candidatos y una arena técnica. Dirección aprobó la jerarquía Reino → Mundos → Niveles. Mundos debe clasificar el inventario y proponer un recorrido compacto; la selección de cinco mapas y un jefe definitivo sigue pendiente de validación y no constituye un límite productivo aprobado. La candidata no está integrada.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/97"
     },
     {
@@ -76,7 +76,7 @@
       "percent": 0,
       "status": "U01 candidata · regresión pendiente",
       "kind": "review",
-      "summary": "PR98 sigue en borrador y sin regresión aceptada. VJ-01 requiere navegación, HUD, guardados y controles para Roguelite, Coliseo y Panteón; selección funcional de los cuatro guardianes y soporte verificable para Windows y Android.",
+      "summary": "PR98 sigue en borrador y sin regresión aceptada. VJ-01 requiere navegación, HUD, guardados y controles para Roguelite y Coliseo, selección funcional de los cuatro guardianes y soporte verificable en Windows y Android. Panteón debe conservarse como ampliación posterior, sin presentarlo como modo oficial jugable de VJ-01.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/98"
     },
     {
@@ -87,7 +87,7 @@
       "percent": 0,
       "status": "Preparación documental · depende de G04",
       "kind": "planning",
-      "summary": "PR104 es un inventario documental, no una implementación jugable. GM01, GM02 y GM03 cubren los recorridos completos de Roguelite, Coliseo y Panteón tras certificar la base común G04; GM04 resuelve la relación mapas/niveles y G09 el refugio y comercio.",
+      "summary": "PR104 es un inventario documental, no una implementación jugable. GM01 (Roguelite) y GM02 (Coliseo) cubren los recorridos obligatorios de VJ-01 tras certificar la base común G04. GM03 (Panteón) queda aplazado a una ampliación posterior y se conserva. GM04 resuelve la relación mapas/niveles y G09 el refugio y comercio.",
       "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/104"
     }
   ],
@@ -153,13 +153,13 @@
       "percent": 0,
       "status": "PR106 candidata · E2E sin ejecutar",
       "kind": "blocked",
-      "description": "Seis incrementos M01 están preparados, pero sus pruebas no se han ejecutado. La aceptación requiere demostrar esquivas reales de extremo a extremo en Roguelite, Coliseo y Panteón; los eventos emitidos manualmente en fixtures no bastan. El secreto y el objeto destructible aún necesitan interacciones físicas en el anfitrión. La decisión DG para M01-016 define que una sala interrumpida reinicia el intento al reanudar desde el último checkpoint de sala despejada; no hay checkpoint mid-room.",
+      "description": "Seis incrementos M01 están preparados, pero sus pruebas no se han ejecutado. La aceptación requiere demostrar esquivas reales de extremo a extremo en Roguelite y Coliseo, los dos modos obligatorios de VJ-01; los eventos emitidos manualmente en fixtures no bastan. La cobertura Panteón se conserva para una ampliación posterior. El secreto y el objeto destructible aún necesitan interacciones físicas en el anfitrión. La decisión DG para M01-016 define que una sala interrumpida reinicia el intento al reanudar desde el último checkpoint de sala despejada; no hay checkpoint mid-room.",
       "percentMeaning": "de reglas con prueba de motor superada",
       "metricType": "pruebas de motor",
       "displayValue": "0 de 6",
       "showBar": true,
       "metricScope": "Seis incrementos M01 seleccionados · pruebas de motor",
-      "readingGuide": "Los seis incrementos están preparados en PR106, pero sus suites no se han ejecutado. Cero de seis tienen validación de motor aceptada. Los eventos simulados en fixtures no sustituyen pruebas E2E reales en los tres modos."
+      "readingGuide": "Los seis incrementos están preparados en PR106, pero sus suites no se han ejecutado. Cero de seis tienen validación de motor aceptada. Las pruebas E2E exigidas para VJ-01 corresponden a Roguelite y Coliseo; la cobertura de Panteón queda para la ampliación posterior. Los eventos simulados en fixtures no sustituyen el flujo real."
     },
     {
       "title": "Catálogo auténtico de armas",
