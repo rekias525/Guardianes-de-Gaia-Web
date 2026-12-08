@@ -152,3 +152,17 @@ La sección `#desarrollo` se alimenta de `data/devlog.json`. Mantiene separadas 
 - `milestones` muestra H01, H02 y H03. Las fechas futuras solo se publican cuando el plan las confirma.
 
 El diario se contrasta con el Plan Maestro R47 y el panel `data/progress.json`. Una entrega en borrador, una prueba preparada o una aceptación basada en evidencia local no se presenta como integración completa, CI remota satisfactoria ni validación física.
+
+
+## Interpretación de indicadores (08/12/2026)
+
+Las tarjetas de `data/progress.json` pueden definir `displayValue`, `metricScope`, `readingGuide` y `showBar`. La barra solo aparece cuando el dato tiene un numerador/denominador comparable y explícito. Referencias históricas y recuentos provisionales se muestran sin barra para evitar porcentajes engañosos.
+
+- Plan Maestro: hitos cerrados de nueve.
+- Logros: dato histórico de R42; no es progreso actual de M01.
+- Recursos visuales: recuento provisional; no se divide entre las 350 armas.
+- G03: comprobaciones locales asociadas a una aceptación excepcional, no CI remota.
+- M01: validación de motor pendiente; las suites preparadas no cuentan como ejecutadas.
+- C02: IDs auténticos verificados, fuera del alcance obligatorio completo de VJ-01.
+
+Las barras y porcentajes de tarjetas distintas no se suman ni producen un porcentaje global del videojuego.
