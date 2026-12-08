@@ -484,6 +484,7 @@ async function loadRoadmapCatalog(){
     filters.forEach(filter=>{
       const button=make("button","roadmap-filter",filter.label||filter.id);
       button.type="button";
+      button.setAttribute("data-roadmap-filter",filter.id);
       button.setAttribute("aria-pressed",String(activeFilter===filter.id));
       button.addEventListener("click",()=>{
         activeFilter=filter.id;
