@@ -98,7 +98,8 @@ if (roadmap) {
 }
 
 const js = read("script.js");
-if (!js.includes('new URL("data/progress.json", document.baseURI)')) {
+if (!js.includes('new URL("data/progress.json",document.baseURI)') &&
+    !js.includes('new URL("data/progress.json", document.baseURI)')) {
   fail("script.js: no se encontró la carga del panel de progreso.");
 }
 if (!js.includes('new URL("data/roadmap.json",document.baseURI)') &&
