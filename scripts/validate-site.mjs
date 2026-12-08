@@ -65,26 +65,29 @@ if (!errors.some((error) => error.includes("recurso local inexistente"))) {
 }
 
 
-const lang = html.match(/<html\\b[^>]*\\blang=["']([^"']+)["']/i)?.[1];
+const lang = html.match(/<html\b[^>]*\blang=["']([^"']+)["']/i)?.[1];
 if (!lang || !lang.toLowerCase().startsWith("es")) fail("index.html: falta declarar lang=es.");
 else pass("El idioma principal está declarado como español.");
 
-const title = html.match(/<title>([\\s\\S]*?)<\\/title>/i)?.[1]?.trim();
-const description = html.match(/<meta\\s+name=["']description["']\\s+content=["']([^"']+)["']/i)?.[1];
-const canonical = html.match(/<link\\s+rel=["']canonical["']\\s+href=["']([^"']+)["']/i)?.[1];
-const ogUrl = html.match(/<meta\\s+property=["']og:url["']\\s+content=["']([^"']+)["']/i)?.[1];
+const title = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1]?.trim();
+const description = html.match(/<meta\s+name=["']description["']\s+content=["']([^"']+)["']/i)?.[1];
+const canonical = html.match(/<link\s+rel=["']canonical["']\s+href=["']([^"']+)["']/i)?.[1];
+const ogUrl = html.match(/<meta\s+property=["']og:url["']\s+content=["']([^"']+)["']/i)?.[1];
 const requiredSocial = ["og:title", "og:description", "twitter:card", "twitter:title", "twitter:description"];
 for (const name of requiredSocial) {
-  const propertyPattern = new RegExp('<meta\\\\s+(?:name|property)=["\\\\']' + name + '["\\\\']\\\\s+content=["\\\\']([^"\\\\']+)["\\\\']', "i");
-  if (!propertyPattern.test(html)) fail("index.html: falta metadato social " + name + ".");
+  const hasMeta = [...html.matchAll(/<meta\b[^>]*>/gi)].some(([tag]) =>
+    new RegExp("(?:name|property)=['\"]" + name + "['\"]", "i").test(tag) &&
+    /\bcontent=['"][^'"]+['"]/i.test(tag)
+  );
+  if (!hasMeta) fail("index.html: falta metadato social " + name + ".");
 }
 if (!title) fail("index.html: falta un título de página.");
 if (!description || description.length < 50 || description.length > 180) fail("index.html: la descripción SEO falta o tiene una longitud inadecuada.");
 if (!canonical || canonical !== ogUrl) fail("index.html: canonical y og:url deben coincidir.");
-if ((html.match(/<h1\\b/gi) || []).length !== 1) fail("index.html: debe existir exactamente un H1.");
-const missingAlt = [...html.matchAll(/<img\\b(?![^>]*\\balt=)[^>]*>/gi)];
+if ((html.match(/<h1\b/gi) || []).length !== 1) fail("index.html: debe existir exactamente un H1.");
+const missingAlt = [...html.matchAll(/<img\b(?![^>]*\balt=)[^>]*>/gi)];
 if (missingAlt.length) fail("index.html: hay imágenes sin atributo alt.");
-const jsonLd = html.match(/<script\\s+type=["']application\\/ld\\+json["']>([\\s\\S]*?)<\\/script>/i)?.[1];
+const jsonLd = html.match(/<script\s+type=["']application\/ld\+json["']>([\s\S]*?)<\/script>/i)?.[1];
 if (!jsonLd) fail("index.html: falta el bloque de datos estructurados JSON-LD.");
 else {
   try {
@@ -97,9 +100,7 @@ else {
 }
 const robots = read("robots.txt");
 const sitemap = read("sitemap.xml");
-if (!canonical || !robots.includes("Sitemap: " + canonical.replace(/\\/$/, "") + "/")) {
-  if (!canonical || !robots.includes("Sitemap: " + canonical)) fail("robots.txt: el sitemap no apunta a la URL canónica.");
-}
+if (!canonical || !robots.includes("Sitemap: " + canonical)) fail("robots.txt: el sitemap no apunta a la URL canónica.");
 if (!canonical || !sitemap.includes("<loc>" + canonical + "</loc>")) fail("sitemap.xml: falta la URL canónica.");
 else pass("robots.txt y sitemap.xml apuntan a la URL canónica.");
 
