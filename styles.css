@@ -400,3 +400,38 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
   .news-list .news-body h3{font-size:15px}
   .news-list .news-body p{font-size:9px}
 }
+
+
+/* Catálogo filtrable de futuras implementaciones */
+.roadmap-catalog{margin-top:42px;padding:28px;border:1px solid var(--line);background:#121e19}
+.roadmap-catalog-heading{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:24px}
+.roadmap-catalog-heading h3{font:500 24px var(--serif);margin:8px 0 0;color:var(--cream)}
+.roadmap-catalog-heading p{max-width:430px;margin:0;color:var(--muted);font-size:11px}
+.roadmap-catalog-tools{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:14px}
+.roadmap-filters{display:flex;flex-wrap:wrap;gap:7px}
+.roadmap-filter{border:1px solid var(--line);background:transparent;color:var(--muted);padding:8px 11px;font:600 10px var(--sans);cursor:pointer;transition:.2s}
+.roadmap-filter:hover,.roadmap-filter[aria-pressed="true"]{border-color:var(--gold);color:var(--gold);background:#c8a86a12}
+.roadmap-search{display:grid;gap:5px;min-width:210px;color:var(--gold);font-size:9px;letter-spacing:1px;text-transform:uppercase}
+.roadmap-search input{width:100%;border:1px solid var(--line);background:#0d1713;color:var(--cream);padding:10px 12px;font:11px var(--sans);letter-spacing:0;text-transform:none;outline:none}
+.roadmap-search input:focus{border-color:var(--gold)}
+.roadmap-search input::placeholder{color:#758278}
+.roadmap-results{margin:0 0 12px;color:#8f9e91;font-size:10px}
+.roadmap-catalog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.roadmap-catalog-card{min-width:0;padding:19px;background:#192720;border:1px solid var(--line)}
+.roadmap-catalog-card-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px}
+.roadmap-catalog-phase{color:var(--gold);font:600 10px var(--serif);letter-spacing:1px}
+.roadmap-catalog-window{color:#87958a;font-size:9px}
+.roadmap-catalog-state{margin-left:auto;padding:4px 7px;border:1px solid var(--line);font-size:8px;font-weight:700;letter-spacing:.7px;text-transform:uppercase}
+.roadmap-catalog-state.active{color:#a8c8a9;border-color:#587a5d}
+.roadmap-catalog-state.review{color:#d8bc82;border-color:#806d49}
+.roadmap-catalog-state.planned{color:#b6c0b5;border-color:#59665d}
+.roadmap-catalog-state.future{color:#aebbd0;border-color:#596a83}
+.roadmap-catalog-card h4{margin:0 0 8px;color:var(--cream);font:500 17px var(--serif)}
+.roadmap-catalog-card>p{margin:0;color:#aeb9af;font-size:10px;line-height:1.75}
+.roadmap-catalog-category{display:inline-block;margin-top:12px;color:var(--gold);font-size:8px;letter-spacing:1px;text-transform:uppercase}
+.roadmap-catalog-details{margin:13px 0 0;padding:11px 0 0 16px;border-top:1px solid var(--line);color:#9eaa9f;font-size:9px;line-height:1.8}
+.roadmap-catalog-details li+li{margin-top:3px}
+.roadmap-catalog-caution{margin-top:12px!important;padding:9px 10px;border-left:2px solid var(--gold);background:#c8a86a0d;color:#d4c39f!important}
+.roadmap-empty{grid-column:1/-1;color:var(--muted);font-size:11px}
+@media(max-width:900px){.roadmap-catalog-heading{align-items:start;flex-direction:column;gap:10px}.roadmap-catalog-tools{align-items:stretch;flex-direction:column}.roadmap-search{min-width:0}}
+@media(max-width:620px){.roadmap-catalog{padding:18px}.roadmap-catalog-grid{grid-template-columns:1fr}.roadmap-catalog-card{padding:16px}.roadmap-catalog-state{margin-left:0}}
