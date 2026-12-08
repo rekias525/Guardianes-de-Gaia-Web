@@ -227,3 +227,11 @@ El repositorio incluye un workflow de GitHub Actions que valida los archivos pú
 - Ejecuta `node --check script.js` y pruebas de navegador Chromium en escritorio y móvil (carga del catálogo, filtros, búsqueda, panel de departamentos, privacidad y desbordamiento horizontal).
 
 La validación automatizada es complementaria: no sustituye la revisión visual en escritorio y móvil ni la aceptación de Dirección General.
+
+## Accesibilidad y SEO
+
+La portada declara español, título, descripción, URL canónica y metadatos Open Graph/Twitter. Incluye datos estructurados `WebSite`, `robots.txt` y un sitemap para la URL canónica.
+
+Las pruebas de navegador comprueban navegación del menú por teclado, cierre con Escape, retorno del foco, contraste y reglas WCAG mediante axe-core en escritorio y móvil. Los recursos decorativos usan texto alternativo vacío y los elementos informativos conservan nombres accesibles.
+
+No se publica una imagen social de vista previa hasta disponer de una imagen rasterizada aprobada para difusión. La comprobación de SEO técnico no equivale a verificar indexación o posicionamiento en buscadores.
