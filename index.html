@@ -12,7 +12,19 @@
   <meta property="og:locale" content="es_ES">
   <meta property="og:url" content="https://rekias525.github.io/Guardianes-de-Gaia-Web/">
   <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Guardianes de Gaia — Un mundo por descubrir">
+  <meta name="twitter:description" content="Conoce el universo, las novedades y el desarrollo de esta aventura 2D de fantasía.">
   <link rel="canonical" href="https://rekias525.github.io/Guardianes-de-Gaia-Web/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Guardianes de Gaia",
+    "url": "https://rekias525.github.io/Guardianes-de-Gaia-Web/",
+    "description": "Información pública, novedades y seguimiento del desarrollo de Guardianes de Gaia, una aventura de fantasía en 2D.",
+    "inLanguage": "es"
+  }
+  </script>
   <title>Guardianes de Gaia — Un mundo por descubrir</title>
   <link rel="icon" href="assets/rune.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,7 +34,7 @@
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
-  <div class="topline"><span>PROYECTO INDEPENDIENTE · VIDEOJUEGO 2D</span><span class="status"><i></i> EN DESARROLLO</span></div>
+  <aside class="topline" aria-label="Estado del proyecto"><span>PROYECTO INDEPENDIENTE · VIDEOJUEGO 2D</span><span class="status"><i aria-hidden="true"></i> EN DESARROLLO</span></aside>
   <header class="header">
     <a class="brand" href="#inicio" aria-label="Guardianes de Gaia, inicio">
       <img src="assets/rune.svg" alt="" width="48" height="48">
@@ -114,14 +126,14 @@
           <p>Un desglose de las entregas y objetivos registrados en R47. Puedes filtrar por estado o buscar una funcionalidad concreta.</p>
         </div>
         <div class="roadmap-catalog-tools">
-          <div class="roadmap-filters" id="roadmap-filters" aria-label="Filtrar implementaciones" hidden>
+          <div class="roadmap-filters" id="roadmap-filters" role="group" aria-label="Filtrar implementaciones" hidden>
             <button class="roadmap-filter" type="button" data-roadmap-filter="all" aria-pressed="true">Todas</button>
             <button class="roadmap-filter" type="button" data-roadmap-filter="active" aria-pressed="false">En curso</button>
             <button class="roadmap-filter" type="button" data-roadmap-filter="review" aria-pressed="false">En revisión</button>
             <button class="roadmap-filter" type="button" data-roadmap-filter="planned" aria-pressed="false">Planificado</button>
             <button class="roadmap-filter" type="button" data-roadmap-filter="future" aria-pressed="false">Más adelante</button>
           </div>
-          <label class="roadmap-search"><span>Buscar</span><input id="roadmap-search" type="search" placeholder="Ej. Roguelite, guardado, armas…" autocomplete="off" disabled></label>
+          <label class="roadmap-search"><span>Buscar</span><input id="roadmap-search" type="search" aria-controls="roadmap-catalog-grid" aria-describedby="roadmap-results" placeholder="Ej. Roguelite, guardado, armas…" autocomplete="off" disabled></label>
         </div>
         <p class="roadmap-results" id="roadmap-results" aria-live="polite">Cargando catálogo…</p>
         <div class="roadmap-catalog-grid" id="roadmap-catalog-grid" aria-live="polite"><p class="roadmap-empty">Cargando las implementaciones registradas…</p></div>
@@ -136,7 +148,7 @@
       <p class="encyclopedia-intro">Un archivo vivo de criaturas, regiones, compañeros y habilidades de Guardianes de Gaia. Cada entrada abre una ficha individual con los datos registrados, lo que falta por definir y sus relaciones dentro del universo.</p>
       <div class="encyclopedia-notice"><span class="encyclopedia-notice-mark">✧</span><p><strong>Una enciclopedia en construcción.</strong> <span id="encyclopedia-editorial-note">Las entradas reúnen ideas y decisiones de diseño que se irán revisando durante el desarrollo.</span></p></div>
       <div class="encyclopedia-toolbar">
-        <label class="encyclopedia-search"><span>BUSCAR EN LA ENCICLOPEDIA</span><input id="encyclopedia-search" type="search" placeholder="Buscar criaturas, reinos, habilidades..." autocomplete="off"></label>
+        <label class="encyclopedia-search"><span>BUSCAR EN LA ENCICLOPEDIA</span><input id="encyclopedia-search" type="search" aria-controls="encyclopedia-grid" aria-describedby="encyclopedia-count" placeholder="Buscar criaturas, reinos, habilidades..." autocomplete="off"></label>
         <div class="encyclopedia-filter-wrap"><span class="encyclopedia-filter-label">EXPLORAR POR CATEGORÍA</span><div class="encyclopedia-filters" id="encyclopedia-filters" role="group" aria-label="Filtrar entradas de la enciclopedia"></div></div>
       </div>
       <p class="encyclopedia-count" id="encyclopedia-count" aria-live="polite">Cargando las entradas...</p>
