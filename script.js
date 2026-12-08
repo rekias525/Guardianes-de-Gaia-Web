@@ -457,3 +457,96 @@ async function loadNews(){
   }
 }
 loadNews();
+
+
+async function loadRoadmapCatalog(){
+  const grid=document.querySelector("#roadmap-catalog-grid");
+  const filtersRoot=document.querySelector("#roadmap-filters");
+  const search=document.querySelector("#roadmap-search");
+  const count=document.querySelector("#roadmap-results");
+  if(!grid||!filtersRoot||!search||!count)return;
+
+  const make=(tag,className,text)=>{
+    const node=document.createElement(tag);
+    if(className)node.className=className;
+    if(text!==undefined)node.textContent=text;
+    return node;
+  };
+  const safeKind=value=>["active","review","planned","future"].includes(value)?value:"planned";
+  let entries=[];
+  let filters=[];
+  let activeFilter="all";
+  let searchTerm="";
+  let updatedAt="sin fecha";
+
+  const renderFilters=()=>{
+    filtersRoot.replaceChildren();
+    filters.forEach(filter=>{
+      const button=make("button","roadmap-filter",filter.label||filter.id);
+      button.type="button";
+      button.setAttribute("aria-pressed",String(activeFilter===filter.id));
+      button.addEventListener("click",()=>{
+        activeFilter=filter.id;
+        renderFilters();
+        renderCatalog();
+      });
+      filtersRoot.append(button);
+    });
+  };
+
+  const createCard=item=>{
+    const card=make("article","roadmap-catalog-card");
+    const top=make("div","roadmap-catalog-card-top");
+    top.append(make("span","roadmap-catalog-phase",item.phase||""));
+    if(item.window)top.append(make("span","roadmap-catalog-window",item.window));
+    top.append(make("span","roadmap-catalog-state "+safeKind(item.statusGroup),item.status||"Estado no indicado"));
+    card.append(top);
+    card.append(make("h4","",item.title||"Implementación sin título"));
+    card.append(make("p","",item.summary||"Sin descripción disponible."));
+    if(item.category)card.append(make("span","roadmap-catalog-category",item.category));
+    if(Array.isArray(item.details)&&item.details.length){
+      const list=make("ul","roadmap-catalog-details");
+      item.details.forEach(detail=>list.append(make("li","",detail)));
+      card.append(list);
+    }
+    if(item.caution)card.append(make("p","roadmap-catalog-caution",item.caution));
+    return card;
+  };
+
+  const renderCatalog=()=>{
+    const normalized=searchTerm.trim().toLocaleLowerCase("es");
+    const visible=entries.filter(item=>{
+      const statusMatches=activeFilter==="all"||item.statusGroup===activeFilter;
+      const searchable=[item.phase,item.window,item.title,item.category,item.status,item.summary,...(item.details||[]),item.caution].join(" ").toLocaleLowerCase("es");
+      return statusMatches&&(!normalized||searchable.includes(normalized));
+    });
+    grid.replaceChildren();
+    if(visible.length){
+      visible.forEach(item=>grid.append(createCard(item)));
+    }else{
+      grid.append(make("p","roadmap-empty","No hay implementaciones que coincidan con ese filtro o búsqueda."));
+    }
+    count.textContent=visible.length+" de "+entries.length+" implementaciones · actualizado "+updatedAt;
+  };
+
+  try{
+    const response=await fetch(new URL("data/roadmap.json",document.baseURI),{cache:"no-store"});
+    if(!response.ok)throw new Error("No se pudo cargar el catálogo de implementaciones");
+    const data=await response.json();
+    if(!Array.isArray(data.items)||!Array.isArray(data.filters))throw new Error("El catálogo no tiene una estructura válida");
+    entries=data.items.filter(item=>item&&item.id&&item.title&&item.statusGroup);
+    filters=data.filters.filter(item=>item&&item.id&&item.label);
+    if(!filters.some(item=>item.id==="all"))filters.unshift({id:"all",label:"Todas"});
+    updatedAt=data.updatedAt||"sin fecha";
+    renderFilters();
+    renderCatalog();
+    search.addEventListener("input",()=>{
+      searchTerm=search.value;
+      renderCatalog();
+    });
+  }catch(error){
+    count.textContent="No se ha podido cargar el catálogo. La hoja de ruta general sigue disponible.";
+    grid.replaceChildren(make("p","roadmap-empty","El catálogo detallado no está disponible en este momento."));
+  }
+}
+loadRoadmapCatalog();
