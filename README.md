@@ -224,6 +224,6 @@ El repositorio incluye un workflow de GitHub Actions que valida los archivos pú
 - Comprueba los estados y filtros de `data/roadmap.json`.
 - Comprueba IDs, anclas internas y recursos locales de `index.html`.
 - Impide publicar enlaces directos al repositorio privado del videojuego.
-- Ejecuta `node --check script.js` para detectar errores de sintaxis.
+- Ejecuta `node --check script.js` y pruebas de navegador Chromium en escritorio y móvil (carga del catálogo, filtros, búsqueda, panel de departamentos, privacidad y desbordamiento horizontal).
 
 La validación automatizada es complementaria: no sustituye la revisión visual en escritorio y móvil ni la aceptación de Dirección General.
