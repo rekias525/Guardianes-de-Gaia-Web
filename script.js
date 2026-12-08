@@ -46,6 +46,10 @@ async function loadDevelopmentDashboard(){
       card.append(metric);
       addBar(card,item.percent||0,"Tareas aceptadas de "+(item.name||"departamento"));
       card.append(make("p","department-summary",item.summary||"Sin detalle disponible."));
+      const departmentDetails=make("details","dashboard-explainer");
+      departmentDetails.append(make("summary","","Cómo leer este porcentaje"));
+      departmentDetails.append(make("p","",item.readingGuide||data.methodology||"Cuenta tareas aceptadas del backlog asignado; no mide esfuerzo ni porcentaje del juego."));
+      card.append(departmentDetails);
       if(item.url){
         const link=make("a","department-link","Consultar entrega ↗");
         link.href=item.url;
@@ -61,10 +65,15 @@ async function loadDevelopmentDashboard(){
       top.append(make("span","dashboard-state "+safeKind(item.kind),item.status||"Estado"));
       card.append(top);
       card.append(make("h3","",item.title||"Indicador"));
-      card.append(make("strong","indicator-value",item.value||"—"));
-      addBar(card,item.percent||0,"Porcentaje medido: "+(item.percent||0)+"% para "+(item.title||"indicador"));
+      card.append(make("strong","indicator-value",item.displayValue||item.value||"—"));
+      if(item.metricScope)card.append(make("span","indicator-scope",item.metricScope));
+      if(item.showBar===true)addBar(card,item.percent||0,(item.percent||0)+"% · "+(item.percentMeaning||item.metricType||"indicador")+" · "+(item.title||"indicador"));
       card.append(make("p","indicator-description",item.description||""));
-      card.append(make("span","indicator-percent",String(item.percent??0)+"% "+(item.percentMeaning||"del indicador descrito")));
+      if(item.showBar===true)card.append(make("span","indicator-percent",String(item.percent??0)+"% "+(item.percentMeaning||"del indicador descrito")));
+      const indicatorDetails=make("details","dashboard-explainer");
+      indicatorDetails.append(make("summary","","Qué significa esta cifra"));
+      indicatorDetails.append(make("p","",item.readingGuide||"Consulta la descripción para conocer el alcance de esta métrica."));
+      card.append(indicatorDetails);
       indicatorsRoot.append(card);
     });
   }catch(error){
