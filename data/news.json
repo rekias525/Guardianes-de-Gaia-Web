@@ -33,6 +33,18 @@
   ],
   "items": [
     {
+      "id": "2026-12-08-roadmap-catalog",
+      "date": "2026-12-08",
+      "dateLabel": "08 DIC · 2026",
+      "order": 11,
+      "category": "web",
+      "categoryLabel": "WEB OFICIAL · CATÁLOGO DE IMPLEMENTACIONES",
+      "title": "La hoja de ruta incorpora un catálogo filtrable de implementaciones",
+      "summary": "La sección Futuro mantiene el resumen de H02–H09 y añade un catálogo que permite consultar entregas candidatas, trabajo planificado y objetivos del juego completo por estado. Las propuestas y fechas objetivo siguen identificadas como tales.",
+      "link": "#futuro",
+      "linkLabel": "Consultar el catálogo"
+    },
+    {
       "id": "2026-12-08-progress-metrics",
       "date": "2026-12-08",
       "dateLabel": "08 DIC · 2026",
