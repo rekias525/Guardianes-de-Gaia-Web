@@ -76,7 +76,7 @@
       "category": "plan",
       "categoryLabel": "PLAN MAESTRO · ALCANCE VJ-01",
       "title": "Se actualiza el objetivo de la primera versión jugable",
-      "summary": "La primera versión mantiene los tres modos (Roguelite, Coliseo y Panteón), los cuatro guardianes (Darien, Lía, Mirea e Ivar) y las plataformas Windows y Android. Marcas de Ceniza se organizará como Reino → Mundos → Niveles. El 7 de enero de 2027 es un objetivo de planificación ambicioso, no una fecha garantizada ni un anuncio de lanzamiento público.",
+      "summary": "La primera versión jugable exige Roguelite y Coliseo, los cuatro guardianes (Darien, Lía, Mirea e Ivar) y las plataformas Windows y Android. Panteón queda aplazado a una ampliación posterior; se conserva su trabajo y no bloquea VJ-01. El 7 de enero de 2027 es un objetivo de planificación ambicioso, no una fecha garantizada ni un anuncio de lanzamiento público.",
       "link": "#futuro",
       "linkLabel": "Consultar la hoja de ruta"
     },
@@ -87,8 +87,8 @@
       "order": 7,
       "category": "worlds",
       "categoryLabel": "MUNDOS · PROPUESTA EN REVISIÓN",
-      "title": "Marcas de Ceniza estudia una estructura de tres mundos",
-      "summary": "Se está evaluando una distribución candidata de tres mundos con cinco niveles cada uno. La propuesta aún debe validarse: los 15 mapas existentes no están asignados individualmente a esos niveles y la arena técnica de jefe permanece separada. No se considera contenido integrado ni una estructura definitiva.",
+      "title": "Marcas de Ceniza estudia un recorrido compacto",
+      "summary": "W01 debe clasificar los 15 mapas grandes candidatos y la arena técnica dentro de la jerarquía Reino → Mundos → Niveles. La selección de cinco mapas y un jefe definitivo es una propuesta pendiente de validación; no constituye un límite productivo aprobado ni contenido integrado.",
       "link": "#galeria",
       "linkLabel": "Consultar el inventario"
     },
