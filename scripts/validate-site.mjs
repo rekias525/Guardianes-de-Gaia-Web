@@ -139,6 +139,18 @@ if (roadmap) {
     const missingFilters = requiredFilters.filter((id) => !filterIds.has(id));
     if (missingFilters.length) fail("data/roadmap.json: faltan filtros " + missingFilters.join(", "));
     else pass("Todos los filtros del catálogo están declarados.");
+
+    const firstRelease = roadmap.items.find((item) => item.id === "h07-vj01");
+    const pantheonMode = roadmap.items.find((item) => item.id === "vj01-pantheon");
+    const requiredModes = ["Roguelite", "Coliseo", "Panteón"];
+    if (!firstRelease || !requiredModes.every((mode) => (firstRelease.summary + " " + firstRelease.details.join(" ")).includes(mode))) {
+      fail("data/roadmap.json: VJ-01 debe incluir Roguelite, Coliseo y Panteón.");
+    }
+    if (!pantheonMode || pantheonMode.statusGroup === "future" || !/VJ-01/.test(pantheonMode.title + " " + pantheonMode.summary)) {
+      fail("data/roadmap.json: Panteón debe constar como requisito de VJ-01, no como expansión futura.");
+    } else {
+      pass("VJ-01 conserva sus tres modos obligatorios y Panteón no está clasificado como expansión.");
+    }
   }
 }
 
