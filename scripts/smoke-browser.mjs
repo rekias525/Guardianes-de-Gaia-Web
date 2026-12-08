@@ -43,6 +43,23 @@ try {
   await page.waitForSelector(".department-card");
   await page.waitForSelector("#encyclopedia-grid .encyclopedia-card");
   await page.waitForSelector("#news-feature .news-featured");
+  await page.waitForSelector("#news-list .news-card");
+
+  const seo = await page.evaluate(() => ({
+    title: document.title,
+    canonical: document.querySelector('link[rel="canonical"]')?.href,
+    openGraphUrl: document.querySelector('meta[property="og:url"]')?.content,
+    description: document.querySelector('meta[name="description"]')?.content,
+    structuredData: document.querySelector('script[type="application/ld+json"]')?.textContent,
+    h1Count: document.querySelectorAll("h1").length,
+    imagesWithoutAlt: document.querySelectorAll("img:not([alt])").length,
+  }));
+  assert.ok(seo.title, "La página debe tener título SEO.");
+  assert.equal(seo.canonical, seo.openGraphUrl, "La URL canónica y og:url deben coincidir.");
+  assert.ok(seo.description?.length >= 50, "La descripción SEO debe estar presente.");
+  assert.equal(seo.h1Count, 1, "La página debe tener un único H1.");
+  assert.equal(seo.imagesWithoutAlt, 0, "Todas las imágenes deben declarar alt.");
+  assert.equal(JSON.parse(seo.structuredData).url, seo.canonical, "Los datos estructurados deben usar la URL canónica.");
 
   const initialCards = await page.locator("#roadmap-catalog-grid .roadmap-catalog-card").count();
   assert.equal(initialCards, 16, "El catálogo debe mostrar las 16 entradas.");
@@ -61,6 +78,8 @@ try {
 
   const galleryNews = page.locator("#news-feature .news-featured");
   await assert.doesNotMatch(await galleryNews.innerText(), /atlas de Darien, comparativas de armas y vistas técnicas/i);
+  const correctedGalleryStory = page.locator("#news-list").getByText(/La galería conserva las fichas y reserva los archivos internos/);
+  assert.equal(await correctedGalleryStory.count(), 1, "El archivo de noticias debe explicar que los recursos internos están reservados.");
 
   await auditAccessibility("escritorio");
 
@@ -78,6 +97,7 @@ try {
   await menuButton.press("Enter");
   assert.equal(await menuButton.getAttribute("aria-expanded"), "true");
   assert.equal(await menuButton.getAttribute("aria-label"), "Cerrar menú");
+  await auditAccessibility("menú móvil abierto");
   await page.keyboard.press("Escape");
   assert.equal(await menuButton.getAttribute("aria-expanded"), "false");
   assert.equal(await menuButton.getAttribute("aria-label"), "Abrir menú");
