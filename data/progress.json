@@ -145,7 +145,7 @@
       "percent": 0,
       "status": "M01 candidata · E2E sin ejecutar",
       "kind": "blocked",
-      "description": "Seis incrementos M01 están preparados, pero sus pruebas no se han ejecutado. La aceptación requiere demostrar esquivas reales de extremo a extremo en Roguelite y Coliseo, los dos modos obligatorios de VJ-01; los eventos emitidos manualmente en fixtures no bastan. La cobertura Panteón se conserva para una ampliación posterior. El secreto y el objeto destructible aún necesitan interacciones físicas en el anfitrión. La decisión DG para M01-016 define que una sala interrumpida reinicia el intento al reanudar desde el último checkpoint de sala despejada; no hay checkpoint mid-room.",
+      "description": "Seis incrementos M01 están preparados, pero sus pruebas no se han ejecutado. La aceptación requiere demostrar esquivas reales de extremo a extremo en Roguelite, Coliseo y Panteón, los tres modos obligatorios de VJ-01; los eventos emitidos manualmente en fixtures no bastan. El secreto y el objeto destructible aún necesitan interacciones físicas en el anfitrión. La decisión DG para M01-016 define que una sala interrumpida reinicia el intento al reanudar desde el último checkpoint de sala despejada; no hay checkpoint mid-room.",
       "percentMeaning": "de reglas con prueba de motor superada",
       "metricType": "pruebas de motor",
       "displayValue": "0 de 6",
