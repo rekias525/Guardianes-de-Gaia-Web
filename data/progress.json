@@ -18,9 +18,9 @@
       "accepted": 0,
       "total": 10,
       "percent": 0,
-      "status": "M01 candidata · E2E pendiente en los dos modos VJ-01",
+      "status": "M01 candidata · E2E pendiente en los tres modos VJ-01",
       "kind": "blocked",
-      "summary": "La candidata M01 contiene seis incrementos autorizados y suites preparadas, pero no ejecutadas. La aceptación exige demostrar esquivas reales de extremo a extremo en Roguelite y Coliseo: evento, anfitrión, métrica y perfil, continuidad entre oleadas y reinicio entre encuentros. La cobertura de Panteón se conserva para la ampliación posterior y no bloquea VJ-01. Emitir el evento manualmente en un fixture no acredita el flujo real. Dirección eligió la opción A para M01-016: si se interrumpe una sala activa, reanudar desde el último checkpoint de sala despejada inicia un intento nuevo y reinicia el contador; no se autoriza checkpoint a mitad de sala. Las interacciones físicas del secreto y del objeto destructible siguen pendientes."
+      "summary": "La candidata M01 contiene seis incrementos autorizados y suites preparadas, pero no ejecutadas. La aceptación exige demostrar esquivas reales de extremo a extremo en Roguelite, Coliseo y Panteón: evento, anfitrión, métrica y perfil, continuidad entre oleadas y reinicio entre encuentros. Emitir el evento manualmente en un fixture no acredita el flujo real. Dirección eligió la opción A para M01-016: si se interrumpe una sala activa, reanudar desde el último checkpoint de sala despejada inicia un intento nuevo y reinicia el contador; no se autoriza checkpoint a mitad de sala. Las interacciones físicas del secreto y del objeto destructible siguen pendientes."
     },
     {
       "name": "Combate",
@@ -70,7 +70,7 @@
       "percent": 0,
       "status": "U01 candidata · regresión pendiente",
       "kind": "review",
-      "summary": "La entrega U01 sigue en borrador y sin regresión aceptada. VJ-01 requiere navegación, HUD, guardados y controles para Roguelite y Coliseo, selección funcional de los cuatro guardianes y soporte verificable en Windows y Android. Panteón debe conservarse como ampliación posterior, sin presentarlo como modo oficial jugable de VJ-01."
+      "summary": "La entrega U01 sigue en borrador y sin regresión aceptada. VJ-01 requiere navegación, HUD, guardados y controles para Roguelite, Coliseo y Panteón, selección funcional de los cuatro guardianes y soporte verificable en Windows y Android. Panteón debe validarse como modo oficial, no confundirse con su práctica técnica."
     },
     {
       "name": "General Móvil",
@@ -80,7 +80,7 @@
       "percent": 0,
       "status": "Preparación documental · depende de G04",
       "kind": "planning",
-      "summary": "La preparación de General Móvil es un inventario documental, no una implementación jugable. GM01 (Roguelite) y GM02 (Coliseo) cubren los recorridos obligatorios de VJ-01 tras certificar la base común G04. GM03 (Panteón) queda aplazado a una ampliación posterior y se conserva. GM04 resuelve la relación mapas/niveles y G09 el refugio y comercio."
+      "summary": "La preparación de General Móvil es un inventario documental, no una implementación jugable. GM01 (Roguelite), GM02 (Coliseo) y GM03 (Panteón) corresponden a los tres modos obligatorios de VJ-01 tras certificar la base común G04. La fase y ventana de GM03 deben sincronizarse con la última instrucción de Dirección General; no se presenta como ampliación posterior. GM04 resuelve la relación mapas/niveles y G09 el refugio y comercio."
     }
   ],
   "indicators": [
@@ -151,7 +151,7 @@
       "displayValue": "0 de 6",
       "showBar": true,
       "metricScope": "Seis incrementos M01 seleccionados · pruebas de motor",
-      "readingGuide": "Los seis incrementos están preparados, pero sus suites no se han ejecutado. Cero de seis tienen validación de motor aceptada. Las pruebas E2E exigidas para VJ-01 corresponden a Roguelite y Coliseo; la cobertura de Panteón queda para la ampliación posterior. Los eventos simulados en fixtures no sustituyen el flujo real."
+      "readingGuide": "Los seis incrementos están preparados, pero sus suites no se han ejecutado. Cero de seis tienen validación de motor aceptada. Las pruebas E2E exigidas para VJ-01 corresponden a Roguelite, Coliseo y Panteón. Los eventos simulados en fixtures no sustituyen el flujo real."
     },
     {
       "title": "Catálogo auténtico de armas",
