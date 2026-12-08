@@ -69,6 +69,7 @@
     <section class="department-dashboard section" id="departamentos">
       <div class="section-head"><div><div class="section-kicker">03 / EQUIPOS DE DESARROLLO</div><h2>El trabajo de <em>cada equipo.</em></h2></div><span class="section-aside">BACKLOG R47</span></div>
       <p class="dashboard-intro">Porcentaje de tareas del Plan Maestro aceptadas por Dirección General. Las candidatas y los trabajos en curso aparecen como actividad, pero no se cuentan como tareas terminadas.</p>
+      <div class="dashboard-legend" aria-label="Cómo interpretar el panel de equipos"><span><i class="legend-dot accepted"></i> Tarea aceptada</span><span><i class="legend-dot review"></i> En revisión</span><span><i class="legend-dot blocked"></i> Bloqueada o pendiente de pruebas</span><strong>El porcentaje solo mide tareas aceptadas del backlog asignado.</strong></div>
       <div class="department-grid" id="department-grid" aria-live="polite">
         <p class="dashboard-loading">Cargando el estado de los departamentos…</p>
       </div>
@@ -77,7 +78,8 @@
     </section>
     <section class="system-dashboard section" id="sistemas">
       <div class="section-head"><div><div class="section-kicker">04 / INDICADORES TÉCNICOS</div><h2>Avance de los <em>sistemas.</em></h2></div><span class="section-aside">EVIDENCIAS DISPONIBLES</span></div>
-      <p class="dashboard-intro">Aquí mostramos cifras que sí tienen una referencia concreta: reglas comprobadas, recursos provisionales y pruebas ejecutadas. Cada porcentaje indica exactamente qué se está midiendo.</p>
+      <p class="dashboard-intro">Aquí mostramos cifras con una referencia concreta: hitos, datos históricos, recursos provisionales y pruebas. Cada tarjeta explica su unidad y su alcance; los porcentajes de métricas diferentes no se suman.</p>
+      <div class="dashboard-legend dashboard-legend-systems" aria-label="Tipos de indicadores"><span><i class="legend-dot accepted"></i> Validación o prueba superada</span><span><i class="legend-dot review"></i> Referencia histórica o provisional</span><span><i class="legend-dot blocked"></i> Pendiente o bloqueado</span><strong>No existe todavía un porcentaje global fiable del videojuego terminado.</strong></div>
       <div class="indicator-grid" id="indicator-grid" aria-live="polite">
         <p class="dashboard-loading">Cargando indicadores…</p>
       </div>
