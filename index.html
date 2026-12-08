@@ -108,7 +108,25 @@
         <article class="roadmap-card"><div class="roadmap-top"><span>H08</span><span class="state muted">OBJETIVO FINAL</span></div><h3>Contenido global y evento del Vacío</h3><p>Objetivo del juego completo, no requisito de VJ-01: siete reinos, 105–140 mapas normales de referencia, siete escenarios de jefe, catálogo de 350 armas, 120 logros catalogados, equilibrio y evento del Vacío.</p></article>
         <article class="roadmap-card"><div class="roadmap-top"><span>H09</span><span class="state muted">EXPANSIONES FUTURAS</span></div><h3>Historia y funciones sociales</h3><p>Historia individual —comenzando por Darien—, Sael, Aylin, otros guardianes, amigos, clasificaciones y cooperativo fuera del modo Historia.</p></article>
       </div>
-      <p class="disclaimer">La hoja de ruta refleja el Plan Maestro R47. Las etapas futuras son objetivos de planificación, no fechas prometidas ni funcionalidades ya disponibles. Su alcance puede ajustarse tras las validaciones.</p>
+      <div class="roadmap-catalog">
+        <div class="roadmap-catalog-heading">
+          <div><span class="section-kicker">CATÁLOGO DE FUNCIONALIDADES</span><h3>Consulta el trabajo por estado.</h3></div>
+          <p>Un desglose de las entregas y objetivos registrados en R47. Puedes filtrar por estado o buscar una funcionalidad concreta.</p>
+        </div>
+        <div class="roadmap-catalog-tools">
+          <div class="roadmap-filters" id="roadmap-filters" aria-label="Filtrar implementaciones">
+            <button class="roadmap-filter" type="button" data-roadmap-filter="all" aria-pressed="true">Todas</button>
+            <button class="roadmap-filter" type="button" data-roadmap-filter="active" aria-pressed="false">En curso</button>
+            <button class="roadmap-filter" type="button" data-roadmap-filter="review" aria-pressed="false">En revisión</button>
+            <button class="roadmap-filter" type="button" data-roadmap-filter="planned" aria-pressed="false">Planificado</button>
+            <button class="roadmap-filter" type="button" data-roadmap-filter="future" aria-pressed="false">Más adelante</button>
+          </div>
+          <label class="roadmap-search"><span>Buscar</span><input id="roadmap-search" type="search" placeholder="Ej. Roguelite, guardado, armas…" autocomplete="off"></label>
+        </div>
+        <p class="roadmap-results" id="roadmap-results" aria-live="polite">Cargando catálogo…</p>
+        <div class="roadmap-catalog-grid" id="roadmap-catalog-grid" aria-live="polite"><p class="roadmap-empty">Cargando las implementaciones registradas…</p></div>
+      </div>
+      <p class="disclaimer">La hoja de ruta refleja el Plan Maestro R47. Las etapas futuras son objetivos de planificación, no fechas prometidas ni funcionalidades ya disponibles. Su alcance puede ajustarse tras las validaciones. El catálogo distingue entregas candidatas, trabajo planificado y objetivos del juego completo; no certifica que una función esté integrada o disponible.</p>
     </section>
     <section class="feature-band" id="universo">
       <div class="feature-image"></div><div class="feature-copy"><div class="section-kicker">07 / EL UNIVERSO</div><h2>Tierras por conocer.<br><em>Historias por revelar.</em></h2><p>Reinos, biomas, mazmorras y criaturas forman parte de un universo que irá tomando forma durante el desarrollo. Compartiremos únicamente contenido aprobado para su publicación.</p><span class="small-note">Ilustración ambiental de la web; no es una captura del videojuego.</span><a class="line-link" href="#enciclopedia">Explorar la enciclopedia <span>→</span></a></div>
