@@ -110,11 +110,11 @@
       "dateLabel": "07 DIC · 2026",
       "order": 5,
       "category": "visual",
-      "categoryLabel": "MATERIAL VISUAL · GALERÍA ABIERTA",
-      "title": "La galería reúne los primeros recursos originales",
-      "summary": "Ya puedes consultar atlas de Darien, comparativas de armas y vistas técnicas candidatas de Marcas de Ceniza. Cada material está identificado por su estado: aceptado visualmente, provisional o candidato. No son capturas de gameplay ni contenido final.",
+      "categoryLabel": "MATERIAL VISUAL · GALERÍA PÚBLICA",
+      "title": "La galería conserva las fichas y reserva los archivos internos",
+      "summary": "La galería pública mantiene las descripciones y el estado editorial de los recursos visuales, pero no carga atlas, comparativas de armas ni vistas técnicas del repositorio interno. Ese material solo se publicará cuando exista una copia expresamente autorizada. Las fichas no son capturas de gameplay ni contenido final.",
       "link": "#galeria",
-      "linkLabel": "Ver la galería"
+      "linkLabel": "Consultar la galería"
     },
     {
       "id": "2026-12-07-progress-dashboard",
