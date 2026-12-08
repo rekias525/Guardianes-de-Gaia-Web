@@ -166,3 +166,25 @@ Las tarjetas de `data/progress.json` pueden definir `displayValue`, `metricScope
 - C02: IDs auténticos verificados, fuera del alcance obligatorio completo de VJ-01.
 
 Las barras y porcentajes de tarjetas distintas no se suman ni producen un porcentaje global del videojuego.
+
+
+## Noticias y anuncios públicos
+
+La sección `#noticias` se alimenta de `data/news.json`. Este archivo es la fuente editorial de las publicaciones visibles en la web.
+
+Cada elemento usa:
+- `id`: identificador estable y único.
+- `date` y `dateLabel`: fecha ISO para ordenar y fecha legible para mostrar.
+- `order`: prioridad descendente para ordenar noticias del mismo día.
+- `category` y `categoryLabel`: categoría de filtro y etiqueta editorial.
+- `title` y `summary`: titular y resumen público.
+- `link` y `linkLabel`: destino interno o URL HTTPS y texto del enlace.
+
+Para publicar una novedad, añade un elemento a `items`, actualiza `updatedAt` y conserva el orden cronológico. La página destaca automáticamente la publicación más reciente y construye el archivo con filtros por categoría. El HTML conserva contenido de respaldo si el archivo JSON no carga.
+
+Criterios editoriales:
+- Publicar solo hechos comprobables en el registro del proyecto, el diario, el panel o una entrega publicada.
+- Marcar expresamente las propuestas como «en revisión» o «candidatas».
+- No presentar una PR abierta como código integrado ni pruebas preparadas como pruebas ejecutadas.
+- No anunciar fechas de lanzamiento: los objetivos de planificación no son promesas.
+- No publicar información privada, enlaces de acceso interno ni materiales no autorizados.
