@@ -215,3 +215,15 @@ La galería pública no debe cargar imágenes ni enlazar documentación desde el
 - No se enlazan PR ni carpetas del repositorio privado desde la web pública.
 - Para publicar una imagen, primero debe aprobarse su difusión y después incorporarse como archivo local a `assets/` en este repositorio.
 - La ficha, el nombre, la categoría y el estado editorial pueden mantenerse visibles sin exponer los archivos originales.
+
+## Validación automatizada
+
+El repositorio incluye un workflow de GitHub Actions que valida los archivos públicos en cada push y en las propuestas dirigidas a `main`.
+
+- Comprueba que los archivos JSON se pueden leer y que los IDs del catálogo/noticias no están duplicados.
+- Comprueba los estados y filtros de `data/roadmap.json`.
+- Comprueba IDs, anclas internas y recursos locales de `index.html`.
+- Impide publicar enlaces directos al repositorio privado del videojuego.
+- Ejecuta `node --check script.js` para detectar errores de sintaxis.
+
+La validación automatizada es complementaria: no sustituye la revisión visual en escritorio y móvil ni la aceptación de Dirección General.
