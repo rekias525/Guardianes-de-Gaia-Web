@@ -1,6 +1,6 @@
 {
   "updatedAt": "8 de diciembre de 2026",
-  "methodology": "Este catálogo resume el estado editorial público disponible el 8 de diciembre de 2026. «En curso» describe una fase activa; «En revisión» identifica entregas candidatas, propuestas o validaciones pendientes; «Planificado» indica trabajo futuro de VJ-01; «Más adelante» agrupa objetivos del juego completo y expansiones. La última instrucción de Dirección General confirma tres modos obligatorios para VJ-01: Roguelite, Coliseo y Panteón. La fase y ventana de Panteón deben sincronizarse con el calendario R47; no se inventa una fecha ni se presenta como expansión posterior.",
+  "methodology": "Este catálogo resume el Plan Maestro R47 y el estado editorial público disponible el 8 de diciembre de 2026. «En curso» describe una fase activa; «En revisión» identifica entregas candidatas, propuestas o validaciones pendientes; «Planificado» indica trabajo futuro de VJ-01; «Más adelante» agrupa objetivos del juego completo y expansiones. Ninguna tarjeta convierte una propuesta o fecha objetivo en una función disponible.",
   "filters": [
     {
       "id": "all",
@@ -64,11 +64,11 @@
       "category": "Logros y validación",
       "status": "Candidata · E2E pendiente",
       "statusGroup": "review",
-      "summary": "Hay seis incrementos preparados, pero las suites de la candidata no se han ejecutado. La aceptación exige demostrar el flujo real de juego en los tres modos obligatorios de VJ-01.",
+      "summary": "Hay seis incrementos preparados, pero las suites de la candidata no se han ejecutado. La aceptación exige demostrar el flujo real de juego.",
       "details": [
-        "Probar esquivas de extremo a extremo en Roguelite, Coliseo y Panteón.",
+        "Probar esquivas de extremo a extremo en Roguelite y Coliseo, los dos modos obligatorios de VJ-01.",
         "Comprobar evento, anfitrión, métrica y perfil, continuidad entre oleadas y reinicio entre encuentros.",
-        "Los eventos emitidos manualmente en fixtures no sustituyen el recorrido real del jugador.",
+        "Conservar la cobertura de Panteón para la ampliación posterior; no es una puerta de VJ-01.",
         "Validar las interacciones físicas del secreto y del objeto destructible."
       ]
     },
@@ -138,12 +138,12 @@
       "category": "Interfaz",
       "status": "Candidata · regresión pendiente",
       "statusGroup": "review",
-      "summary": "La entrega móvil sigue en borrador y sin regresión aceptada. VJ-01 necesita navegación, HUD, guardados y controles funcionales para Roguelite, Coliseo y Panteón, con selección de los cuatro guardianes y soporte verificable en Windows y Android.",
+      "summary": "La entrega móvil sigue en borrador y sin regresión aceptada. VJ-01 necesita navegación, HUD, guardados y controles funcionales para Roguelite y Coliseo, con selección de los cuatro guardianes y soporte verificable en Windows y Android.",
       "details": [
-        "Cubrir los tres modos obligatorios de VJ-01: Roguelite, Coliseo y Panteón.",
+        "Cubrir los dos modos obligatorios de VJ-01: Roguelite y Coliseo.",
         "Permitir seleccionar y utilizar a los cuatro guardianes.",
         "Verificar soporte en Windows y Android.",
-        "Panteón debe validarse como modo oficial; la práctica técnica no acredita su recorrido productivo."
+        "Conservar Panteón como ampliación posterior, sin presentarlo como modo jugable de VJ-01."
       ]
     },
     {
@@ -216,13 +216,13 @@
       "category": "Primera versión jugable",
       "status": "Objetivo VJ-01",
       "statusGroup": "planned",
-      "summary": "Validar una partida completa y funcional en Roguelite, Coliseo y Panteón, con los cuatro guardianes y las plataformas previstas. La fase específica de Panteón debe sincronizarse con el calendario R47.",
+      "summary": "Validar una partida completa y funcional en Roguelite y Coliseo, con los cuatro guardianes y las plataformas previstas.",
       "details": [
-        "Roguelite, Coliseo y Panteón como los tres modos obligatorios de VJ-01.",
+        "Roguelite y Coliseo como únicos modos obligatorios de VJ-01.",
         "Darien, Lía, Mirea e Ivar.",
         "Recorrido completo: inicio, selección, refugio, actividad, recompensa, guardado/recuperación, salida y derrota.",
         "Controles, rendimiento y exportaciones Windows y Android.",
-        "No contar el host de práctica ni escenas/fixtures técnicos como Panteón oficial."
+        "Panteón queda fuera de esta puerta y se conserva para una ampliación posterior."
       ],
       "caution": "07/01/2027 es un objetivo ambicioso de planificación, no una fecha garantizada ni un anuncio de lanzamiento público."
     },
@@ -244,21 +244,21 @@
       "caution": "Estos objetivos no forman parte del requisito de contenido completo de VJ-01."
     },
     {
-      "id": "vj01-pantheon",
-      "phase": "VJ-01 · fase pendiente de asignación",
-      "window": "Pendiente de sincronización del calendario",
-      "title": "Panteón · modo oficial de VJ-01",
-      "category": "Modo de juego",
-      "status": "Requisito obligatorio · planificación pendiente",
-      "statusGroup": "review",
-      "summary": "Panteón forma parte de la primera versión jugable junto a Roguelite y Coliseo, conforme a la última instrucción de Dirección General. La fase y ventana específicas deben sincronizarse con el calendario R47 antes de fijar una fecha.",
+      "id": "h09-pantheon",
+      "phase": "H09",
+      "window": "Ampliación posterior",
+      "title": "Panteón · ampliación posterior",
+      "category": "Modos de juego",
+      "status": "Aplazado · conservar trabajo existente",
+      "statusGroup": "future",
+      "summary": "Panteón queda fuera de la puerta de publicación VJ-01 y se conserva íntegramente para una ampliación posterior.",
       "details": [
+        "Conservar host, código, recursos, IDs, contratos, documentación y pruebas existentes.",
         "Modo oficial con jefes descubiertos desde contenido productivo, variantes, desafíos y sucesiones.",
         "Dificultad, victoria/derrota y registros de victorias.",
-        "Conservar el host, código, recursos, IDs, contratos, documentación y pruebas existentes.",
-        "No contar pantheon_practice_host ni fixtures técnicos como Panteón oficial."
+        "No confundir la práctica técnica con el modo oficial ni presentarlo como jugable en VJ-01."
       ],
-      "caution": "La práctica técnica no equivale al modo oficial; no anunciarlo como jugable hasta validar contenido productivo y el bucle completo."
+      "caution": "Panteón no bloquea la primera versión jugable y no se elimina del proyecto."
     },
     {
       "id": "h09-expansions",
@@ -268,8 +268,9 @@
       "category": "Expansiones",
       "status": "Expansiones futuras",
       "statusGroup": "future",
-      "summary": "Ampliar el universo narrativo y valorar funciones y modos posteriores a VJ-01, sin desplazar los tres modos obligatorios de la primera versión.",
+      "summary": "Ampliar el universo narrativo y valorar funciones y modos posteriores a VJ-01.",
       "details": [
+        "Panteón oficial, conservando el trabajo existente para su ampliación posterior.",
         "Historias individuales, comenzando por Darien; Sael, Aylin y otros guardianes.",
         "Amigos y clasificaciones.",
         "Cooperativo fuera del modo Historia."
