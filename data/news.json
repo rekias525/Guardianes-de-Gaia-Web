@@ -33,6 +33,18 @@
   ],
   "items": [
     {
+      "id": "2026-12-08-roadmap-catalog",
+      "date": "2026-12-08",
+      "dateLabel": "08 DIC · 2026",
+      "order": 11,
+      "category": "web",
+      "categoryLabel": "WEB OFICIAL · CATÁLOGO DE IMPLEMENTACIONES",
+      "title": "La hoja de ruta incorpora un catálogo filtrable de implementaciones",
+      "summary": "La sección Futuro mantiene el resumen de H02–H09 y añade un catálogo que permite consultar entregas candidatas, trabajo planificado y objetivos del juego completo por estado. Las propuestas y fechas objetivo siguen identificadas como tales.",
+      "link": "#futuro",
+      "linkLabel": "Consultar el catálogo"
+    },
+    {
       "id": "2026-12-08-progress-metrics",
       "date": "2026-12-08",
       "dateLabel": "08 DIC · 2026",
@@ -64,7 +76,7 @@
       "category": "plan",
       "categoryLabel": "PLAN MAESTRO · ALCANCE VJ-01",
       "title": "Se actualiza el objetivo de la primera versión jugable",
-      "summary": "La primera versión mantiene los tres modos (Roguelite, Coliseo y Panteón), los cuatro guardianes (Darien, Lía, Mirea e Ivar) y las plataformas Windows y Android. Marcas de Ceniza se organizará como Reino → Mundos → Niveles. El 7 de enero de 2027 es un objetivo de planificación ambicioso, no una fecha garantizada ni un anuncio de lanzamiento público.",
+      "summary": "La primera versión jugable exige Roguelite y Coliseo, los cuatro guardianes (Darien, Lía, Mirea e Ivar) y las plataformas Windows y Android. Panteón queda aplazado a una ampliación posterior; se conserva su trabajo y no bloquea VJ-01. El 7 de enero de 2027 es un objetivo de planificación ambicioso, no una fecha garantizada ni un anuncio de lanzamiento público.",
       "link": "#futuro",
       "linkLabel": "Consultar la hoja de ruta"
     },
@@ -75,8 +87,8 @@
       "order": 7,
       "category": "worlds",
       "categoryLabel": "MUNDOS · PROPUESTA EN REVISIÓN",
-      "title": "Marcas de Ceniza estudia una estructura de tres mundos",
-      "summary": "Se está evaluando una distribución candidata de tres mundos con cinco niveles cada uno. La propuesta aún debe validarse: los 15 mapas existentes no están asignados individualmente a esos niveles y la arena técnica de jefe permanece separada. No se considera contenido integrado ni una estructura definitiva.",
+      "title": "Marcas de Ceniza estudia un recorrido compacto",
+      "summary": "W01 debe clasificar los 15 mapas grandes candidatos y la arena técnica dentro de la jerarquía Reino → Mundos → Niveles. La selección de cinco mapas y un jefe definitivo es una propuesta pendiente de validación; no constituye un límite productivo aprobado ni contenido integrado.",
       "link": "#galeria",
       "linkLabel": "Consultar el inventario"
     },
@@ -98,11 +110,11 @@
       "dateLabel": "07 DIC · 2026",
       "order": 5,
       "category": "visual",
-      "categoryLabel": "MATERIAL VISUAL · GALERÍA ABIERTA",
-      "title": "La galería reúne los primeros recursos originales",
-      "summary": "Ya puedes consultar atlas de Darien, comparativas de armas y vistas técnicas candidatas de Marcas de Ceniza. Cada material está identificado por su estado: aceptado visualmente, provisional o candidato. No son capturas de gameplay ni contenido final.",
+      "categoryLabel": "MATERIAL VISUAL · GALERÍA PÚBLICA",
+      "title": "La galería conserva las fichas y reserva los archivos internos",
+      "summary": "La galería pública mantiene las descripciones y el estado editorial de los recursos visuales, pero no carga atlas, comparativas de armas ni vistas técnicas del repositorio interno. Ese material solo se publicará cuando exista una copia expresamente autorizada. Las fichas no son capturas de gameplay ni contenido final.",
       "link": "#galeria",
-      "linkLabel": "Ver la galería"
+      "linkLabel": "Consultar la galería"
     },
     {
       "id": "2026-12-07-progress-dashboard",

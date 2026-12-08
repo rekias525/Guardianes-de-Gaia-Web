@@ -10,8 +10,7 @@
       "percent": 25,
       "status": "H02 · coordinación y puertas de integración",
       "kind": "progress",
-      "summary": "G01/G02 están validadas automáticamente y D01 aceptada. G03 fue aceptada excepcionalmente por Dirección General para continuar H02 sobre evidencia local; no equivale a CI remota ni a pruebas físicas. El Plan Maestro vigente es PR99, actualizado el 08/12 con el alcance VJ-01 y su objetivo de planificación del 07/01/2027. La cadena M01 → C01 → W01 → V01 → U01 sigue pendiente de revisión e integración secuencial.",
-      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/99"
+      "summary": "G01/G02 están validadas automáticamente y D01 aceptada. G03 fue aceptada excepcionalmente por Dirección General para continuar H02 sobre evidencia local; no equivale a CI remota ni a pruebas físicas. El Plan Maestro vigente fue actualizado el 08/12 con el alcance VJ-01 y su objetivo de planificación del 07/01/2027. La cadena M01 → C01 → W01 → V01 → U01 sigue pendiente de revisión e integración secuencial."
     },
     {
       "name": "Mecánicas",
@@ -19,10 +18,9 @@
       "accepted": 0,
       "total": 10,
       "percent": 0,
-      "status": "M01 candidata · E2E pendiente en los tres modos",
+      "status": "M01 candidata · E2E pendiente en los dos modos VJ-01",
       "kind": "blocked",
-      "summary": "PR106 está en borrador con seis incrementos autorizados y suites preparadas, pero no ejecutadas. La aceptación sigue pendiente de demostrar esquivas reales de extremo a extremo en Roguelite, Coliseo y Panteón: evento, anfitrión, métrica y perfil, continuidad entre oleadas y reinicio entre encuentros. Emitir el evento manualmente en un fixture no acredita el flujo real. Dirección eligió la opción A para M01-016: si se interrumpe una sala activa, reanudar desde el último checkpoint de sala despejada inicia un intento nuevo y reinicia el contador; no se autoriza checkpoint a mitad de sala. Las interacciones físicas del secreto y del objeto destructible siguen pendientes.",
-      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/106"
+      "summary": "La candidata M01 contiene seis incrementos autorizados y suites preparadas, pero no ejecutadas. La aceptación exige demostrar esquivas reales de extremo a extremo en Roguelite y Coliseo: evento, anfitrión, métrica y perfil, continuidad entre oleadas y reinicio entre encuentros. La cobertura de Panteón se conserva para la ampliación posterior y no bloquea VJ-01. Emitir el evento manualmente en un fixture no acredita el flujo real. Dirección eligió la opción A para M01-016: si se interrumpe una sala activa, reanudar desde el último checkpoint de sala despejada inicia un intento nuevo y reinicia el contador; no se autoriza checkpoint a mitad de sala. Las interacciones físicas del secreto y del objeto destructible siguen pendientes."
     },
     {
       "name": "Combate",
@@ -32,8 +30,7 @@
       "percent": 0,
       "status": "C01 candidata · arsenal inicial por definir",
       "kind": "blocked",
-      "summary": "PR101 sigue como candidata acumulada pendiente de revisión e integración. Para VJ-01 se necesita un arsenal inicial seleccionado, equilibrado y utilizable; no se exige importar las 350 armas. El catálogo completo sigue siendo objetivo del juego completo y sus IDs auténticos no deben inventarse.",
-      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/101"
+      "summary": "La entrega C01 sigue como candidata acumulada pendiente de revisión e integración. Para VJ-01 se necesita un arsenal inicial seleccionado, equilibrado y utilizable; no se exige importar las 350 armas. El catálogo completo sigue siendo objetivo del juego completo y sus IDs auténticos no deben inventarse."
     },
     {
       "name": "Mundos",
@@ -41,10 +38,9 @@
       "accepted": 0,
       "total": 7,
       "percent": 0,
-      "status": "W01 candidata · propuesta 3 × 5 en revisión",
+      "status": "W01 candidata · recorrido inicial en revisión",
       "kind": "review",
-      "summary": "PR97 contiene 15 mapas grandes candidatos y una arena técnica. Dirección aprobó la jerarquía Reino → Mundos → Niveles y se estudia una distribución candidata de tres mundos con cinco niveles cada uno. La propuesta no está aprobada ni asigna todavía los mapas a niveles concretos. Mundos debe validar el recorrido, la conectividad y las escenas; la candidata no está integrada.",
-      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/97"
+      "summary": "La entrega W01 contiene 15 mapas grandes candidatos y una arena técnica. Dirección aprobó la jerarquía Reino → Mundos → Niveles. Mundos debe clasificar el inventario y proponer un recorrido compacto; la selección de cinco mapas y un jefe definitivo sigue pendiente de validación y no constituye un límite productivo aprobado. La candidata no está integrada."
     },
     {
       "name": "Visual 1",
@@ -54,8 +50,7 @@
       "percent": 0,
       "status": "V01 candidata · 0 aprobaciones definitivas",
       "kind": "review",
-      "summary": "PR105 documenta 30 recursos provisionales: 5 equipables y 25 de laboratorio; hay 0 aprobaciones artísticas definitivas. Para VJ-01 se prioriza únicamente el arsenal inicial que apruebe Combate, con IDs y recursos auténticos. Las 350 armas completas quedan para el juego completo.",
-      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/105"
+      "summary": "La entrega V01 documenta 30 recursos provisionales: 5 equipables y 25 de laboratorio; hay 0 aprobaciones artísticas definitivas. Para VJ-01 se prioriza únicamente el arsenal inicial que apruebe Combate, con IDs y recursos auténticos. Las 350 armas completas quedan para el juego completo."
     },
     {
       "name": "Visual 2",
@@ -65,8 +60,7 @@
       "percent": 0,
       "status": "V02 en desarrollo · cobertura de guardianes en riesgo",
       "kind": "review",
-      "summary": "PR100 conserva la recuperación documental y reproducible de fuentes. En R42, Darien es el único guardián con idle P08 y caminata P06 aceptados visualmente; su carrera sigue provisional y el ataque es candidato. Lía, Mirea e Ivar conservan referencias y prototipos históricos, pero sus originales completos y aceptación siguen pendientes. VJ-01 mantiene como requisito a los cuatro guardianes; la integración en motor y las pruebas siguen pendientes.",
-      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/100"
+      "summary": "La entrega V02 conserva la recuperación documental y reproducible de fuentes. En R42, Darien es el único guardián con idle P08 y caminata P06 aceptados visualmente; su carrera sigue provisional y el ataque es candidato. Lía, Mirea e Ivar conservan referencias y prototipos históricos, pero sus originales completos y aceptación siguen pendientes. VJ-01 mantiene como requisito a los cuatro guardianes; la integración en motor y las pruebas siguen pendientes."
     },
     {
       "name": "Visual Móvil",
@@ -76,8 +70,7 @@
       "percent": 0,
       "status": "U01 candidata · regresión pendiente",
       "kind": "review",
-      "summary": "PR98 sigue en borrador y sin regresión aceptada. VJ-01 requiere navegación, HUD, guardados y controles para Roguelite, Coliseo y Panteón; selección funcional de los cuatro guardianes y soporte verificable para Windows y Android.",
-      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/98"
+      "summary": "La entrega U01 sigue en borrador y sin regresión aceptada. VJ-01 requiere navegación, HUD, guardados y controles para Roguelite y Coliseo, selección funcional de los cuatro guardianes y soporte verificable en Windows y Android. Panteón debe conservarse como ampliación posterior, sin presentarlo como modo oficial jugable de VJ-01."
     },
     {
       "name": "General Móvil",
@@ -87,8 +80,7 @@
       "percent": 0,
       "status": "Preparación documental · depende de G04",
       "kind": "planning",
-      "summary": "PR104 es un inventario documental, no una implementación jugable. GM01, GM02 y GM03 cubren los recorridos completos de Roguelite, Coliseo y Panteón tras certificar la base común G04; GM04 resuelve la relación mapas/niveles y G09 el refugio y comercio.",
-      "url": "https://github.com/rekias525/Guardianes-de-Gaia-2D/pull/104"
+      "summary": "La preparación de General Móvil es un inventario documental, no una implementación jugable. GM01 (Roguelite) y GM02 (Coliseo) cubren los recorridos obligatorios de VJ-01 tras certificar la base común G04. GM03 (Panteón) queda aplazado a una ampliación posterior y se conserva. GM04 resuelve la relación mapas/niveles y G09 el refugio y comercio."
     }
   ],
   "indicators": [
@@ -112,7 +104,7 @@
       "percent": 62,
       "status": "74/120 validadas históricamente · M01 candidata",
       "kind": "review",
-      "description": "74/120 reglas estaban validadas históricamente en R42; la PR92 histórica registraba 80/120 programadas sobre otra base. La candidata M01 actual prepara seis incrementos seleccionados, aún sin pruebas ejecutadas. VJ-01 no exige completar los 120 logros.",
+      "description": "74/120 reglas estaban validadas históricamente en R42; un registro histórico independiente reflejaba 80/120 programadas sobre otra base. La candidata M01 actual prepara seis incrementos seleccionados, aún sin pruebas ejecutadas. VJ-01 no exige completar los 120 logros.",
       "percentMeaning": "de reglas validadas históricamente",
       "metricType": "historico",
       "displayValue": "74 de 120",
@@ -151,15 +143,15 @@
       "title": "M01 · reglas seleccionadas",
       "value": "0 / 6",
       "percent": 0,
-      "status": "PR106 candidata · E2E sin ejecutar",
+      "status": "M01 candidata · E2E sin ejecutar",
       "kind": "blocked",
-      "description": "Seis incrementos M01 están preparados, pero sus pruebas no se han ejecutado. La aceptación requiere demostrar esquivas reales de extremo a extremo en Roguelite, Coliseo y Panteón; los eventos emitidos manualmente en fixtures no bastan. El secreto y el objeto destructible aún necesitan interacciones físicas en el anfitrión. La decisión DG para M01-016 define que una sala interrumpida reinicia el intento al reanudar desde el último checkpoint de sala despejada; no hay checkpoint mid-room.",
+      "description": "Seis incrementos M01 están preparados, pero sus pruebas no se han ejecutado. La aceptación requiere demostrar esquivas reales de extremo a extremo en Roguelite y Coliseo, los dos modos obligatorios de VJ-01; los eventos emitidos manualmente en fixtures no bastan. La cobertura Panteón se conserva para una ampliación posterior. El secreto y el objeto destructible aún necesitan interacciones físicas en el anfitrión. La decisión DG para M01-016 define que una sala interrumpida reinicia el intento al reanudar desde el último checkpoint de sala despejada; no hay checkpoint mid-room.",
       "percentMeaning": "de reglas con prueba de motor superada",
       "metricType": "pruebas de motor",
       "displayValue": "0 de 6",
       "showBar": true,
       "metricScope": "Seis incrementos M01 seleccionados · pruebas de motor",
-      "readingGuide": "Los seis incrementos están preparados en PR106, pero sus suites no se han ejecutado. Cero de seis tienen validación de motor aceptada. Los eventos simulados en fixtures no sustituyen pruebas E2E reales en los tres modos."
+      "readingGuide": "Los seis incrementos están preparados, pero sus suites no se han ejecutado. Cero de seis tienen validación de motor aceptada. Las pruebas E2E exigidas para VJ-01 corresponden a Roguelite y Coliseo; la cobertura de Panteón queda para la ampliación posterior. Los eventos simulados en fixtures no sustituyen el flujo real."
     },
     {
       "title": "Catálogo auténtico de armas",

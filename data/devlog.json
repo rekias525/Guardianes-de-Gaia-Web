@@ -20,7 +20,6 @@
   "scope": [
     "Roguelite",
     "Coliseo",
-    "Panteón",
     "Darien · Lía · Mirea · Ivar",
     "Windows",
     "Android",
@@ -39,7 +38,7 @@
       "title": "Logros imprescindibles",
       "status": "Candidata · pruebas E2E pendientes",
       "kind": "blocked",
-      "summary": "Seis incrementos están preparados en una candidata, pero sus suites no se han ejecutado. Faltan pruebas reales de esquivas en Roguelite, Coliseo y Panteón, además de las interacciones físicas del secreto y del objeto destructible."
+      "summary": "Seis incrementos están preparados en una candidata, pero sus suites no se han ejecutado. Faltan pruebas reales de esquivas en Roguelite y Coliseo, los dos modos obligatorios de VJ-01, además de las interacciones físicas del secreto y del objeto destructible. La cobertura de Panteón se conserva para la ampliación posterior y no bloquea VJ-01."
     },
     {
       "code": "C01",
@@ -51,9 +50,9 @@
     {
       "code": "W01",
       "title": "Mundos · Marcas de Ceniza",
-      "status": "Candidata · estructura en revisión",
+      "status": "Candidata · inventario y recorrido en revisión",
       "kind": "review",
-      "summary": "Hay 15 mapas grandes candidatos y una arena técnica de jefe. Se estudia agruparlos en tres mundos de cinco niveles, pero la propuesta no está aprobada, los mapas no están asignados y la entrega no está integrada."
+      "summary": "Hay 15 mapas grandes candidatos y una arena técnica de jefe. Mundos debe clasificarlos en la jerarquía Reino → Mundos → Niveles y proponer un recorrido compacto. La selección de cinco mapas y un jefe definitivo sigue pendiente de validación; no es un límite productivo aprobado y la entrega no está integrada."
     },
     {
       "code": "V01",
@@ -74,7 +73,7 @@
       "title": "Interfaz y controles",
       "status": "Candidata · regresión pendiente",
       "kind": "review",
-      "summary": "La entrega móvil sigue en borrador y sin regresión aceptada. VJ-01 requiere navegación, HUD, guardados y controles para los tres modos, selección funcional de los cuatro guardianes y soporte verificable en Windows y Android."
+      "summary": "La entrega móvil sigue en borrador y sin regresión aceptada. VJ-01 requiere navegación, HUD, guardados y controles para Roguelite y Coliseo, selección funcional de los cuatro guardianes y soporte verificable en Windows y Android. Panteón queda reservado como ampliación posterior."
     }
   ],
   "entries": [
@@ -82,7 +81,7 @@
       "date": "08 DIC 2026",
       "tag": "PLAN MAESTRO · ALCANCE VJ-01",
       "title": "Se concreta el alcance de la primera versión jugable",
-      "summary": "VJ-01 mantiene los tres modos, los cuatro guardianes y Windows + Android. Marcas de Ceniza será el primer reino piloto. Se reduce el volumen inicial —arsenal seleccionado y logros imprescindibles— sin eliminar los pilares del juego completo."
+      "summary": "VJ-01 exige Roguelite y Coliseo, los cuatro guardianes y Windows + Android. Panteón queda aplazado a una ampliación posterior y se conserva íntegramente. Marcas de Ceniza será el primer reino piloto; el arsenal y los logros iniciales deben seleccionarse a partir de recursos auténticos."
     },
     {
       "date": "08 DIC 2026",
@@ -93,8 +92,8 @@
     {
       "date": "08 DIC 2026",
       "tag": "MUNDOS · PROPUESTA EN REVISIÓN",
-      "title": "Marcas de Ceniza estudia una estructura de tres mundos",
-      "summary": "Se evalúa una distribución candidata de tres mundos con cinco niveles cada uno. Todavía no está aprobada ni se han asignado los 15 mapas a niveles concretos. La arena técnica de jefe se mantiene separada."
+      "title": "Marcas de Ceniza prepara un recorrido compacto",
+      "summary": "W01 debe clasificar los 15 mapas grandes candidatos y la arena técnica dentro de la jerarquía Reino → Mundos → Niveles. Se estudia seleccionar cinco mapas y preparar un jefe definitivo, pero sigue siendo una propuesta pendiente de validación y no un límite productivo aprobado."
     },
     {
       "date": "08 DIC 2026",
