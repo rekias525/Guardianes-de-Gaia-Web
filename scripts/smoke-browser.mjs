@@ -5,7 +5,8 @@ import AxeBuilder from "@axe-core/playwright";
 const browser = await chromium.launch({ headless: true });
 const pageErrors = [];
 const privateRequests = [];
-const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+const page = await context.newPage();
 
 page.on("pageerror", (error) => pageErrors.push(error.message));
 page.on("request", (request) => {
